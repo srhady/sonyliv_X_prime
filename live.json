@@ -1,40 +1,15 @@
 {
   "HeaderInfo": {
     "PlaylistName": "SonyLIV Sports Event Info",
-    "LastUpdate": "10:01 PM 28-11-2026",
+    "LastUpdate": "10:31 PM 28-11-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Md Sohanur Rahman Hady"
   },
   "Stats": {
-    "LiveCount": 3,
+    "LiveCount": 2,
     "UpcomingCount": 12
   },
   "Matches": [
-    {
-      "match_id": "amzn1.dv.gti.5715c5d1-b0ea-4722-b2cf-e31dd40a7750",
-      "title": "Chennaiyin FC vs Mumbai City FC - 28 Nov 2026",
-      "synopsis": "Watch Chennaiyin FC take on Mumbai City FC in the ISL 2026-27 as both teams clash in a battle for crucial points and momentum.",
-      "status": "LIVE",
-      "time": "7 PM BDT",
-      "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.5715c5d1-b0ea-4722-b2cf-e31dd40a7750/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-      "match_url": "https://www.primevideo.com/detail/0KB7NQ2UW1WS870I1NWMC4UQTS?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_1",
-      "is_free": false,
-      "stream_url_alpha": {
-        "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/emqbi6otuf/out/v1/08012beb626b489fa8330d9a317a4518/cenc.mpd",
-        "Amazon Server": "https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/emqbi6otuf/out/v1/08012beb626b489fa8330d9a317a4518/cenc.mpd",
-        "Akamai Server": "https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/emqbi6otuf/out/v1/08012beb626b489fa8330d9a317a4518/cenc.mpd",
-        "Cloudfront Server 1": "https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/emqbi6otuf/out/v1/08012beb626b489fa8330d9a317a4518/cenc.mpd",
-        "Cloudfront Server 2": "https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/emqbi6otuf/out/v1/08012beb626b489fa8330d9a317a4518/cenc.mpd"
-      },
-      "stream_url_bravo": {
-        "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/cctysxsdqx/out/v1/ace48752401c475bac0f40825c0c604b/cenc.mpd",
-        "Amazon Server": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/cctysxsdqx/out/v1/ace48752401c475bac0f40825c0c604b/cenc.mpd",
-        "Akamai Server": "https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/cctysxsdqx/out/v1/ace48752401c475bac0f40825c0c604b/cenc.mpd",
-        "Cloudfront Server 1": "https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/cctysxsdqx/out/v1/ace48752401c475bac0f40825c0c604b/cenc.mpd",
-        "Cloudfront Server 2": "https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/cctysxsdqx/out/v1/ace48752401c475bac0f40825c0c604b/cenc.mpd"
-      },
-      "drm_key": "d583d50db592460b3c73a0a52583a8dc:51210ab0b2a8d5644a76e91c6d5314d9"
-    },
     {
       "match_id": "amzn1.dv.gti.41ccce93-acd3-4c00-a252-c70ab198aa44",
       "title": "Kon Honaar Crorepati",
@@ -42,7 +17,7 @@
       "status": "LIVE",
       "time": "9 PM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.41ccce93-acd3-4c00-a252-c70ab198aa44/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-      "match_url": "https://www.primevideo.com/detail/0J1UJC7OO4L6M2ODHJ4P0YC8XW?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_2",
+      "match_url": "https://www.primevideo.com/detail/0J1UJC7OO4L6M2ODHJ4P0YC8XW?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_1",
       "is_free": false,
       "stream_url_alpha": {
         "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/jhrvnfj7dg/out/v1/900ceba566484a5184236d55e00b6648/cenc.mpd",
@@ -67,7 +42,7 @@
       "status": "LIVE",
       "time": "9:25 PM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.ae14cabf-7299-4e40-90e5-8ddf9112a313/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-      "match_url": "https://www.primevideo.com/detail/0PGMK11AYYZY7LGQGAV6CU5K43?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_3",
+      "match_url": "https://www.primevideo.com/detail/0PGMK11AYYZY7LGQGAV6CU5K43?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_2",
       "is_free": false,
       "stream_url_alpha": {
         "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/noqpzcn1z0/out/v1/46ba10d832174fc294ed379ffbb77a9d/cenc.mpd",
@@ -92,7 +67,7 @@
       "status": "UPCOMING",
       "time": "Tomorrow 3:25 AM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.ce94aa07-5167-4bb5-9bab-00c7287a2bcf/3/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-      "match_url": "https://www.primevideo.com/detail/0RDW4GOTQ22W4ZDRZ38OS0UJ0V?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_4",
+      "match_url": "https://www.primevideo.com/detail/0RDW4GOTQ22W4ZDRZ38OS0UJ0V?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_3",
       "is_free": false,
       "stream_url_alpha": "",
       "drm_key": ""
@@ -104,7 +79,7 @@
       "status": "UPCOMING",
       "time": "Tomorrow 6:30 AM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.c23fa106-28a9-4d8d-9406-122bd9badd61/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-      "match_url": "https://www.primevideo.com/detail/0QNLX6QKYCSEGVR4C7R2B6V529?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_5",
+      "match_url": "https://www.primevideo.com/detail/0QNLX6QKYCSEGVR4C7R2B6V529?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_4",
       "is_free": false,
       "stream_url_alpha": "",
       "drm_key": ""
@@ -116,7 +91,7 @@
       "status": "UPCOMING",
       "time": "Tomorrow 3:30 PM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.bd7bce43-7cd3-4a9b-b62e-1d2c4f464396/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-      "match_url": "https://www.primevideo.com/detail/0QDGBQCDA95JUI8JJMVOZ8LUVQ?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_6",
+      "match_url": "https://www.primevideo.com/detail/0QDGBQCDA95JUI8JJMVOZ8LUVQ?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_5",
       "is_free": false,
       "stream_url_alpha": "",
       "drm_key": ""
@@ -128,7 +103,7 @@
       "status": "UPCOMING",
       "time": "Tomorrow 4:30 PM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.da09e5db-fc9e-4cc1-b1bc-31ae1f37eaac/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-      "match_url": "https://www.primevideo.com/detail/0S2B903CZVWNW6XED6RHCXM018?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_7",
+      "match_url": "https://www.primevideo.com/detail/0S2B903CZVWNW6XED6RHCXM018?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_6",
       "is_free": false,
       "stream_url_alpha": "",
       "drm_key": ""
@@ -140,7 +115,7 @@
       "status": "UPCOMING",
       "time": "Tomorrow 7:30 PM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.c980a120-9e84-485b-b6bc-8c2751ebe5c7/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-      "match_url": "https://www.primevideo.com/detail/0R32HJZBI3O39IHNK7U7LGVIYV?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_8",
+      "match_url": "https://www.primevideo.com/detail/0R32HJZBI3O39IHNK7U7LGVIYV?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_7",
       "is_free": false,
       "stream_url_alpha": "",
       "drm_key": ""
@@ -152,7 +127,7 @@
       "status": "UPCOMING",
       "time": "Mon, Nov 30 3:25 AM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.e1ca96c2-052e-4c64-8396-da2bc133de95/3/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-      "match_url": "https://www.primevideo.com/detail/0SIU33TPKW9F0CBE49EWN7ZFYT?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_9",
+      "match_url": "https://www.primevideo.com/detail/0SIU33TPKW9F0CBE49EWN7ZFYT?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_8",
       "is_free": false,
       "stream_url_alpha": "",
       "drm_key": ""
@@ -164,7 +139,7 @@
       "status": "UPCOMING",
       "time": "Mon, Nov 30 4:30 PM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.1b0e0c5f-910c-41ba-9092-13da19664bc1/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-      "match_url": "https://www.primevideo.com/detail/0GR9RHS1Y5V25G8ZOJD1LMXA69?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_10",
+      "match_url": "https://www.primevideo.com/detail/0GR9RHS1Y5V25G8ZOJD1LMXA69?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_9",
       "is_free": false,
       "stream_url_alpha": "",
       "drm_key": ""
@@ -176,7 +151,7 @@
       "status": "UPCOMING",
       "time": "Mon, Nov 30 7:30 PM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.ca32707e-cc7d-42bb-ae14-86049af4b65e/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-      "match_url": "https://www.primevideo.com/detail/0R4JS27MR57SSMD7WFNAY9W5SU?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_11",
+      "match_url": "https://www.primevideo.com/detail/0R4JS27MR57SSMD7WFNAY9W5SU?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_10",
       "is_free": false,
       "stream_url_alpha": "",
       "drm_key": ""
@@ -188,7 +163,7 @@
       "status": "UPCOMING",
       "time": "Tue, Dec 1 3:25 AM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.85094d94-ea3f-4b5b-91f0-b044cb31dd63/3/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-      "match_url": "https://www.primevideo.com/detail/0N15BZSVZ3T1692TUONBETBJOJ?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_12",
+      "match_url": "https://www.primevideo.com/detail/0N15BZSVZ3T1692TUONBETBJOJ?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_11",
       "is_free": false,
       "stream_url_alpha": "",
       "drm_key": ""
@@ -200,7 +175,7 @@
       "status": "UPCOMING",
       "time": "Fri, Dec 4 5 PM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.a1e6d88a-3339-4bc8-a282-5d8ae5894389/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-      "match_url": "https://www.primevideo.com/detail/0OQO2IBVUXGN0YR49RLYZQMMX5?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_13",
+      "match_url": "https://www.primevideo.com/detail/0OQO2IBVUXGN0YR49RLYZQMMX5?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_12",
       "is_free": false,
       "stream_url_alpha": "",
       "drm_key": ""
@@ -212,7 +187,7 @@
       "status": "UPCOMING",
       "time": "Fri, Dec 4 7:30 PM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.b2868bed-6d0e-4c7c-89f0-47893856019b/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-      "match_url": "https://www.primevideo.com/detail/0PQ3JZQGXJEIT7BFMMFQW241AZ?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_14",
+      "match_url": "https://www.primevideo.com/detail/0PQ3JZQGXJEIT7BFMMFQW241AZ?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_13",
       "is_free": false,
       "stream_url_alpha": "",
       "drm_key": ""
@@ -224,7 +199,7 @@
       "status": "UPCOMING",
       "time": "Sat, Dec 5 5 PM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.5213aa09-5ca9-43f4-a024-f673414c5eb8/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-      "match_url": "https://www.primevideo.com/detail/0K0JE8ER0OVHZ6WAXEAIXO9588?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_15",
+      "match_url": "https://www.primevideo.com/detail/0K0JE8ER0OVHZ6WAXEAIXO9588?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_14",
       "is_free": false,
       "stream_url_alpha": "",
       "drm_key": ""
