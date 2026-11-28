@@ -1,13 +1,13 @@
 {
   "HeaderInfo": {
     "PlaylistName": "SonyLIV Sports Event Info",
-    "LastUpdate": "02:31 PM 28-11-2026",
+    "LastUpdate": "03:01 PM 28-11-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Md Sohanur Rahman Hady"
   },
   "Stats": {
     "LiveCount": 2,
-    "UpcomingCount": 5
+    "UpcomingCount": 7
   },
   "Matches": [
     {
@@ -116,6 +116,30 @@
       "time": "Tomorrow 3:30 PM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.bd7bce43-7cd3-4a9b-b62e-1d2c4f464396/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
       "match_url": "https://www.primevideo.com/detail/0QDGBQCDA95JUI8JJMVOZ8LUVQ?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_7",
+      "is_free": false,
+      "stream_url_alpha": "",
+      "drm_key": ""
+    },
+    {
+      "match_id": "amzn1.dv.gti.da09e5db-fc9e-4cc1-b1bc-31ae1f37eaac",
+      "title": "FC Goa vs Kerala Blasters FC - 29 Nov 2026",
+      "synopsis": "Watch FC Goa take on Kerala Blasters FC in the ISL 2026-27 as both teams clash in a battle for crucial points and momentum.",
+      "status": "UPCOMING",
+      "time": "Tomorrow 4:30 PM BDT",
+      "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.da09e5db-fc9e-4cc1-b1bc-31ae1f37eaac/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+      "match_url": "https://www.primevideo.com/detail/0S2B903CZVWNW6XED6RHCXM018?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_8",
+      "is_free": false,
+      "stream_url_alpha": "",
+      "drm_key": ""
+    },
+    {
+      "match_id": "amzn1.dv.gti.c980a120-9e84-485b-b6bc-8c2751ebe5c7",
+      "title": "EBFC vs Mohun Bagan Super Giant - 29 Nov 2026",
+      "synopsis": "Watch EBFC take on Mohun Bagan Super Giant in the ISL 2026-27 as both teams clash in a battle for crucial points and momentum.",
+      "status": "UPCOMING",
+      "time": "Tomorrow 7:30 PM BDT",
+      "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.c980a120-9e84-485b-b6bc-8c2751ebe5c7/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+      "match_url": "https://www.primevideo.com/detail/0R32HJZBI3O39IHNK7U7LGVIYV?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_9",
       "is_free": false,
       "stream_url_alpha": "",
       "drm_key": ""
