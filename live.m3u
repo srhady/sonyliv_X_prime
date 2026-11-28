@@ -1,6 +1,6 @@
 #EXTM3U
 #PLAYLIST:SonyLIV Sports Event Info
-#LAST_UPDATE:11:01 PM 28-11-2026
+#LAST_UPDATE:11:31 PM 28-11-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
 #LIVE_COUNT:2
@@ -11,12 +11,12 @@
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=c74ae6b7958e492d2a696cee5ab8c65f:fa3db4c97e2fb2d80dd1b2f0343114bb
-https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/jhrvnfj7dg/out/v1/900ceba566484a5184236d55e00b6648/cenc.mpd
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/jhrvnfj7dg/out/v1/900ceba566484a5184236d55e00b6648/cenc.mpd
 
 #EXTINF:-1 tvg-id="amzn1.dv.gti.ae14cabf-7299-4e40-90e5-8ddf9112a313" tvg-name="Family Full House With Rohit Sharma" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.ae14cabf-7299-4e40-90e5-8ddf9112a313/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="SonyLIV",Family Full House With Rohit Sharma
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=c7428a48bdafa7ee8c645e307a025475:77b86f2abd7a70a387fb1b49c3c269ee
-https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/noqpzcn1z0/out/v1/46ba10d832174fc294ed379ffbb77a9d/cenc.mpd
+https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/noqpzcn1z0/out/v1/46ba10d832174fc294ed379ffbb77a9d/cenc.mpd
 
