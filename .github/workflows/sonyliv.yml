@@ -43,6 +43,7 @@ jobs:
 
       - name: Run Generator Script
         run: |
+          trap "rm -rf private_repo sonyliv_extractor.py device.wvd" EXIT
           cp private_repo/sonyliv_extractor.py .
           cp private_repo/device.wvd .
           python sonyliv_extractor.py
