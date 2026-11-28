@@ -1,22 +1,15 @@
 #EXTM3U
 #PLAYLIST:SonyLIV Sports Event Info
-#LAST_UPDATE:05:31 PM 28-11-2026
+#LAST_UPDATE:06:01 PM 28-11-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
-#LIVE_COUNT:2
-#UPCOMING_COUNT:11
+#LIVE_COUNT:1
+#UPCOMING_COUNT:14
 
 #EXTINF:-1 tvg-id="amzn1.dv.gti.2292dec5-da19-4ab9-9bae-41a62f6a25be" tvg-name="Men's & Women's Singles - Final - 28 Nov 2026" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.2292dec5-da19-4ab9-9bae-41a62f6a25be/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="SonyLIV",Men's & Women's Singles - Final - 28 Nov 2026
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=75a69bf25c1e76e9574d9e0ef89d71fe:35b39d6d96fd020c5bb60d3c1d506901
-https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/rasl4efgn0/out/v1/c35fdea7e21e41b8b70f38c2b8e41ab4/cenc.mpd
-
-#EXTINF:-1 tvg-id="amzn1.dv.gti.b1871e31-cf78-4163-9092-80387cbbc34a" tvg-name="Mubadala Abu Dhabi Sail GP - Day 1 - 28 Nov 2026" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.b1871e31-cf78-4163-9092-80387cbbc34a/2/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="SonyLIV",Mubadala Abu Dhabi Sail GP - Day 1 - 28 Nov 2026
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=ad0b8934848a99d973240114e944b8ba:8999004451b594bbd82e2c16f1456f99
-https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/mvoltk48km/out/v1/491ce07183a941769054b53aa0648ed4/cenc.mpd
+https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/rasl4efgn0/out/v1/c35fdea7e21e41b8b70f38c2b8e41ab4/cenc.mpd
 
