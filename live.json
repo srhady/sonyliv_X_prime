@@ -1,13 +1,13 @@
 {
   "HeaderInfo": {
     "PlaylistName": "SonyLIV Sports Event Info",
-    "LastUpdate": "06:31 PM 28-11-2026",
+    "LastUpdate": "07:01 PM 28-11-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Md Sohanur Rahman Hady"
   },
   "Stats": {
-    "LiveCount": 1,
-    "UpcomingCount": 15
+    "LiveCount": 2,
+    "UpcomingCount": 14
   },
   "Matches": [
     {
@@ -39,13 +39,26 @@
       "match_id": "amzn1.dv.gti.5715c5d1-b0ea-4722-b2cf-e31dd40a7750",
       "title": "Chennaiyin FC vs Mumbai City FC - 28 Nov 2026",
       "synopsis": "Watch Chennaiyin FC take on Mumbai City FC in the ISL 2026-27 as both teams clash in a battle for crucial points and momentum.",
-      "status": "UPCOMING",
-      "time": "Live at 7 PM BDT",
+      "status": "LIVE",
+      "time": "7 PM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.5715c5d1-b0ea-4722-b2cf-e31dd40a7750/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
       "match_url": "https://www.primevideo.com/detail/0KB7NQ2UW1WS870I1NWMC4UQTS?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_2",
       "is_free": false,
-      "stream_url_alpha": "",
-      "drm_key": ""
+      "stream_url_alpha": {
+        "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/emqbi6otuf/out/v1/08012beb626b489fa8330d9a317a4518/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/emqbi6otuf/out/v1/08012beb626b489fa8330d9a317a4518/cenc.mpd",
+        "Akamai Server": "https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/emqbi6otuf/out/v1/08012beb626b489fa8330d9a317a4518/cenc.mpd",
+        "Cloudfront Server 1": "https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/emqbi6otuf/out/v1/08012beb626b489fa8330d9a317a4518/cenc.mpd",
+        "Cloudfront Server 2": "https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/emqbi6otuf/out/v1/08012beb626b489fa8330d9a317a4518/cenc.mpd"
+      },
+      "stream_url_bravo": {
+        "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/cctysxsdqx/out/v1/ace48752401c475bac0f40825c0c604b/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/cctysxsdqx/out/v1/ace48752401c475bac0f40825c0c604b/cenc.mpd",
+        "Akamai Server": "https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/cctysxsdqx/out/v1/ace48752401c475bac0f40825c0c604b/cenc.mpd",
+        "Cloudfront Server 1": "https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/cctysxsdqx/out/v1/ace48752401c475bac0f40825c0c604b/cenc.mpd",
+        "Cloudfront Server 2": "https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/cctysxsdqx/out/v1/ace48752401c475bac0f40825c0c604b/cenc.mpd"
+      },
+      "drm_key": "d583d50db592460b3c73a0a52583a8dc:51210ab0b2a8d5644a76e91c6d5314d9"
     },
     {
       "match_id": "amzn1.dv.gti.41ccce93-acd3-4c00-a252-c70ab198aa44",
