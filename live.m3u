@@ -1,6 +1,6 @@
 #EXTM3U
 #PLAYLIST:SonyLIV Sports Event Info
-#LAST_UPDATE:08:31 PM 29-11-2026
+#LAST_UPDATE:09:01 PM 29-11-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
 #LIVE_COUNT:2
@@ -11,12 +11,12 @@
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=da2563c4ea4756ab2a5bf7b5597b6278:e2ca2eef1d99b032edf2353434752bab
-https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/ovkadj973b/out/v1/76cef486047b4ff8a3320103c3915de9/cenc.mpd
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/ovkadj973b/out/v1/76cef486047b4ff8a3320103c3915de9/cenc.mpd
 
 #EXTINF:-1 tvg-id="amzn1.dv.gti.c980a120-9e84-485b-b6bc-8c2751ebe5c7" tvg-name="EBFC vs Mohun Bagan Super Giant - 29 Nov 2026" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.c980a120-9e84-485b-b6bc-8c2751ebe5c7/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="SonyLIV",EBFC vs Mohun Bagan Super Giant - 29 Nov 2026
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=c734d22a121ac699c79ffb89776f60a3:fb388870fb8cc69ad83155072a32adb2
-https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/d7azpeh8wy/out/v1/ea476739635f4091920d39faf81217d9/cenc.mpd
+https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/d7azpeh8wy/out/v1/ea476739635f4091920d39faf81217d9/cenc.mpd
 
