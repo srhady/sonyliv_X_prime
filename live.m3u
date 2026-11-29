@@ -1,10 +1,10 @@
 #EXTM3U
 #PLAYLIST:SonyLIV Sports Event Info
-#LAST_UPDATE:05:31 PM 29-11-2026
+#LAST_UPDATE:06:01 PM 29-11-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
 #LIVE_COUNT:3
-#UPCOMING_COUNT:7
+#UPCOMING_COUNT:8
 
 #EXTINF:-1 tvg-id="amzn1.dv.gti.461957b3-a745-42c2-be87-ba453e13b9ff" tvg-name="Sri Lanka A vs Pakistan A - Final - 29 Nov 2026" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.461957b3-a745-42c2-be87-ba453e13b9ff/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="SonyLIV",Sri Lanka A vs Pakistan A - Final - 29 Nov 2026
 #KODIPROP:inputstream=inputstream.adaptive
@@ -18,12 +18,12 @@ https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/ovkadj973b
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=f6bfe7e7e20c80cb5593272463a69397:7de70b7e6a4f8b1bef9bbb8f0b5ae7fa
-https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/5niwkapwzy/out/v1/c6fd1fd921d848d6baee5355712b460d/cenc.mpd
+https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/5niwkapwzy/out/v1/c6fd1fd921d848d6baee5355712b460d/cenc.mpd
 
 #EXTINF:-1 tvg-id="amzn1.dv.gti.da09e5db-fc9e-4cc1-b1bc-31ae1f37eaac" tvg-name="FC Goa vs Kerala Blasters FC - 29 Nov 2026" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.da09e5db-fc9e-4cc1-b1bc-31ae1f37eaac/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="SonyLIV",FC Goa vs Kerala Blasters FC - 29 Nov 2026
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=46cb20d99599065c0da8a3b5c348fd70:4bf6a8b32a21aa8b5904178aeafd9dee
-https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/b6atptumaf/out/v1/e91e7f7f4a2b4982815102cc182e2801/cenc.mpd
+https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/b6atptumaf/out/v1/e91e7f7f4a2b4982815102cc182e2801/cenc.mpd
 
