@@ -1,6 +1,6 @@
 #EXTM3U
 #PLAYLIST:SonyLIV Sports Event Info
-#LAST_UPDATE:10:31 AM 29-11-2026
+#LAST_UPDATE:11:01 AM 29-11-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
 #LIVE_COUNT:2
@@ -11,12 +11,12 @@
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=8b0bfabddc868dc016c128cb56e73fb9:d6b586cdd03fc15d134bb412c2d0f8e3
-https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/ytedwlmfmu/out/v1/46d8f424c9fb434493a36fd0723c79cc/cenc.mpd
+https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/ytedwlmfmu/out/v1/46d8f424c9fb434493a36fd0723c79cc/cenc.mpd
 
 #EXTINF:-1 tvg-id="amzn1.dv.gti.c23fa106-28a9-4d8d-9406-122bd9badd61" tvg-name="BMW Australian PGA Championship - Day 4 - 29 Nov 2026" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.c23fa106-28a9-4d8d-9406-122bd9badd61/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="SonyLIV",BMW Australian PGA Championship - Day 4 - 29 Nov 2026
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=70a0bfee128bd3e89d6822d80e954714:48355148f185893d5324b193345b88a1
-https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/m1rsiwp69u/out/v1/f3610f50ce154cf4a3ccd69582146e45/cenc.mpd
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/m1rsiwp69u/out/v1/f3610f50ce154cf4a3ccd69582146e45/cenc.mpd
 
