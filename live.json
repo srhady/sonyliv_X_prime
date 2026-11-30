@@ -1,13 +1,13 @@
 {
   "HeaderInfo": {
     "PlaylistName": "SonyLIV Sports Event Info",
-    "LastUpdate": "08:01 PM 30-11-2026",
+    "LastUpdate": "08:31 PM 30-11-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Md Sohanur Rahman Hady"
   },
   "Stats": {
     "LiveCount": 1,
-    "UpcomingCount": 10
+    "UpcomingCount": 13
   },
   "Matches": [
     {
@@ -108,13 +108,49 @@
       "drm_key": ""
     },
     {
+      "match_id": "amzn1.dv.gti.7f888592-32c3-432c-933e-c2bfa1fa4924",
+      "title": "Inter Kashi vs Mohun Bagan Super Giant - 5 Dec 2026",
+      "synopsis": "Watch Inter Kashi take on Mohun Bagan Super Giant in the ISL 2026-27 as both teams clash in a battle for crucial points and momentum.",
+      "status": "UPCOMING",
+      "time": "Sat, Dec 5 7:30 PM BDT",
+      "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.7f888592-32c3-432c-933e-c2bfa1fa4924/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+      "match_url": "https://www.primevideo.com/detail/0MPF3R00FA0IYTQBS3YU0VSOBO?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_8",
+      "is_free": false,
+      "stream_url_alpha": "",
+      "drm_key": ""
+    },
+    {
+      "match_id": "amzn1.dv.gti.8bcba03b-8a4e-4a76-ab33-d27b98362291",
+      "title": "UFC Fight Night - Adesanya vs Magomedov - 5 Dec 2026",
+      "synopsis": "Watch UFC Fight Night: Adesanya vs Magomedov, featuring an exciting night of high-octane mixed martial arts action, only on Sony LIV.",
+      "status": "UPCOMING",
+      "time": "Sat, Dec 5 11:30 PM BDT",
+      "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.8bcba03b-8a4e-4a76-ab33-d27b98362291/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+      "match_url": "https://www.primevideo.com/detail/0NFJXK1Z5RZK5OGIBDUSUVPITT?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_9",
+      "is_free": false,
+      "stream_url_alpha": "",
+      "drm_key": ""
+    },
+    {
+      "match_id": "amzn1.dv.gti.35dfe4ad-635d-4a10-90b1-bd8c45875189",
+      "title": "UFC Fight Night - Adesanya vs Magomedov - 5 Dec 2026",
+      "synopsis": "Watch UFC Fight Night: Adesanya vs Magomedov, featuring an exciting night of high-octane mixed martial arts action, only on Sony LIV.",
+      "status": "UPCOMING",
+      "time": "Sun, Dec 6 12:00 AM BDT",
+      "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.35dfe4ad-635d-4a10-90b1-bd8c45875189/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+      "match_url": "https://www.primevideo.com/detail/0ICFJHVGIMJ690B9VM35X005U1?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_10",
+      "is_free": false,
+      "stream_url_alpha": "",
+      "drm_key": ""
+    },
+    {
       "match_id": "amzn1.dv.gti.8d4ff23b-4a19-448b-9f2d-c3feb191faf7",
       "title": "Napoli vs Club Brugge - MD 6 - 8 Dec 2026",
       "synopsis": "A thrilling Matchday 6 contest awaits as Napoli meet Club Brugge. Catch the action LIVE on Sony LIV, only on Sony LIV.",
       "status": "UPCOMING",
       "time": "Tue, Dec 8 6:25 PM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.8d4ff23b-4a19-448b-9f2d-c3feb191faf7/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-      "match_url": "https://www.primevideo.com/detail/0NISBE6EW66ZVYAR5YBRCKY3NB?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_8",
+      "match_url": "https://www.primevideo.com/detail/0NISBE6EW66ZVYAR5YBRCKY3NB?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_11",
       "is_free": false,
       "stream_url_alpha": "",
       "drm_key": ""
@@ -126,7 +162,7 @@
       "status": "UPCOMING",
       "time": "Tue, Dec 8 8:25 PM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.13feed78-7459-4f78-96ea-815e93e3545b/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-      "match_url": "https://www.primevideo.com/detail/0GC85B5PRSYQDV273AJRE8UR17?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_9",
+      "match_url": "https://www.primevideo.com/detail/0GC85B5PRSYQDV273AJRE8UR17?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_12",
       "is_free": false,
       "stream_url_alpha": "",
       "drm_key": ""
@@ -138,7 +174,7 @@
       "status": "UPCOMING",
       "time": "Tue, Dec 8 11:10 PM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.76cc0953-c436-4a20-864a-a1961d01a549/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-      "match_url": "https://www.primevideo.com/detail/0M6SSVJC1UQMKQEMWLB2M9NWI1?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_10",
+      "match_url": "https://www.primevideo.com/detail/0M6SSVJC1UQMKQEMWLB2M9NWI1?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_13",
       "is_free": false,
       "stream_url_alpha": "",
       "drm_key": ""
@@ -150,7 +186,7 @@
       "status": "UPCOMING",
       "time": "Tue, Dec 8 11:10 PM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.7a42712c-9c70-4c77-a465-c4fd1a649cb0/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-      "match_url": "https://www.primevideo.com/detail/0ME6GVHU9ZHP340AHNY2NGBI5S?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_11",
+      "match_url": "https://www.primevideo.com/detail/0ME6GVHU9ZHP340AHNY2NGBI5S?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_14",
       "is_free": false,
       "stream_url_alpha": "",
       "drm_key": ""
