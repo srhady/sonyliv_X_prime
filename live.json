@@ -1,13 +1,147 @@
 {
   "HeaderInfo": {
     "PlaylistName": "SonyLIV Sports Event Info",
-    "LastUpdate": "11:31 AM 30-11-2026",
+    "LastUpdate": "12:01 PM 30-11-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Md Sohanur Rahman Hady"
   },
   "Stats": {
-    "LiveCount": 0,
-    "UpcomingCount": 0
+    "LiveCount": 1,
+    "UpcomingCount": 9
   },
-  "Matches": []
+  "Matches": [
+    {
+      "match_id": "amzn1.dv.gti.e1ca96c2-052e-4c64-8396-da2bc133de95",
+      "title": "2nd Test - Day 4 - 30 Nov 2026",
+      "synopsis": "Watch all the action from Day 4 of the 2nd Test of the India Tour of New Zealand 2026, only on Sony LIV.",
+      "status": "LIVE",
+      "time": "3:25 AM BDT",
+      "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.e1ca96c2-052e-4c64-8396-da2bc133de95/3/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+      "match_url": "https://www.primevideo.com/detail/0SIU33TPKW9F0CBE49EWN7ZFYT?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_1",
+      "is_free": false,
+      "stream_url_alpha": {
+        "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/6tadqek1eu/out/v1/4365d33ca8ce46a599e711cb98661bf6/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/6tadqek1eu/out/v1/4365d33ca8ce46a599e711cb98661bf6/cenc.mpd",
+        "Akamai Server": "https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/6tadqek1eu/out/v1/4365d33ca8ce46a599e711cb98661bf6/cenc.mpd",
+        "Cloudfront Server 1": "https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/6tadqek1eu/out/v1/4365d33ca8ce46a599e711cb98661bf6/cenc.mpd",
+        "Cloudfront Server 2": "https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/6tadqek1eu/out/v1/4365d33ca8ce46a599e711cb98661bf6/cenc.mpd"
+      },
+      "stream_url_bravo": {
+        "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/h9prp9ojck/out/v1/5debeb3e998c4ef69f69f044c3e2e6c9/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/h9prp9ojck/out/v1/5debeb3e998c4ef69f69f044c3e2e6c9/cenc.mpd",
+        "Akamai Server": "https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/h9prp9ojck/out/v1/5debeb3e998c4ef69f69f044c3e2e6c9/cenc.mpd",
+        "Cloudfront Server 1": "https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/h9prp9ojck/out/v1/5debeb3e998c4ef69f69f044c3e2e6c9/cenc.mpd",
+        "Cloudfront Server 2": "https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/h9prp9ojck/out/v1/5debeb3e998c4ef69f69f044c3e2e6c9/cenc.mpd"
+      },
+      "drm_key": "97c3b7b8cef4db4f59ab9b91b2c69a68:ef22d247c65a0f8ead4de2fbdcbccea4"
+    },
+    {
+      "match_id": "amzn1.dv.gti.ca32707e-cc7d-42bb-ae14-86049af4b65e",
+      "title": "NorthEast United FC vs Punjab FC - 30 Nov 2026",
+      "synopsis": "Watch NorthEast United FC take on Punjab FC in the ISL 2026-27 as both teams clash in a battle for crucial points and momentum.",
+      "status": "UPCOMING",
+      "time": "Live at 7:30 PM BDT",
+      "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.ca32707e-cc7d-42bb-ae14-86049af4b65e/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+      "match_url": "https://www.primevideo.com/detail/0R4JS27MR57SSMD7WFNAY9W5SU?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_2",
+      "is_free": false,
+      "stream_url_alpha": "",
+      "drm_key": ""
+    },
+    {
+      "match_id": "amzn1.dv.gti.85094d94-ea3f-4b5b-91f0-b044cb31dd63",
+      "title": "2nd Test - Day 5 - 1 Dec 2026",
+      "synopsis": "Watch all the action from Day 5 of the 2nd Test of the India Tour of New Zealand 2026, only on Sony LIV.",
+      "status": "UPCOMING",
+      "time": "Tomorrow 3:25 AM BDT",
+      "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.85094d94-ea3f-4b5b-91f0-b044cb31dd63/3/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+      "match_url": "https://www.primevideo.com/detail/0N15BZSVZ3T1692TUONBETBJOJ?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_3",
+      "is_free": false,
+      "stream_url_alpha": "",
+      "drm_key": ""
+    },
+    {
+      "match_id": "amzn1.dv.gti.a1e6d88a-3339-4bc8-a282-5d8ae5894389",
+      "title": "Odisha FC vs Bengaluru FC - 4 Dec 2026",
+      "synopsis": "Watch Odisha FC take on Bengaluru FC in the ISL 2026-27 as both teams clash in a battle for crucial points and momentum.",
+      "status": "UPCOMING",
+      "time": "Fri, Dec 4 5 PM BDT",
+      "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.a1e6d88a-3339-4bc8-a282-5d8ae5894389/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+      "match_url": "https://www.primevideo.com/detail/0OQO2IBVUXGN0YR49RLYZQMMX5?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_4",
+      "is_free": false,
+      "stream_url_alpha": "",
+      "drm_key": ""
+    },
+    {
+      "match_id": "amzn1.dv.gti.b2868bed-6d0e-4c7c-89f0-47893856019b",
+      "title": "East Bengal FC vs Punjab FC - 5 Dec 2026",
+      "synopsis": "Watch East Bengal FC take on Punjab FC in the ISL 2026-27 as both teams clash in a battle for crucial points and momentum.",
+      "status": "UPCOMING",
+      "time": "Fri, Dec 4 7:30 PM BDT",
+      "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.b2868bed-6d0e-4c7c-89f0-47893856019b/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+      "match_url": "https://www.primevideo.com/detail/0PQ3JZQGXJEIT7BFMMFQW241AZ?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_5",
+      "is_free": false,
+      "stream_url_alpha": "",
+      "drm_key": ""
+    },
+    {
+      "match_id": "amzn1.dv.gti.5213aa09-5ca9-43f4-a024-f673414c5eb8",
+      "title": "FC Goa vs Mumbai City FC - 5 Dec 2026",
+      "synopsis": "Watch FC Goa take on Mumbai City FC in the ISL 2026-27 as both teams clash in a battle for crucial points and momentum.",
+      "status": "UPCOMING",
+      "time": "Sat, Dec 5 5 PM BDT",
+      "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.5213aa09-5ca9-43f4-a024-f673414c5eb8/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+      "match_url": "https://www.primevideo.com/detail/0K0JE8ER0OVHZ6WAXEAIXO9588?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_6",
+      "is_free": false,
+      "stream_url_alpha": "",
+      "drm_key": ""
+    },
+    {
+      "match_id": "amzn1.dv.gti.8d4ff23b-4a19-448b-9f2d-c3feb191faf7",
+      "title": "Napoli vs Club Brugge - MD 6 - 8 Dec 2026",
+      "synopsis": "A thrilling Matchday 6 contest awaits as Napoli meet Club Brugge. Catch the action LIVE on Sony LIV, only on Sony LIV.",
+      "status": "UPCOMING",
+      "time": "Tue, Dec 8 6:25 PM BDT",
+      "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.8d4ff23b-4a19-448b-9f2d-c3feb191faf7/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+      "match_url": "https://www.primevideo.com/detail/0NISBE6EW66ZVYAR5YBRCKY3NB?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_7",
+      "is_free": false,
+      "stream_url_alpha": "",
+      "drm_key": ""
+    },
+    {
+      "match_id": "amzn1.dv.gti.13feed78-7459-4f78-96ea-815e93e3545b",
+      "title": "Bayern Munich vs Slavia Praha - MD 6 - 8 Dec 2026",
+      "synopsis": "A thrilling Matchday 6 contest awaits as Bayern Munich meet Slavia Praha. Catch the action LIVE on Sony LIV, only on Sony LIV.",
+      "status": "UPCOMING",
+      "time": "Tue, Dec 8 8:25 PM BDT",
+      "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.13feed78-7459-4f78-96ea-815e93e3545b/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+      "match_url": "https://www.primevideo.com/detail/0GC85B5PRSYQDV273AJRE8UR17?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_8",
+      "is_free": false,
+      "stream_url_alpha": "",
+      "drm_key": ""
+    },
+    {
+      "match_id": "amzn1.dv.gti.76cc0953-c436-4a20-864a-a1961d01a549",
+      "title": "Villarreal vs Sabah FC - 8 Dec 2026",
+      "synopsis": "Watch Villarreal CF take on Sabah FC in the UEFA Champions League 2026-27 as two European contenders battle for crucial league-phase points.",
+      "status": "UPCOMING",
+      "time": "Tue, Dec 8 11:10 PM BDT",
+      "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.76cc0953-c436-4a20-864a-a1961d01a549/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+      "match_url": "https://www.primevideo.com/detail/0M6SSVJC1UQMKQEMWLB2M9NWI1?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_9",
+      "is_free": false,
+      "stream_url_alpha": "",
+      "drm_key": ""
+    },
+    {
+      "match_id": "amzn1.dv.gti.7a42712c-9c70-4c77-a465-c4fd1a649cb0",
+      "title": "Viking FK vs Feyenoord - MD 6 - 8 Dec 2026",
+      "synopsis": "Watch Viking FK take on Feyenoord in the UEFA Champions League 2026-27 as two European contenders battle for crucial league-phase points.",
+      "status": "UPCOMING",
+      "time": "Tue, Dec 8 11:10 PM BDT",
+      "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.7a42712c-9c70-4c77-a465-c4fd1a649cb0/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+      "match_url": "https://www.primevideo.com/detail/0ME6GVHU9ZHP340AHNY2NGBI5S?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_10",
+      "is_free": false,
+      "stream_url_alpha": "",
+      "drm_key": ""
+    }
+  ]
 }
