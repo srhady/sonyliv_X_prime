@@ -1,13 +1,13 @@
 {
   "HeaderInfo": {
     "PlaylistName": "SonyLIV Sports Event Info",
-    "LastUpdate": "09:01 PM 30-11-2026",
+    "LastUpdate": "09:31 PM 30-11-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Md Sohanur Rahman Hady"
   },
   "Stats": {
     "LiveCount": 3,
-    "UpcomingCount": 11
+    "UpcomingCount": 13
   },
   "Matches": [
     {
@@ -170,13 +170,37 @@
       "drm_key": ""
     },
     {
+      "match_id": "amzn1.dv.gti.a01b77f4-a4df-4391-bdb1-b287f12cc405",
+      "title": "Kerala Blasters FC vs Churchill Brothers FC - 6 Dec 2026",
+      "synopsis": "Watch Kerala Blasters FC take on Churchill Brothers FC in the ISL 2026-27 as both teams clash in a battle for crucial points and momentum.",
+      "status": "UPCOMING",
+      "time": "Sun, Dec 6 5 PM BDT",
+      "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.a01b77f4-a4df-4391-bdb1-b287f12cc405/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+      "match_url": "https://www.primevideo.com/detail/0OMUDZR5JA8R6OBOCEUOB0T3PH?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_11",
+      "is_free": false,
+      "stream_url_alpha": "",
+      "drm_key": ""
+    },
+    {
+      "match_id": "amzn1.dv.gti.5d00c847-96e1-4cbc-b624-8494b3cc52cb",
+      "title": "NorthEast United FC vs Chennaiyin FC - 6 Dec 2026",
+      "synopsis": "Watch NorthEast United FC take on Chennaiyin FC in the ISL 2026-27 as both teams clash in a battle for crucial points and momentum.",
+      "status": "UPCOMING",
+      "time": "Sun, Dec 6 7:30 PM BDT",
+      "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.5d00c847-96e1-4cbc-b624-8494b3cc52cb/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+      "match_url": "https://www.primevideo.com/detail/0KNTQ4U5I4UMOP6E78AE34N6X7?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_12",
+      "is_free": false,
+      "stream_url_alpha": "",
+      "drm_key": ""
+    },
+    {
       "match_id": "amzn1.dv.gti.8d4ff23b-4a19-448b-9f2d-c3feb191faf7",
       "title": "Napoli vs Club Brugge - MD 6 - 8 Dec 2026",
       "synopsis": "A thrilling Matchday 6 contest awaits as Napoli meet Club Brugge. Catch the action LIVE on Sony LIV, only on Sony LIV.",
       "status": "UPCOMING",
       "time": "Tue, Dec 8 6:25 PM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.8d4ff23b-4a19-448b-9f2d-c3feb191faf7/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-      "match_url": "https://www.primevideo.com/detail/0NISBE6EW66ZVYAR5YBRCKY3NB?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_11",
+      "match_url": "https://www.primevideo.com/detail/0NISBE6EW66ZVYAR5YBRCKY3NB?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_13",
       "is_free": false,
       "stream_url_alpha": "",
       "drm_key": ""
@@ -188,7 +212,7 @@
       "status": "UPCOMING",
       "time": "Tue, Dec 8 8:25 PM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.13feed78-7459-4f78-96ea-815e93e3545b/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-      "match_url": "https://www.primevideo.com/detail/0GC85B5PRSYQDV273AJRE8UR17?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_12",
+      "match_url": "https://www.primevideo.com/detail/0GC85B5PRSYQDV273AJRE8UR17?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_14",
       "is_free": false,
       "stream_url_alpha": "",
       "drm_key": ""
@@ -200,7 +224,7 @@
       "status": "UPCOMING",
       "time": "Tue, Dec 8 11:10 PM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.76cc0953-c436-4a20-864a-a1961d01a549/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-      "match_url": "https://www.primevideo.com/detail/0M6SSVJC1UQMKQEMWLB2M9NWI1?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_13",
+      "match_url": "https://www.primevideo.com/detail/0M6SSVJC1UQMKQEMWLB2M9NWI1?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_15",
       "is_free": false,
       "stream_url_alpha": "",
       "drm_key": ""
@@ -212,7 +236,7 @@
       "status": "UPCOMING",
       "time": "Tue, Dec 8 11:10 PM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.7a42712c-9c70-4c77-a465-c4fd1a649cb0/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-      "match_url": "https://www.primevideo.com/detail/0ME6GVHU9ZHP340AHNY2NGBI5S?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_14",
+      "match_url": "https://www.primevideo.com/detail/0ME6GVHU9ZHP340AHNY2NGBI5S?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_16",
       "is_free": false,
       "stream_url_alpha": "",
       "drm_key": ""
