@@ -1,17 +1,10 @@
 #EXTM3U
 #PLAYLIST:SonyLIV Sports Event Info
-#LAST_UPDATE:09:31 PM 30-11-2026
+#LAST_UPDATE:10:31 PM 30-11-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
-#LIVE_COUNT:3
+#LIVE_COUNT:2
 #UPCOMING_COUNT:13
-
-#EXTINF:-1 tvg-id="amzn1.dv.gti.ca32707e-cc7d-42bb-ae14-86049af4b65e" tvg-name="NorthEast United FC vs Punjab FC - 30 Nov 2026" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.ca32707e-cc7d-42bb-ae14-86049af4b65e/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="SonyLIV",NorthEast United FC vs Punjab FC - 30 Nov 2026
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=9f40d7ddc80108f6ff24ff364250e833:a4092d0abde84345a91b1ec7bfbeac2a
-https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/alaxtguvaq/out/v1/ef3b0edd6a594ed8b5d48a84adedf21e/cenc.mpd
 
 #EXTINF:-1 tvg-id="amzn1.dv.gti.6417b32e-ce80-4dbf-9ca8-68d9ffc570ea" tvg-name="Kaun Banega Crorepati" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.6417b32e-ce80-4dbf-9ca8-68d9ffc570ea/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="SonyLIV",Kaun Banega Crorepati
 #KODIPROP:inputstream=inputstream.adaptive
@@ -25,5 +18,5 @@ https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/vzdnqlbneb/
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=2f08d67f66702bcfd73b71826894e345:a29614223fcf6c8710124d9614e930b6
-https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/txrpgftxa0/out/v1/4f6d0a9e72f64063a4e07653a312e6cb/cenc.mpd
+https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/txrpgftxa0/out/v1/4f6d0a9e72f64063a4e07653a312e6cb/cenc.mpd
 
