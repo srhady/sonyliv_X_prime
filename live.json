@@ -1,26 +1,39 @@
 {
   "HeaderInfo": {
     "PlaylistName": "SonyLIV Sports Event Info",
-    "LastUpdate": "07:01 PM 30-11-2026",
+    "LastUpdate": "07:31 PM 30-11-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Md Sohanur Rahman Hady"
   },
   "Stats": {
-    "LiveCount": 0,
-    "UpcomingCount": 11
+    "LiveCount": 1,
+    "UpcomingCount": 10
   },
   "Matches": [
     {
       "match_id": "amzn1.dv.gti.ca32707e-cc7d-42bb-ae14-86049af4b65e",
       "title": "NorthEast United FC vs Punjab FC - 30 Nov 2026",
       "synopsis": "Watch NorthEast United FC take on Punjab FC in the ISL 2026-27 as both teams clash in a battle for crucial points and momentum.",
-      "status": "UPCOMING",
-      "time": "Live at 7:30 PM BDT",
+      "status": "LIVE",
+      "time": "7:30 PM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.ca32707e-cc7d-42bb-ae14-86049af4b65e/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
       "match_url": "https://www.primevideo.com/detail/0R4JS27MR57SSMD7WFNAY9W5SU?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_1",
       "is_free": false,
-      "stream_url_alpha": "",
-      "drm_key": ""
+      "stream_url_alpha": {
+        "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/alaxtguvaq/out/v1/ef3b0edd6a594ed8b5d48a84adedf21e/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/alaxtguvaq/out/v1/ef3b0edd6a594ed8b5d48a84adedf21e/cenc.mpd",
+        "Akamai Server": "https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/alaxtguvaq/out/v1/ef3b0edd6a594ed8b5d48a84adedf21e/cenc.mpd",
+        "Cloudfront Server 1": "https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/alaxtguvaq/out/v1/ef3b0edd6a594ed8b5d48a84adedf21e/cenc.mpd",
+        "Cloudfront Server 2": "https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/alaxtguvaq/out/v1/ef3b0edd6a594ed8b5d48a84adedf21e/cenc.mpd"
+      },
+      "stream_url_bravo": {
+        "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/vc8t3bdhzw/out/v1/e11799d83e264bac80e9a41a0217ba1b/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/vc8t3bdhzw/out/v1/e11799d83e264bac80e9a41a0217ba1b/cenc.mpd",
+        "Akamai Server": "https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/vc8t3bdhzw/out/v1/e11799d83e264bac80e9a41a0217ba1b/cenc.mpd",
+        "Cloudfront Server 1": "https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/vc8t3bdhzw/out/v1/e11799d83e264bac80e9a41a0217ba1b/cenc.mpd",
+        "Cloudfront Server 2": "https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/vc8t3bdhzw/out/v1/e11799d83e264bac80e9a41a0217ba1b/cenc.mpd"
+      },
+      "drm_key": "9f40d7ddc80108f6ff24ff364250e833:a4092d0abde84345a91b1ec7bfbeac2a"
     },
     {
       "match_id": "amzn1.dv.gti.6417b32e-ce80-4dbf-9ca8-68d9ffc570ea",
