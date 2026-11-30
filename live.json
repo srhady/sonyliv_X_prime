@@ -1,13 +1,13 @@
 {
   "HeaderInfo": {
     "PlaylistName": "SonyLIV Sports Event Info",
-    "LastUpdate": "08:31 PM 30-11-2026",
+    "LastUpdate": "09:01 PM 30-11-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Md Sohanur Rahman Hady"
   },
   "Stats": {
-    "LiveCount": 1,
-    "UpcomingCount": 13
+    "LiveCount": 3,
+    "UpcomingCount": 11
   },
   "Matches": [
     {
@@ -39,25 +39,51 @@
       "match_id": "amzn1.dv.gti.6417b32e-ce80-4dbf-9ca8-68d9ffc570ea",
       "title": "Kaun Banega Crorepati",
       "synopsis": "KBC Season 18 on Sony LIV! Join Amitabh Bachchan as India's biggest quiz show returns. Play along live, answer in real time, win prizes.",
-      "status": "UPCOMING",
-      "time": "Live at 9 PM BDT",
+      "status": "LIVE",
+      "time": "9 PM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.6417b32e-ce80-4dbf-9ca8-68d9ffc570ea/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
       "match_url": "https://www.primevideo.com/detail/0L2XOFZ50K9RHGVHLVATC5LHII?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_2",
       "is_free": false,
-      "stream_url_alpha": "",
-      "drm_key": ""
+      "stream_url_alpha": {
+        "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/vzdnqlbneb/out/v1/7e3bea6a34574ab8923140dd505908f8/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/vzdnqlbneb/out/v1/7e3bea6a34574ab8923140dd505908f8/cenc.mpd",
+        "Akamai Server": "https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/vzdnqlbneb/out/v1/7e3bea6a34574ab8923140dd505908f8/cenc.mpd",
+        "Cloudfront Server 1": "https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/vzdnqlbneb/out/v1/7e3bea6a34574ab8923140dd505908f8/cenc.mpd",
+        "Cloudfront Server 2": "https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/vzdnqlbneb/out/v1/7e3bea6a34574ab8923140dd505908f8/cenc.mpd"
+      },
+      "stream_url_bravo": {
+        "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/f6uinyxqy0/out/v1/f37c5dfc89924374a81a1b8ee4daecc0/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/f6uinyxqy0/out/v1/f37c5dfc89924374a81a1b8ee4daecc0/cenc.mpd",
+        "Akamai Server": "https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/f6uinyxqy0/out/v1/f37c5dfc89924374a81a1b8ee4daecc0/cenc.mpd",
+        "Cloudfront Server 1": "https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/f6uinyxqy0/out/v1/f37c5dfc89924374a81a1b8ee4daecc0/cenc.mpd",
+        "Cloudfront Server 2": "https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/f6uinyxqy0/out/v1/f37c5dfc89924374a81a1b8ee4daecc0/cenc.mpd"
+      },
+      "drm_key": "5ee7549687332e02f95c30d7e28138d6:dff78dd7d40405cbd3a5ebc1b37df090"
     },
     {
       "match_id": "amzn1.dv.gti.d31c5b69-1be0-4e69-ac34-433dfb40beca",
       "title": "Kon Honaar Crorepati",
       "synopsis": "Hosted by Madhuri Dixit, Kon Honar Crorepati tests knowledge, courage and strategy for a chance to win big.",
-      "status": "UPCOMING",
-      "time": "Live at 9 PM BDT",
+      "status": "LIVE",
+      "time": "9 PM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.d31c5b69-1be0-4e69-ac34-433dfb40beca/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
       "match_url": "https://www.primevideo.com/detail/0RNJP4TBYGU3HMZLF155QUGDL6?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_3",
       "is_free": false,
-      "stream_url_alpha": "",
-      "drm_key": ""
+      "stream_url_alpha": {
+        "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/txrpgftxa0/out/v1/4f6d0a9e72f64063a4e07653a312e6cb/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/txrpgftxa0/out/v1/4f6d0a9e72f64063a4e07653a312e6cb/cenc.mpd",
+        "Akamai Server": "https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/txrpgftxa0/out/v1/4f6d0a9e72f64063a4e07653a312e6cb/cenc.mpd",
+        "Cloudfront Server 1": "https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/txrpgftxa0/out/v1/4f6d0a9e72f64063a4e07653a312e6cb/cenc.mpd",
+        "Cloudfront Server 2": "https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/txrpgftxa0/out/v1/4f6d0a9e72f64063a4e07653a312e6cb/cenc.mpd"
+      },
+      "stream_url_bravo": {
+        "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/s1ioar1slf/out/v1/e1200fa2a3ea4b1c9636c75edefeefec/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/s1ioar1slf/out/v1/e1200fa2a3ea4b1c9636c75edefeefec/cenc.mpd",
+        "Akamai Server": "https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/s1ioar1slf/out/v1/e1200fa2a3ea4b1c9636c75edefeefec/cenc.mpd",
+        "Cloudfront Server 1": "https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/s1ioar1slf/out/v1/e1200fa2a3ea4b1c9636c75edefeefec/cenc.mpd",
+        "Cloudfront Server 2": "https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/s1ioar1slf/out/v1/e1200fa2a3ea4b1c9636c75edefeefec/cenc.mpd"
+      },
+      "drm_key": "2f08d67f66702bcfd73b71826894e345:a29614223fcf6c8710124d9614e930b6"
     },
     {
       "match_id": "amzn1.dv.gti.85094d94-ea3f-4b5b-91f0-b044cb31dd63",
