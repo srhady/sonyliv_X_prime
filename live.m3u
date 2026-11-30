@@ -1,8 +1,15 @@
 #EXTM3U
 #PLAYLIST:SonyLIV Sports Event Info
-#LAST_UPDATE:03:01 AM 01-12-2026
+#LAST_UPDATE:03:31 AM 01-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
-#LIVE_COUNT:0
-#UPCOMING_COUNT:13
+#LIVE_COUNT:1
+#UPCOMING_COUNT:12
+
+#EXTINF:-1 tvg-id="amzn1.dv.gti.85094d94-ea3f-4b5b-91f0-b044cb31dd63" tvg-name="2nd Test - Day 5 - 1 Dec 2026" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.85094d94-ea3f-4b5b-91f0-b044cb31dd63/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="SonyLIV",2nd Test - Day 5 - 1 Dec 2026
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1b675a7480ee016e64d79b7f76fd1312:8deba1529d0c7d3119108e2ba136a5a4
+https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/hed8mh05ti/out/v1/6cd1914a64e64eebad539bfb21bb830a/cenc.mpd
 
