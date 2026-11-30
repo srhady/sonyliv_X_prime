@@ -1,22 +1,8 @@
 #EXTM3U
 #PLAYLIST:SonyLIV Sports Event Info
-#LAST_UPDATE:11:31 PM 30-11-2026
+#LAST_UPDATE:12:01 AM 01-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
-#LIVE_COUNT:2
+#LIVE_COUNT:0
 #UPCOMING_COUNT:13
-
-#EXTINF:-1 tvg-id="amzn1.dv.gti.6417b32e-ce80-4dbf-9ca8-68d9ffc570ea" tvg-name="Kaun Banega Crorepati" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.6417b32e-ce80-4dbf-9ca8-68d9ffc570ea/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="SonyLIV",Kaun Banega Crorepati
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=5ee7549687332e02f95c30d7e28138d6:dff78dd7d40405cbd3a5ebc1b37df090
-https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/vzdnqlbneb/out/v1/7e3bea6a34574ab8923140dd505908f8/cenc.mpd
-
-#EXTINF:-1 tvg-id="amzn1.dv.gti.d31c5b69-1be0-4e69-ac34-433dfb40beca" tvg-name="Kon Honaar Crorepati" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.d31c5b69-1be0-4e69-ac34-433dfb40beca/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="SonyLIV",Kon Honaar Crorepati
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=2f08d67f66702bcfd73b71826894e345:a29614223fcf6c8710124d9614e930b6
-https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/txrpgftxa0/out/v1/4f6d0a9e72f64063a4e07653a312e6cb/cenc.mpd
 
