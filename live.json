@@ -1,71 +1,21 @@
 {
   "HeaderInfo": {
     "PlaylistName": "SonyLIV Sports Event Info",
-    "LastUpdate": "11:31 PM 01-12-2026",
+    "LastUpdate": "12:01 AM 02-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Md Sohanur Rahman Hady"
   },
   "Stats": {
-    "LiveCount": 2,
+    "LiveCount": 0,
     "UpcomingCount": 18
   },
   "Matches": [
-    {
-      "match_id": "amzn1.dv.gti.40668054-e1ba-4baf-b599-c07b45259925",
-      "title": "Kaun Banega Crorepati",
-      "synopsis": "KBC Season 18 on Sony LIV! Join Amitabh Bachchan as India's biggest quiz show returns. Play along live, answer in real time, win prizes.",
-      "status": "LIVE",
-      "time": "9 PM BDT",
-      "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.40668054-e1ba-4baf-b599-c07b45259925/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-      "match_url": "https://www.primevideo.com/detail/0IYV5CLJ5QWBVD74RJ3K6NOAAT?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_1",
-      "is_free": false,
-      "stream_url_alpha": {
-        "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/yvhdfwzzzw/out/v1/b3ab9255dea0432296b64cbe7338fda8/cenc.mpd",
-        "Amazon Server": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/yvhdfwzzzw/out/v1/b3ab9255dea0432296b64cbe7338fda8/cenc.mpd",
-        "Akamai Server": "https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/yvhdfwzzzw/out/v1/b3ab9255dea0432296b64cbe7338fda8/cenc.mpd",
-        "Cloudfront Server 1": "https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/yvhdfwzzzw/out/v1/b3ab9255dea0432296b64cbe7338fda8/cenc.mpd",
-        "Cloudfront Server 2": "https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/yvhdfwzzzw/out/v1/b3ab9255dea0432296b64cbe7338fda8/cenc.mpd"
-      },
-      "stream_url_bravo": {
-        "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/whwbtgqrbq/out/v1/24c76bd5e12943b9bd05c6d322eca8a0/cenc.mpd",
-        "Amazon Server": "https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/whwbtgqrbq/out/v1/24c76bd5e12943b9bd05c6d322eca8a0/cenc.mpd",
-        "Akamai Server": "https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/whwbtgqrbq/out/v1/24c76bd5e12943b9bd05c6d322eca8a0/cenc.mpd",
-        "Cloudfront Server 1": "https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/whwbtgqrbq/out/v1/24c76bd5e12943b9bd05c6d322eca8a0/cenc.mpd",
-        "Cloudfront Server 2": "https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/whwbtgqrbq/out/v1/24c76bd5e12943b9bd05c6d322eca8a0/cenc.mpd"
-      },
-      "drm_key": "f580df8f67101aff542dcc97bfdf0d1d:c1caf589af4d9abc1ff3a201c8f9dd61"
-    },
-    {
-      "match_id": "amzn1.dv.gti.75967ef1-518d-4c13-b696-44e954f12050",
-      "title": "Kon Honaar Crorepati",
-      "synopsis": "Hosted by Madhuri Dixit, Kon Honar Crorepati tests knowledge, courage and strategy for a chance to win big.",
-      "status": "LIVE",
-      "time": "9 PM BDT",
-      "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.75967ef1-518d-4c13-b696-44e954f12050/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-      "match_url": "https://www.primevideo.com/detail/0M4811LL68NTA32E9ONAGB3MMO?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_2",
-      "is_free": false,
-      "stream_url_alpha": {
-        "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/5gdzbqqa80/out/v1/52d3988f6e76439982baeaf631fe2db4/cenc.mpd",
-        "Amazon Server": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/5gdzbqqa80/out/v1/52d3988f6e76439982baeaf631fe2db4/cenc.mpd",
-        "Akamai Server": "https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/5gdzbqqa80/out/v1/52d3988f6e76439982baeaf631fe2db4/cenc.mpd",
-        "Cloudfront Server 1": "https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/5gdzbqqa80/out/v1/52d3988f6e76439982baeaf631fe2db4/cenc.mpd",
-        "Cloudfront Server 2": "https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/5gdzbqqa80/out/v1/52d3988f6e76439982baeaf631fe2db4/cenc.mpd"
-      },
-      "stream_url_bravo": {
-        "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/kohjtvtdqh/out/v1/c1cba883239540e5aa543b6faf02ffeb/cenc.mpd",
-        "Amazon Server": "https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/kohjtvtdqh/out/v1/c1cba883239540e5aa543b6faf02ffeb/cenc.mpd",
-        "Akamai Server": "https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/kohjtvtdqh/out/v1/c1cba883239540e5aa543b6faf02ffeb/cenc.mpd",
-        "Cloudfront Server 1": "https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/kohjtvtdqh/out/v1/c1cba883239540e5aa543b6faf02ffeb/cenc.mpd",
-        "Cloudfront Server 2": "https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/kohjtvtdqh/out/v1/c1cba883239540e5aa543b6faf02ffeb/cenc.mpd"
-      },
-      "drm_key": "d5eada648825e13c83fa8ac9c7e5f69e:cee672b38d6ba581f428cdf2b1cf9c40"
-    },
     {
       "match_id": "amzn1.dv.gti.b6c2697b-24be-4725-ad1c-a7bcae69f804",
       "title": "Capital.com Australian Open - Day 1 - 3 Dec 2026",
       "synopsis": "Watch all the action from Capital.com Australian Open Day 1, LIVE on Sony LIV.",
       "status": "UPCOMING",
-      "time": "Thu, Dec 3 8 AM BDT",
+      "time": "Tomorrow 8 AM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.b6c2697b-24be-4725-ad1c-a7bcae69f804/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
       "match_url": "https://www.primevideo.com/detail/0PZ4EIF94LY4BFLVWXEBQMR3ES?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_3",
       "is_free": false,
@@ -77,7 +27,7 @@
       "title": "Nedbank Golf Challenge - Day 1 - 3 Dec 2026",
       "synopsis": "Watch all the action from Nedbank Golf Challenge Day 1, LIVE on Sony LIV.",
       "status": "UPCOMING",
-      "time": "Thu, Dec 3 2:30 PM BDT",
+      "time": "Tomorrow 2:30 PM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.93c09179-e11c-4f01-a36b-b38b3e04d10a/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
       "match_url": "https://www.primevideo.com/detail/0NWIFFMI4TI182EDXS5EJQV4ZU?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_4",
       "is_free": false,
