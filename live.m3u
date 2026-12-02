@@ -1,6 +1,6 @@
 #EXTM3U
 #PLAYLIST:SonyLIV Sports Event Info
-#LAST_UPDATE:10:31 PM 02-12-2026
+#LAST_UPDATE:11:01 PM 02-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
 #LIVE_COUNT:2
@@ -11,7 +11,7 @@
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=34d0a237b2741453fc0ec85a4ac6c3ec:4c4e7917404433c154a964ad80cd7ef2
-https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/tih0bso8f4/out/v1/0eeba7d3bae9449faf31b25f3b0a0ec9/cenc.mpd
+https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/tih0bso8f4/out/v1/0eeba7d3bae9449faf31b25f3b0a0ec9/cenc.mpd
 
 #EXTINF:-1 tvg-id="amzn1.dv.gti.ed32cfb9-f218-4ede-8192-2fc5a21335b7" tvg-name="Kon Honaar Crorepati" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.ed32cfb9-f218-4ede-8192-2fc5a21335b7/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="SonyLIV",Kon Honaar Crorepati
 #KODIPROP:inputstream=inputstream.adaptive
