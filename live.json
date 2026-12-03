@@ -1,63 +1,64 @@
 {
   "HeaderInfo": {
     "PlaylistName": "SonyLIV Sports Event Info",
-    "LastUpdate": "08:31 PM 03-12-2026",
+    "LastUpdate": "09:01 PM 03-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Md Sohanur Rahman Hady"
   },
   "Stats": {
-    "LiveCount": 1,
-    "UpcomingCount": 19
+    "LiveCount": 2,
+    "UpcomingCount": 18
   },
   "Matches": [
-    {
-      "match_id": "amzn1.dv.gti.93c09179-e11c-4f01-a36b-b38b3e04d10a",
-      "title": "Nedbank Golf Challenge - Day 1 - 3 Dec 2026",
-      "synopsis": "Watch all the action from Nedbank Golf Challenge Day 1, LIVE on Sony LIV.",
-      "status": "LIVE",
-      "time": "2:30 PM BDT",
-      "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.93c09179-e11c-4f01-a36b-b38b3e04d10a/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-      "match_url": "https://www.primevideo.com/detail/0NWIFFMI4TI182EDXS5EJQV4ZU?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_1",
-      "is_free": false,
-      "stream_url_alpha": {
-        "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/sbp9lyggll/out/v1/b935e5bf889346bbb3040b09138a57ad/cenc.mpd",
-        "Amazon Server": "https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/sbp9lyggll/out/v1/b935e5bf889346bbb3040b09138a57ad/cenc.mpd",
-        "Akamai Server": "https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/sbp9lyggll/out/v1/b935e5bf889346bbb3040b09138a57ad/cenc.mpd",
-        "Cloudfront Server 1": "https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/sbp9lyggll/out/v1/b935e5bf889346bbb3040b09138a57ad/cenc.mpd",
-        "Cloudfront Server 2": "https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/sbp9lyggll/out/v1/b935e5bf889346bbb3040b09138a57ad/cenc.mpd"
-      },
-      "stream_url_bravo": {
-        "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/7sxivllelu/out/v1/5f9e5deb4c294d6f84b59ab8d7c35cf4/cenc.mpd",
-        "Amazon Server": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/7sxivllelu/out/v1/5f9e5deb4c294d6f84b59ab8d7c35cf4/cenc.mpd",
-        "Akamai Server": "https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/7sxivllelu/out/v1/5f9e5deb4c294d6f84b59ab8d7c35cf4/cenc.mpd",
-        "Cloudfront Server 1": "https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/7sxivllelu/out/v1/5f9e5deb4c294d6f84b59ab8d7c35cf4/cenc.mpd",
-        "Cloudfront Server 2": "https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/7sxivllelu/out/v1/5f9e5deb4c294d6f84b59ab8d7c35cf4/cenc.mpd"
-      },
-      "drm_key": "ec8fc0096b7c8c2cb3fc04dcfa50580d:14bc9d3104981aa6424397b5122c10f1"
-    },
     {
       "match_id": "amzn1.dv.gti.1b3b09ba-ed1f-49cc-bc07-cab315ad308a",
       "title": "Kaun Banega Crorepati",
       "synopsis": "KBC Season 18 on Sony LIV! Join Amitabh Bachchan as India's biggest quiz show returns. Play along live, answer in real time, win prizes.",
-      "status": "UPCOMING",
-      "time": "Live at 9 PM BDT",
+      "status": "LIVE",
+      "time": "9 PM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.1b3b09ba-ed1f-49cc-bc07-cab315ad308a/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-      "match_url": "https://www.primevideo.com/detail/0GRN8WZJQ57FU0OJYWB9ZVP85M?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_2",
+      "match_url": "https://www.primevideo.com/detail/0GRN8WZJQ57FU0OJYWB9ZVP85M?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_1",
       "is_free": false,
-      "stream_url_alpha": "",
-      "drm_key": ""
+      "stream_url_alpha": {
+        "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/zmqposetzq/out/v1/026135d920af43b8be59e374604a7005/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/zmqposetzq/out/v1/026135d920af43b8be59e374604a7005/cenc.mpd",
+        "Akamai Server": "https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/zmqposetzq/out/v1/026135d920af43b8be59e374604a7005/cenc.mpd",
+        "Cloudfront Server 1": "https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/zmqposetzq/out/v1/026135d920af43b8be59e374604a7005/cenc.mpd",
+        "Cloudfront Server 2": "https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/zmqposetzq/out/v1/026135d920af43b8be59e374604a7005/cenc.mpd"
+      },
+      "stream_url_bravo": {
+        "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/x939pgseg3/out/v1/4ebbf314c14e468f9d4925cc9dbedef7/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/x939pgseg3/out/v1/4ebbf314c14e468f9d4925cc9dbedef7/cenc.mpd",
+        "Akamai Server": "https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/x939pgseg3/out/v1/4ebbf314c14e468f9d4925cc9dbedef7/cenc.mpd",
+        "Cloudfront Server 1": "https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/x939pgseg3/out/v1/4ebbf314c14e468f9d4925cc9dbedef7/cenc.mpd",
+        "Cloudfront Server 2": "https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/x939pgseg3/out/v1/4ebbf314c14e468f9d4925cc9dbedef7/cenc.mpd"
+      },
+      "drm_key": "0f60b2e74991bf4c0f5cd035192d5cc2:9ef38965ca586e1d6f158e666299da7a"
     },
     {
       "match_id": "amzn1.dv.gti.b5aa4f1c-6b85-4007-afef-7b80a757a9dd",
       "title": "Kon Honaar Crorepati",
       "synopsis": "Hosted by Madhuri Dixit, Kon Honar Crorepati tests knowledge, courage and strategy for a chance to win big.",
-      "status": "UPCOMING",
-      "time": "Live at 9 PM BDT",
+      "status": "LIVE",
+      "time": "9 PM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.b5aa4f1c-6b85-4007-afef-7b80a757a9dd/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-      "match_url": "https://www.primevideo.com/detail/0PWSGATWCOOX8KO6JDNCC87NBX?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_3",
+      "match_url": "https://www.primevideo.com/detail/0PWSGATWCOOX8KO6JDNCC87NBX?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_2",
       "is_free": false,
-      "stream_url_alpha": "",
-      "drm_key": ""
+      "stream_url_alpha": {
+        "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/npjppxsza3/out/v1/a300536a77564ff78697902d5683291c/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/npjppxsza3/out/v1/a300536a77564ff78697902d5683291c/cenc.mpd",
+        "Akamai Server": "https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/npjppxsza3/out/v1/a300536a77564ff78697902d5683291c/cenc.mpd",
+        "Cloudfront Server 1": "https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/npjppxsza3/out/v1/a300536a77564ff78697902d5683291c/cenc.mpd",
+        "Cloudfront Server 2": "https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/npjppxsza3/out/v1/a300536a77564ff78697902d5683291c/cenc.mpd"
+      },
+      "stream_url_bravo": {
+        "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/y4ijcvl6uo/out/v1/6f31d2f551ce42459505c94c22819d04/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/y4ijcvl6uo/out/v1/6f31d2f551ce42459505c94c22819d04/cenc.mpd",
+        "Akamai Server": "https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/y4ijcvl6uo/out/v1/6f31d2f551ce42459505c94c22819d04/cenc.mpd",
+        "Cloudfront Server 1": "https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/y4ijcvl6uo/out/v1/6f31d2f551ce42459505c94c22819d04/cenc.mpd",
+        "Cloudfront Server 2": "https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/y4ijcvl6uo/out/v1/6f31d2f551ce42459505c94c22819d04/cenc.mpd"
+      },
+      "drm_key": "0697dcca139ad7bb2b3de13881c17821:801c485242faef09c6178e1919d00905"
     },
     {
       "match_id": "amzn1.dv.gti.c79ae077-9b9e-4135-8eb7-4761e9b5dc3f",
@@ -66,7 +67,19 @@
       "status": "UPCOMING",
       "time": "Tomorrow 8 AM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.c79ae077-9b9e-4135-8eb7-4761e9b5dc3f/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-      "match_url": "https://www.primevideo.com/detail/0QZ0WGIXBIUY7XJ8LS69LHUEYN?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_4",
+      "match_url": "https://www.primevideo.com/detail/0QZ0WGIXBIUY7XJ8LS69LHUEYN?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_3",
+      "is_free": false,
+      "stream_url_alpha": "",
+      "drm_key": ""
+    },
+    {
+      "match_id": "amzn1.dv.gti.dd61c24b-a091-4f34-b81c-7173b55c04db",
+      "title": "Nedbank Golf Challenge - Day 2 - 4 Dec 2026",
+      "synopsis": "Watch all the action from Nedbank Golf Challenge Day 2, LIVE on Sony LIV.",
+      "status": "UPCOMING",
+      "time": "Tomorrow 1:30 PM BDT",
+      "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.dd61c24b-a091-4f34-b81c-7173b55c04db/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+      "match_url": "https://www.primevideo.com/detail/0S9FRFPN039PVA84379K8DCY57?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_4",
       "is_free": false,
       "stream_url_alpha": "",
       "drm_key": ""
