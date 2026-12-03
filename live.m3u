@@ -1,6 +1,6 @@
 #EXTM3U
 #PLAYLIST:SonyLIV Sports Event Info
-#LAST_UPDATE:11:31 AM 03-12-2026
+#LAST_UPDATE:12:01 PM 03-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
 #LIVE_COUNT:1
@@ -11,5 +11,5 @@
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=023493deca2555fbfc85a55c670619f9:4615d7daae31291b2118ff65535cb3aa
-https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/6q1t0qho6n/out/v1/0a26a44befe848748ad1b95d1833ecbb/cenc.mpd
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/6q1t0qho6n/out/v1/0a26a44befe848748ad1b95d1833ecbb/cenc.mpd
 
