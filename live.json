@@ -1,26 +1,39 @@
 {
   "HeaderInfo": {
     "PlaylistName": "SonyLIV Sports Event Info",
-    "LastUpdate": "07:31 AM 03-12-2026",
+    "LastUpdate": "08:01 AM 03-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Md Sohanur Rahman Hady"
   },
   "Stats": {
-    "LiveCount": 0,
-    "UpcomingCount": 20
+    "LiveCount": 1,
+    "UpcomingCount": 19
   },
   "Matches": [
     {
       "match_id": "amzn1.dv.gti.b6c2697b-24be-4725-ad1c-a7bcae69f804",
       "title": "Capital.com Australian Open - Day 1 - 3 Dec 2026",
       "synopsis": "Watch all the action from Capital.com Australian Open Day 1, LIVE on Sony LIV.",
-      "status": "UPCOMING",
-      "time": "Live at 8 AM BDT",
+      "status": "LIVE",
+      "time": "8 AM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.b6c2697b-24be-4725-ad1c-a7bcae69f804/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
       "match_url": "https://www.primevideo.com/detail/0PZ4EIF94LY4BFLVWXEBQMR3ES?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_1",
       "is_free": false,
-      "stream_url_alpha": "",
-      "drm_key": ""
+      "stream_url_alpha": {
+        "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/6q1t0qho6n/out/v1/0a26a44befe848748ad1b95d1833ecbb/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/6q1t0qho6n/out/v1/0a26a44befe848748ad1b95d1833ecbb/cenc.mpd",
+        "Akamai Server": "https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/6q1t0qho6n/out/v1/0a26a44befe848748ad1b95d1833ecbb/cenc.mpd",
+        "Cloudfront Server 1": "https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/6q1t0qho6n/out/v1/0a26a44befe848748ad1b95d1833ecbb/cenc.mpd",
+        "Cloudfront Server 2": "https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/6q1t0qho6n/out/v1/0a26a44befe848748ad1b95d1833ecbb/cenc.mpd"
+      },
+      "stream_url_bravo": {
+        "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/12jlztrye0/out/v1/272368fef9ca47beb6f1269c13fd8fe4/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/12jlztrye0/out/v1/272368fef9ca47beb6f1269c13fd8fe4/cenc.mpd",
+        "Akamai Server": "https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/12jlztrye0/out/v1/272368fef9ca47beb6f1269c13fd8fe4/cenc.mpd",
+        "Cloudfront Server 1": "https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/12jlztrye0/out/v1/272368fef9ca47beb6f1269c13fd8fe4/cenc.mpd",
+        "Cloudfront Server 2": "https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/12jlztrye0/out/v1/272368fef9ca47beb6f1269c13fd8fe4/cenc.mpd"
+      },
+      "drm_key": "023493deca2555fbfc85a55c670619f9:4615d7daae31291b2118ff65535cb3aa"
     },
     {
       "match_id": "amzn1.dv.gti.93c09179-e11c-4f01-a36b-b38b3e04d10a",
