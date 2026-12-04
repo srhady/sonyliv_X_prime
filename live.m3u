@@ -1,29 +1,43 @@
 #EXTM3U
 #PLAYLIST:SonyLIV Sports Event Info
-#LAST_UPDATE:08:31 PM 04-12-2026
+#LAST_UPDATE:09:01 PM 04-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
-#LIVE_COUNT:3
-#UPCOMING_COUNT:17
+#LIVE_COUNT:5
+#UPCOMING_COUNT:15
 
 #EXTINF:-1 tvg-id="amzn1.dv.gti.dd61c24b-a091-4f34-b81c-7173b55c04db" tvg-name="Nedbank Golf Challenge - Day 2 - 4 Dec 2026" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.dd61c24b-a091-4f34-b81c-7173b55c04db/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="SonyLIV",Nedbank Golf Challenge - Day 2 - 4 Dec 2026
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=ef5e0f308fecd37bc6a0695a1e77c7b7:26855bf8fc3c008b675a30b7d42cebdc
-https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/uiodbuw3wx/out/v1/6647ae913942469fb2ec48086ef2de63/cenc.mpd
+https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/uiodbuw3wx/out/v1/6647ae913942469fb2ec48086ef2de63/cenc.mpd
 
 #EXTINF:-1 tvg-id="amzn1.dv.gti.855c0a3c-ca23-4f37-996f-b534b0d43cea" tvg-name="Prelims & Main Card - 4 Dec 2026" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.855c0a3c-ca23-4f37-996f-b534b0d43cea/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="SonyLIV",Prelims & Main Card - 4 Dec 2026
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=0165661fe6d22af7019bd82f5c797b9f:8ba65bf101c7275c0a1c5872596857fb
-https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/uz2wyn0jvs/out/v1/e4fc19d35abc4ca39984c42343da4ebc/cenc.mpd
+https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/uz2wyn0jvs/out/v1/e4fc19d35abc4ca39984c42343da4ebc/cenc.mpd
 
 #EXTINF:-1 tvg-id="amzn1.dv.gti.b2868bed-6d0e-4c7c-89f0-47893856019b" tvg-name="East Bengal FC vs Punjab FC - 4 Dec 2026" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.b2868bed-6d0e-4c7c-89f0-47893856019b/2/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="SonyLIV",East Bengal FC vs Punjab FC - 4 Dec 2026
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=4634d9dd0da89c52ee3021bc6096a671:474540a5a907b19e044ab3edbc72e918
-https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/uowwntb6fm/out/v1/d7e66dfd0cd641efa3b0b6f88ab5523a/cenc.mpd
+https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/uowwntb6fm/out/v1/d7e66dfd0cd641efa3b0b6f88ab5523a/cenc.mpd
+
+#EXTINF:-1 tvg-id="amzn1.dv.gti.1fe45320-9793-49be-87bd-fdd6de697401" tvg-name="Kon Honaar Crorepati" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.1fe45320-9793-49be-87bd-fdd6de697401/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="SonyLIV",Kon Honaar Crorepati
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=f93631dcd02a31a70b3f6c7528ca577b:d9e393bc99b0565b2e229037cad18186
+https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/inx1joqmfd/out/v1/f285d3694e0e47e1832ddb5ae26327a5/cenc.mpd
+
+#EXTINF:-1 tvg-id="amzn1.dv.gti.ccb19975-5f85-4f99-99d8-38cfa954a55a" tvg-name="Kaun Banega Crorepati" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.ccb19975-5f85-4f99-99d8-38cfa954a55a/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="SonyLIV",Kaun Banega Crorepati
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=4e36f71bbed9122eec9aa4b250ed3bd9:ffbcd5ebfd6134118820a7fe917d4d65
+https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/enzedjofp3/out/v1/3aecfbe085ab4379ae5cfaf259aee47f/cenc.mpd
 
