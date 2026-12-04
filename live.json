@@ -1,13 +1,13 @@
 {
   "HeaderInfo": {
     "PlaylistName": "SonyLIV Sports Event Info",
-    "LastUpdate": "06:31 PM 04-12-2026",
+    "LastUpdate": "07:01 PM 04-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Md Sohanur Rahman Hady"
   },
   "Stats": {
-    "LiveCount": 2,
-    "UpcomingCount": 18
+    "LiveCount": 3,
+    "UpcomingCount": 17
   },
   "Matches": [
     {
@@ -64,13 +64,26 @@
       "match_id": "amzn1.dv.gti.855c0a3c-ca23-4f37-996f-b534b0d43cea",
       "title": "Prelims & Main Card - 4 Dec 2026",
       "synopsis": "Zuffa Boxing 14 features exciting Prelims and Main Card matchups between top international fighters. Watch all the action LIVE, only on Sony LIV.",
-      "status": "UPCOMING",
-      "time": "Live at 7 PM BDT",
+      "status": "LIVE",
+      "time": "7 PM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.855c0a3c-ca23-4f37-996f-b534b0d43cea/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
       "match_url": "https://www.primevideo.com/detail/0N1U4P2HHP96TWD6LDKTZ7ZYLM?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_3",
       "is_free": false,
-      "stream_url_alpha": "",
-      "drm_key": ""
+      "stream_url_alpha": {
+        "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/uz2wyn0jvs/out/v1/e4fc19d35abc4ca39984c42343da4ebc/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/uz2wyn0jvs/out/v1/e4fc19d35abc4ca39984c42343da4ebc/cenc.mpd",
+        "Akamai Server": "https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/uz2wyn0jvs/out/v1/e4fc19d35abc4ca39984c42343da4ebc/cenc.mpd",
+        "Cloudfront Server 1": "https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/uz2wyn0jvs/out/v1/e4fc19d35abc4ca39984c42343da4ebc/cenc.mpd",
+        "Cloudfront Server 2": "https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/uz2wyn0jvs/out/v1/e4fc19d35abc4ca39984c42343da4ebc/cenc.mpd"
+      },
+      "stream_url_bravo": {
+        "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/hy6rps6rnv/out/v1/6d513a0ab96b4ae5a87e3a7df224c38b/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/hy6rps6rnv/out/v1/6d513a0ab96b4ae5a87e3a7df224c38b/cenc.mpd",
+        "Akamai Server": "https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/hy6rps6rnv/out/v1/6d513a0ab96b4ae5a87e3a7df224c38b/cenc.mpd",
+        "Cloudfront Server 1": "https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/hy6rps6rnv/out/v1/6d513a0ab96b4ae5a87e3a7df224c38b/cenc.mpd",
+        "Cloudfront Server 2": "https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/hy6rps6rnv/out/v1/6d513a0ab96b4ae5a87e3a7df224c38b/cenc.mpd"
+      },
+      "drm_key": "0165661fe6d22af7019bd82f5c797b9f:8ba65bf101c7275c0a1c5872596857fb"
     },
     {
       "match_id": "amzn1.dv.gti.b2868bed-6d0e-4c7c-89f0-47893856019b",

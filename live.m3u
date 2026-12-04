@@ -1,10 +1,10 @@
 #EXTM3U
 #PLAYLIST:SonyLIV Sports Event Info
-#LAST_UPDATE:06:31 PM 04-12-2026
+#LAST_UPDATE:07:01 PM 04-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
-#LIVE_COUNT:2
-#UPCOMING_COUNT:18
+#LIVE_COUNT:3
+#UPCOMING_COUNT:17
 
 #EXTINF:-1 tvg-id="amzn1.dv.gti.dd61c24b-a091-4f34-b81c-7173b55c04db" tvg-name="Nedbank Golf Challenge - Day 2 - 4 Dec 2026" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.dd61c24b-a091-4f34-b81c-7173b55c04db/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="SonyLIV",Nedbank Golf Challenge - Day 2 - 4 Dec 2026
 #KODIPROP:inputstream=inputstream.adaptive
@@ -18,5 +18,12 @@ https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/uiodbuw3wx
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=4db609bd3dfc8a248b89025e67593861:a337dd413d59c4e7e85f1ce944609708
-https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/vpomj28ors/out/v1/e14583fcca034a7aa4049c024cbeb00b/cenc.mpd
+https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/vpomj28ors/out/v1/e14583fcca034a7aa4049c024cbeb00b/cenc.mpd
+
+#EXTINF:-1 tvg-id="amzn1.dv.gti.855c0a3c-ca23-4f37-996f-b534b0d43cea" tvg-name="Prelims & Main Card - 4 Dec 2026" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.855c0a3c-ca23-4f37-996f-b534b0d43cea/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="SonyLIV",Prelims & Main Card - 4 Dec 2026
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0165661fe6d22af7019bd82f5c797b9f:8ba65bf101c7275c0a1c5872596857fb
+https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/uz2wyn0jvs/out/v1/e4fc19d35abc4ca39984c42343da4ebc/cenc.mpd
 
