@@ -1,26 +1,39 @@
 {
   "HeaderInfo": {
     "PlaylistName": "SonyLIV Sports Event Info",
-    "LastUpdate": "02:01 PM 05-12-2026",
+    "LastUpdate": "02:31 PM 05-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Md Sohanur Rahman Hady"
   },
   "Stats": {
-    "LiveCount": 0,
-    "UpcomingCount": 20
+    "LiveCount": 1,
+    "UpcomingCount": 19
   },
   "Matches": [
     {
       "match_id": "amzn1.dv.gti.6be9d586-0fd3-4557-bee4-c8bd33d81e6d",
       "title": "Nedbank Golf Challenge - Day 3 - 5 Dec 2026",
       "synopsis": "Watch all the action from Nedbank Golf Challenge Day 3, LIVE on Sony LIV.",
-      "status": "UPCOMING",
-      "time": "Live at 2:30 PM BDT",
+      "status": "LIVE",
+      "time": "2:30 PM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.6be9d586-0fd3-4557-bee4-c8bd33d81e6d/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
       "match_url": "https://www.primevideo.com/detail/0LJLQR3D9EX6WCFT6226Q03MUL?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_1",
       "is_free": false,
-      "stream_url_alpha": "",
-      "drm_key": ""
+      "stream_url_alpha": {
+        "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/dfomg94xqu/out/v1/19689bce8afd4fd998ba719947fb3013/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/dfomg94xqu/out/v1/19689bce8afd4fd998ba719947fb3013/cenc.mpd",
+        "Akamai Server": "https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/dfomg94xqu/out/v1/19689bce8afd4fd998ba719947fb3013/cenc.mpd",
+        "Cloudfront Server 1": "https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/dfomg94xqu/out/v1/19689bce8afd4fd998ba719947fb3013/cenc.mpd",
+        "Cloudfront Server 2": "https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/dfomg94xqu/out/v1/19689bce8afd4fd998ba719947fb3013/cenc.mpd"
+      },
+      "stream_url_bravo": {
+        "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/knlvd4ltpm/out/v1/b3c9cc3bd9ac410e951412749a28cc06/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/knlvd4ltpm/out/v1/b3c9cc3bd9ac410e951412749a28cc06/cenc.mpd",
+        "Akamai Server": "https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/knlvd4ltpm/out/v1/b3c9cc3bd9ac410e951412749a28cc06/cenc.mpd",
+        "Cloudfront Server 1": "https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/knlvd4ltpm/out/v1/b3c9cc3bd9ac410e951412749a28cc06/cenc.mpd",
+        "Cloudfront Server 2": "https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/knlvd4ltpm/out/v1/b3c9cc3bd9ac410e951412749a28cc06/cenc.mpd"
+      },
+      "drm_key": "dc3e7cffeea398e8caca5d62e105a4b9:63fc992d3ad0f0036d718a26d910f43f"
     },
     {
       "match_id": "amzn1.dv.gti.5213aa09-5ca9-43f4-a024-f673414c5eb8",
