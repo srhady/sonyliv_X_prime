@@ -1,15 +1,8 @@
 #EXTM3U
 #PLAYLIST:SonyLIV Sports Event Info
-#LAST_UPDATE:12:01 PM 05-12-2026
+#LAST_UPDATE:12:31 PM 05-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
-#LIVE_COUNT:1
-#UPCOMING_COUNT:19
-
-#EXTINF:-1 tvg-id="amzn1.dv.gti.7312d074-c697-4db5-8f9a-34c408ad29f7" tvg-name="Capital.com Australian Open - Day 3 - 5 Dec 2026" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.7312d074-c697-4db5-8f9a-34c408ad29f7/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="SonyLIV",Capital.com Australian Open - Day 3 - 5 Dec 2026
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0f62aff81464d9fc778b8ac424ac7f7a:234573ff128d8f44c7b0d73e2ab37933
-https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/lwz5zvkgjq/out/v1/ced6ee0210d7410eb0844547f6aeef1c/cenc.mpd
+#LIVE_COUNT:0
+#UPCOMING_COUNT:20
 
