@@ -1,15 +1,8 @@
 #EXTM3U
 #PLAYLIST:SonyLIV Sports Event Info
-#LAST_UPDATE:12:01 AM 07-12-2026
+#LAST_UPDATE:12:31 AM 07-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
-#LIVE_COUNT:1
+#LIVE_COUNT:0
 #UPCOMING_COUNT:19
-
-#EXTINF:-1 tvg-id="amzn1.dv.gti.3b32776b-96f1-4f54-9ac3-95e494a1e4ab" tvg-name="Family Full House With Rohit Sharma" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.3b32776b-96f1-4f54-9ac3-95e494a1e4ab/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="SonyLIV",Family Full House With Rohit Sharma
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=f7acde8cf6a9de7e19ecb7f926c45f60:d957337e6882715d4127380053bdd54e
-https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/wrwkyeuhab/out/v1/a9935307d49847a4a81201772cd9257b/cenc.mpd
 
