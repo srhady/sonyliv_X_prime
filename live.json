@@ -1,13 +1,13 @@
 {
   "HeaderInfo": {
     "PlaylistName": "SonyLIV Sports Event Info",
-    "LastUpdate": "09:01 PM 06-12-2026",
+    "LastUpdate": "09:31 PM 06-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Md Sohanur Rahman Hady"
   },
   "Stats": {
-    "LiveCount": 1,
-    "UpcomingCount": 19
+    "LiveCount": 2,
+    "UpcomingCount": 18
   },
   "Matches": [
     {
@@ -39,13 +39,26 @@
       "match_id": "amzn1.dv.gti.3b32776b-96f1-4f54-9ac3-95e494a1e4ab",
       "title": "Family Full House With Rohit Sharma",
       "synopsis": "Family Full House sees Rohit Sharma's TV hosting debut as families battle in a fun survey-based game show packed with humor and entertainment.",
-      "status": "UPCOMING",
-      "time": "Live at 9:25 PM BDT",
+      "status": "LIVE",
+      "time": "9:25 PM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.3b32776b-96f1-4f54-9ac3-95e494a1e4ab/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
       "match_url": "https://www.primevideo.com/detail/0INRX67H6ZL4XH1QMRYTYL28IZ?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_2",
       "is_free": false,
-      "stream_url_alpha": "",
-      "drm_key": ""
+      "stream_url_alpha": {
+        "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/wrwkyeuhab/out/v1/a9935307d49847a4a81201772cd9257b/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/wrwkyeuhab/out/v1/a9935307d49847a4a81201772cd9257b/cenc.mpd",
+        "Akamai Server": "https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/wrwkyeuhab/out/v1/a9935307d49847a4a81201772cd9257b/cenc.mpd",
+        "Cloudfront Server 1": "https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/wrwkyeuhab/out/v1/a9935307d49847a4a81201772cd9257b/cenc.mpd",
+        "Cloudfront Server 2": "https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/wrwkyeuhab/out/v1/a9935307d49847a4a81201772cd9257b/cenc.mpd"
+      },
+      "stream_url_bravo": {
+        "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/61zbm5tkte/out/v1/2b0ce186576a4f45a8faea11386fd33b/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/61zbm5tkte/out/v1/2b0ce186576a4f45a8faea11386fd33b/cenc.mpd",
+        "Akamai Server": "https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/61zbm5tkte/out/v1/2b0ce186576a4f45a8faea11386fd33b/cenc.mpd",
+        "Cloudfront Server 1": "https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/61zbm5tkte/out/v1/2b0ce186576a4f45a8faea11386fd33b/cenc.mpd",
+        "Cloudfront Server 2": "https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/61zbm5tkte/out/v1/2b0ce186576a4f45a8faea11386fd33b/cenc.mpd"
+      },
+      "drm_key": "f7acde8cf6a9de7e19ecb7f926c45f60:d957337e6882715d4127380053bdd54e"
     },
     {
       "match_id": "amzn1.dv.gti.756e3fd6-7799-472c-a85d-cdaf2966053f",
