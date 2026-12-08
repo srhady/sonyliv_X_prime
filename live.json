@@ -1,26 +1,39 @@
 {
   "HeaderInfo": {
     "PlaylistName": "SonyLIV Sports Event Info",
-    "LastUpdate": "06:01 PM 08-12-2026",
+    "LastUpdate": "06:31 PM 08-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Md Sohanur Rahman Hady"
   },
   "Stats": {
-    "LiveCount": 0,
-    "UpcomingCount": 20
+    "LiveCount": 1,
+    "UpcomingCount": 19
   },
   "Matches": [
     {
       "match_id": "amzn1.dv.gti.8d4ff23b-4a19-448b-9f2d-c3feb191faf7",
       "title": "Napoli vs Club Brugge - MD 6 - 8 Dec 2026",
       "synopsis": "A thrilling Matchday 6 contest awaits as Napoli meet Club Brugge. Catch the action LIVE on Sony LIV, only on Sony LIV.",
-      "status": "UPCOMING",
-      "time": "Live at 6:25 PM BDT",
+      "status": "LIVE",
+      "time": "6:25 PM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.8d4ff23b-4a19-448b-9f2d-c3feb191faf7/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
       "match_url": "https://www.primevideo.com/detail/0NISBE6EW66ZVYAR5YBRCKY3NB?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_1",
       "is_free": false,
-      "stream_url_alpha": "",
-      "drm_key": ""
+      "stream_url_alpha": {
+        "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/ak8l2banqj/out/v1/00e2c94619fe4fbaab7c39b2f6cd414a/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/ak8l2banqj/out/v1/00e2c94619fe4fbaab7c39b2f6cd414a/cenc.mpd",
+        "Akamai Server": "https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/ak8l2banqj/out/v1/00e2c94619fe4fbaab7c39b2f6cd414a/cenc.mpd",
+        "Cloudfront Server 1": "https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/ak8l2banqj/out/v1/00e2c94619fe4fbaab7c39b2f6cd414a/cenc.mpd",
+        "Cloudfront Server 2": "https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/ak8l2banqj/out/v1/00e2c94619fe4fbaab7c39b2f6cd414a/cenc.mpd"
+      },
+      "stream_url_bravo": {
+        "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/ramidh8oy7/out/v1/91323393cbc84fdf8a74fc835f8c2a9d/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/ramidh8oy7/out/v1/91323393cbc84fdf8a74fc835f8c2a9d/cenc.mpd",
+        "Akamai Server": "https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/ramidh8oy7/out/v1/91323393cbc84fdf8a74fc835f8c2a9d/cenc.mpd",
+        "Cloudfront Server 1": "https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/ramidh8oy7/out/v1/91323393cbc84fdf8a74fc835f8c2a9d/cenc.mpd",
+        "Cloudfront Server 2": "https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/ramidh8oy7/out/v1/91323393cbc84fdf8a74fc835f8c2a9d/cenc.mpd"
+      },
+      "drm_key": "5c04b33f7ed83fb3df51d7d05c732f72:faa426486f61b9081f09ef407d74a7e0"
     },
     {
       "match_id": "amzn1.dv.gti.13feed78-7459-4f78-96ea-815e93e3545b",
@@ -35,13 +48,37 @@
       "drm_key": ""
     },
     {
+      "match_id": "amzn1.dv.gti.a1160da8-5aca-4b75-a894-c95f17b0b94e",
+      "title": "Kaun Banega Crorepati",
+      "synopsis": "KBC Season 18 on Sony LIV! Join Amitabh Bachchan as India's biggest quiz show returns. Play along live, answer in real time, win prizes.",
+      "status": "UPCOMING",
+      "time": "Live at 9 PM BDT",
+      "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.a1160da8-5aca-4b75-a894-c95f17b0b94e/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+      "match_url": "https://www.primevideo.com/detail/0OOXHPNYZ2E3652W4PVU4PKT3I?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_3",
+      "is_free": false,
+      "stream_url_alpha": "",
+      "drm_key": ""
+    },
+    {
+      "match_id": "amzn1.dv.gti.d1590d06-b4d6-4f0c-8346-c1b895c2dfd0",
+      "title": "Kon Honaar Crorepati",
+      "synopsis": "Hosted by Madhuri Dixit, Kon Honar Crorepati tests knowledge, courage and strategy for a chance to win big.",
+      "status": "UPCOMING",
+      "time": "Live at 9 PM BDT",
+      "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.d1590d06-b4d6-4f0c-8346-c1b895c2dfd0/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+      "match_url": "https://www.primevideo.com/detail/0RJSFP9PXLLNHZFAT85JGKVR9S?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_4",
+      "is_free": false,
+      "stream_url_alpha": "",
+      "drm_key": ""
+    },
+    {
       "match_id": "amzn1.dv.gti.76cc0953-c436-4a20-864a-a1961d01a549",
       "title": "Villarreal vs. Sabah",
       "synopsis": "UEFA Champions League: Watch Villarreal and Sabah face off at Estadio de la Cerámica broadcasting live from Villarreal.",
       "status": "UPCOMING",
       "time": "Live at 11:10 PM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.76cc0953-c436-4a20-864a-a1961d01a549/2/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png",
-      "match_url": "https://www.primevideo.com/detail/0M6SSVJC1UQMKQEMWLB2M9NWI1?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_3",
+      "match_url": "https://www.primevideo.com/detail/0M6SSVJC1UQMKQEMWLB2M9NWI1?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_5",
       "is_free": false,
       "stream_url_alpha": "",
       "drm_key": ""
@@ -53,7 +90,7 @@
       "status": "UPCOMING",
       "time": "Live at 11:10 PM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.7a42712c-9c70-4c77-a465-c4fd1a649cb0/2/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png",
-      "match_url": "https://www.primevideo.com/detail/0ME6GVHU9ZHP340AHNY2NGBI5S?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_4",
+      "match_url": "https://www.primevideo.com/detail/0ME6GVHU9ZHP340AHNY2NGBI5S?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_6",
       "is_free": false,
       "stream_url_alpha": "",
       "drm_key": ""
@@ -65,7 +102,7 @@
       "status": "UPCOMING",
       "time": "Tomorrow 1:25 AM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.1a3df489-096e-4e36-8f4a-624fb663cac2/3/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png",
-      "match_url": "https://www.primevideo.com/detail/0GPJE8RZQVUJG6ATVRAR5K2K76?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_5",
+      "match_url": "https://www.primevideo.com/detail/0GPJE8RZQVUJG6ATVRAR5K2K76?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_7",
       "is_free": false,
       "stream_url_alpha": "",
       "drm_key": ""
@@ -77,7 +114,7 @@
       "status": "UPCOMING",
       "time": "Tomorrow 1:25 AM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.1d41f8c3-b1e6-441d-ae67-53fa7820bd84/3/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png",
-      "match_url": "https://www.primevideo.com/detail/0GVYS0WDQ2OYP8PNYT3J90QQO4?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_6",
+      "match_url": "https://www.primevideo.com/detail/0GVYS0WDQ2OYP8PNYT3J90QQO4?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_8",
       "is_free": false,
       "stream_url_alpha": "",
       "drm_key": ""
@@ -89,7 +126,7 @@
       "status": "UPCOMING",
       "time": "Tomorrow 1:25 AM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.654db957-4bc1-4c1c-8ae1-6aab5c167f24/2/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png",
-      "match_url": "https://www.primevideo.com/detail/0L5ILHPPSMQBPBX456ZFE38D2C?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_7",
+      "match_url": "https://www.primevideo.com/detail/0L5ILHPPSMQBPBX456ZFE38D2C?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_9",
       "is_free": false,
       "stream_url_alpha": "",
       "drm_key": ""
@@ -101,7 +138,7 @@
       "status": "UPCOMING",
       "time": "Tomorrow 1:25 AM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.7b135120-832c-42b6-98cc-46e35d56e053/3/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png",
-      "match_url": "https://www.primevideo.com/detail/0MFX2K4OIBCMW5I12KSD7VQT03?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_8",
+      "match_url": "https://www.primevideo.com/detail/0MFX2K4OIBCMW5I12KSD7VQT03?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_10",
       "is_free": false,
       "stream_url_alpha": "",
       "drm_key": ""
@@ -113,7 +150,7 @@
       "status": "UPCOMING",
       "time": "Tomorrow 1:25 AM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.9a128ffe-e404-4727-8f38-583cd249dac3/3/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png",
-      "match_url": "https://www.primevideo.com/detail/0O9ZD0E54CP7EBQTLXM62IK72B?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_9",
+      "match_url": "https://www.primevideo.com/detail/0O9ZD0E54CP7EBQTLXM62IK72B?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_11",
       "is_free": false,
       "stream_url_alpha": "",
       "drm_key": ""
@@ -125,7 +162,7 @@
       "status": "UPCOMING",
       "time": "Tomorrow 1:25 AM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.d1c5422e-3fa5-4122-bee1-f33355916be5/3/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png",
-      "match_url": "https://www.primevideo.com/detail/0RKOV81MWZG3K871ZXK6I7E7DX?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_10",
+      "match_url": "https://www.primevideo.com/detail/0RKOV81MWZG3K871ZXK6I7E7DX?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_12",
       "is_free": false,
       "stream_url_alpha": "",
       "drm_key": ""
@@ -137,7 +174,7 @@
       "status": "UPCOMING",
       "time": "Tomorrow 1:25 AM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.e9d7a5d7-127f-4d95-8083-f48acd6301a8/3/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png",
-      "match_url": "https://www.primevideo.com/detail/0SZZT6X3N9RIRQBXCLGPB3LSBS?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_11",
+      "match_url": "https://www.primevideo.com/detail/0SZZT6X3N9RIRQBXCLGPB3LSBS?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_13",
       "is_free": false,
       "stream_url_alpha": "",
       "drm_key": ""
@@ -149,7 +186,7 @@
       "status": "UPCOMING",
       "time": "Tomorrow 4:30 PM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.65f8a6a0-8ffc-45d9-bc81-e059b82a0547/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-      "match_url": "https://www.primevideo.com/detail/0L6XTQCMB3FSDU47A4VR0CE3IF?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_12",
+      "match_url": "https://www.primevideo.com/detail/0L6XTQCMB3FSDU47A4VR0CE3IF?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_14",
       "is_free": false,
       "stream_url_alpha": "",
       "drm_key": ""
@@ -161,7 +198,7 @@
       "status": "UPCOMING",
       "time": "Tomorrow 6:25 PM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.2e6a792a-1029-4066-96f7-34b8f6b9aa74/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-      "match_url": "https://www.primevideo.com/detail/0HWJ9JG8NXE4TWDO2XVHN8759W?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_13",
+      "match_url": "https://www.primevideo.com/detail/0HWJ9JG8NXE4TWDO2XVHN8759W?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_15",
       "is_free": false,
       "stream_url_alpha": "",
       "drm_key": ""
@@ -173,7 +210,7 @@
       "status": "UPCOMING",
       "time": "Tomorrow 7 PM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.cc628e04-f7f1-484c-8532-ffdb9b5c1608/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-      "match_url": "https://www.primevideo.com/detail/0R97NI6884P45J30BWBAYDUK20?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_14",
+      "match_url": "https://www.primevideo.com/detail/0R97NI6884P45J30BWBAYDUK20?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_16",
       "is_free": false,
       "stream_url_alpha": "",
       "drm_key": ""
@@ -185,7 +222,7 @@
       "status": "UPCOMING",
       "time": "Tomorrow 8:25 PM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.1f01a4ae-8d40-432b-b7a3-4408ed221949/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-      "match_url": "https://www.primevideo.com/detail/0GZOY8NI8O96EAT6JXUM77MY4P?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_15",
+      "match_url": "https://www.primevideo.com/detail/0GZOY8NI8O96EAT6JXUM77MY4P?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_17",
       "is_free": false,
       "stream_url_alpha": "",
       "drm_key": ""
@@ -197,7 +234,7 @@
       "status": "UPCOMING",
       "time": "Tomorrow 11:10 PM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.6e286ae3-043f-4b2e-a274-c18eefdcddcf/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-      "match_url": "https://www.primevideo.com/detail/0LODYAV4IT97RE4NPH5777ZIZ3?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_16",
+      "match_url": "https://www.primevideo.com/detail/0LODYAV4IT97RE4NPH5777ZIZ3?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_18",
       "is_free": false,
       "stream_url_alpha": "",
       "drm_key": ""
@@ -209,7 +246,7 @@
       "status": "UPCOMING",
       "time": "Tomorrow 11:10 PM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.b87ad162-658c-4234-8c2f-7d9af09e37e1/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-      "match_url": "https://www.primevideo.com/detail/0Q2SEBZNHA6GAP3O1588AA015T?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_17",
+      "match_url": "https://www.primevideo.com/detail/0Q2SEBZNHA6GAP3O1588AA015T?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_19",
       "is_free": false,
       "stream_url_alpha": "",
       "drm_key": ""
@@ -221,31 +258,7 @@
       "status": "UPCOMING",
       "time": "Thu, Dec 10 1:25 AM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.05a2d66d-5da9-4ad5-b616-f57d6e834e0c/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-      "match_url": "https://www.primevideo.com/detail/0FHMDM93BAAJV5WQTML0U8P0CS?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_18",
-      "is_free": false,
-      "stream_url_alpha": "",
-      "drm_key": ""
-    },
-    {
-      "match_id": "amzn1.dv.gti.16cda98a-33ad-44c1-a924-ed06dcf9bc95",
-      "title": "Stuttgart vs. Lille",
-      "synopsis": "UEFA Champions League: Watch Stuttgart and Lille face off at Neckarstadion broadcasting live from Stuttgart.",
-      "status": "UPCOMING",
-      "time": "Thu, Dec 10 1:25 AM BDT",
-      "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.16cda98a-33ad-44c1-a924-ed06dcf9bc95/2/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png",
-      "match_url": "https://www.primevideo.com/detail/0GI7K75OMFWX6S6F3HHTR0VFKL?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_19",
-      "is_free": false,
-      "stream_url_alpha": "",
-      "drm_key": ""
-    },
-    {
-      "match_id": "amzn1.dv.gti.1d387e1e-4d0f-44f3-91e8-c009d8c05f24",
-      "title": "Arsenal FC vs Real Madrid - 10 Dec 2026",
-      "synopsis": "Watch Arsenal and Real Madrid clash in the UEFA Champions League 2026-27 as two European giants chase glory on football's biggest stage.",
-      "status": "UPCOMING",
-      "time": "Thu, Dec 10 1:25 AM BDT",
-      "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.1d387e1e-4d0f-44f3-91e8-c009d8c05f24/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-      "match_url": "https://www.primevideo.com/detail/0GVVXQYRK4T9Z6P4ZSU0XMDWDG?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_20",
+      "match_url": "https://www.primevideo.com/detail/0FHMDM93BAAJV5WQTML0U8P0CS?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_20",
       "is_free": false,
       "stream_url_alpha": "",
       "drm_key": ""
