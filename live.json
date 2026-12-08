@@ -1,13 +1,13 @@
 {
   "HeaderInfo": {
     "PlaylistName": "SonyLIV Sports Event Info",
-    "LastUpdate": "11:01 PM 08-12-2026",
+    "LastUpdate": "11:31 PM 08-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Md Sohanur Rahman Hady"
   },
   "Stats": {
-    "LiveCount": 2,
-    "UpcomingCount": 18
+    "LiveCount": 4,
+    "UpcomingCount": 16
   },
   "Matches": [
     {
@@ -64,25 +64,51 @@
       "match_id": "amzn1.dv.gti.76cc0953-c436-4a20-864a-a1961d01a549",
       "title": "Villarreal vs. Sabah",
       "synopsis": "UEFA Champions League: Watch Villarreal and Sabah face off at Estadio de la Cerámica broadcasting live from Villarreal.",
-      "status": "UPCOMING",
-      "time": "Live at 11:10 PM BDT",
+      "status": "LIVE",
+      "time": "11:10 PM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.76cc0953-c436-4a20-864a-a1961d01a549/2/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png",
       "match_url": "https://www.primevideo.com/detail/0M6SSVJC1UQMKQEMWLB2M9NWI1?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_3",
       "is_free": false,
-      "stream_url_alpha": "",
-      "drm_key": ""
+      "stream_url_alpha": {
+        "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/zxxkb6qjeq/out/v1/7c45691425574188a13a1ea35a0f1d08/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/zxxkb6qjeq/out/v1/7c45691425574188a13a1ea35a0f1d08/cenc.mpd",
+        "Akamai Server": "https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/zxxkb6qjeq/out/v1/7c45691425574188a13a1ea35a0f1d08/cenc.mpd",
+        "Cloudfront Server 1": "https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/zxxkb6qjeq/out/v1/7c45691425574188a13a1ea35a0f1d08/cenc.mpd",
+        "Cloudfront Server 2": "https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/zxxkb6qjeq/out/v1/7c45691425574188a13a1ea35a0f1d08/cenc.mpd"
+      },
+      "stream_url_bravo": {
+        "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/ojpemxxdk2/out/v1/6a16825876dd48b6832cf110fc060c6b/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/ojpemxxdk2/out/v1/6a16825876dd48b6832cf110fc060c6b/cenc.mpd",
+        "Akamai Server": "https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/ojpemxxdk2/out/v1/6a16825876dd48b6832cf110fc060c6b/cenc.mpd",
+        "Cloudfront Server 1": "https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/ojpemxxdk2/out/v1/6a16825876dd48b6832cf110fc060c6b/cenc.mpd",
+        "Cloudfront Server 2": "https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/ojpemxxdk2/out/v1/6a16825876dd48b6832cf110fc060c6b/cenc.mpd"
+      },
+      "drm_key": "7a89a8222d5f825c3fdf9855bfddc5ba:3befc0ea675414fcd748b03cb64e197a"
     },
     {
       "match_id": "amzn1.dv.gti.7a42712c-9c70-4c77-a465-c4fd1a649cb0",
       "title": "Viking FK vs. Feyenoord",
       "synopsis": "UEFA Champions League: Watch Viking FK and Feyenoord face off at Lyse Arena broadcasting live from Stavanger.",
-      "status": "UPCOMING",
-      "time": "Live at 11:10 PM BDT",
+      "status": "LIVE",
+      "time": "11:10 PM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.7a42712c-9c70-4c77-a465-c4fd1a649cb0/2/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png",
       "match_url": "https://www.primevideo.com/detail/0ME6GVHU9ZHP340AHNY2NGBI5S?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_4",
       "is_free": false,
-      "stream_url_alpha": "",
-      "drm_key": ""
+      "stream_url_alpha": {
+        "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/ifcy9mgeck/out/v1/848f64a01c974b88921aa01bed53d2a3/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/ifcy9mgeck/out/v1/848f64a01c974b88921aa01bed53d2a3/cenc.mpd",
+        "Akamai Server": "https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/ifcy9mgeck/out/v1/848f64a01c974b88921aa01bed53d2a3/cenc.mpd",
+        "Cloudfront Server 1": "https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/ifcy9mgeck/out/v1/848f64a01c974b88921aa01bed53d2a3/cenc.mpd",
+        "Cloudfront Server 2": "https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/ifcy9mgeck/out/v1/848f64a01c974b88921aa01bed53d2a3/cenc.mpd"
+      },
+      "stream_url_bravo": {
+        "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/fj4tg4p1io/out/v1/f859606b20a2481ca2a39b39f464b0a2/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/fj4tg4p1io/out/v1/f859606b20a2481ca2a39b39f464b0a2/cenc.mpd",
+        "Akamai Server": "https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/fj4tg4p1io/out/v1/f859606b20a2481ca2a39b39f464b0a2/cenc.mpd",
+        "Cloudfront Server 1": "https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/fj4tg4p1io/out/v1/f859606b20a2481ca2a39b39f464b0a2/cenc.mpd",
+        "Cloudfront Server 2": "https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/fj4tg4p1io/out/v1/f859606b20a2481ca2a39b39f464b0a2/cenc.mpd"
+      },
+      "drm_key": "994fcf89b900b452681dc5dc5bce9e44:39f0c5c04bfae7ab7d42bdb62ee067c2"
     },
     {
       "match_id": "amzn1.dv.gti.1a3df489-096e-4e36-8f4a-624fb663cac2",
