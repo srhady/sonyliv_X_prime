@@ -1,13 +1,13 @@
 {
   "HeaderInfo": {
     "PlaylistName": "SonyLIV Sports Event Info",
-    "LastUpdate": "08:01 PM 08-12-2026",
+    "LastUpdate": "08:31 PM 08-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Md Sohanur Rahman Hady"
   },
   "Stats": {
-    "LiveCount": 1,
-    "UpcomingCount": 19
+    "LiveCount": 2,
+    "UpcomingCount": 18
   },
   "Matches": [
     {
@@ -39,13 +39,26 @@
       "match_id": "amzn1.dv.gti.13feed78-7459-4f78-96ea-815e93e3545b",
       "title": "Bayern Munich vs Slavia Praha - MD 6 - 8 Dec 2026",
       "synopsis": "A thrilling Matchday 6 contest awaits as Bayern Munich meet Slavia Praha. Catch the action LIVE on Sony LIV, only on Sony LIV.",
-      "status": "UPCOMING",
-      "time": "Live at 8:25 PM BDT",
+      "status": "LIVE",
+      "time": "8:25 PM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.13feed78-7459-4f78-96ea-815e93e3545b/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
       "match_url": "https://www.primevideo.com/detail/0GC85B5PRSYQDV273AJRE8UR17?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_2",
       "is_free": false,
-      "stream_url_alpha": "",
-      "drm_key": ""
+      "stream_url_alpha": {
+        "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/baiaxcjpbi/out/v1/9b1ae077eba1455280c6bc045adb4508/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/baiaxcjpbi/out/v1/9b1ae077eba1455280c6bc045adb4508/cenc.mpd",
+        "Akamai Server": "https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/baiaxcjpbi/out/v1/9b1ae077eba1455280c6bc045adb4508/cenc.mpd",
+        "Cloudfront Server 1": "https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/baiaxcjpbi/out/v1/9b1ae077eba1455280c6bc045adb4508/cenc.mpd",
+        "Cloudfront Server 2": "https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/baiaxcjpbi/out/v1/9b1ae077eba1455280c6bc045adb4508/cenc.mpd"
+      },
+      "stream_url_bravo": {
+        "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/up8a6pn8w5/out/v1/66c1fa82f66040fb856a4b9644518c34/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/up8a6pn8w5/out/v1/66c1fa82f66040fb856a4b9644518c34/cenc.mpd",
+        "Akamai Server": "https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/up8a6pn8w5/out/v1/66c1fa82f66040fb856a4b9644518c34/cenc.mpd",
+        "Cloudfront Server 1": "https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/up8a6pn8w5/out/v1/66c1fa82f66040fb856a4b9644518c34/cenc.mpd",
+        "Cloudfront Server 2": "https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/up8a6pn8w5/out/v1/66c1fa82f66040fb856a4b9644518c34/cenc.mpd"
+      },
+      "drm_key": "f6de44d75c0aa27639dbd0ed312c1b87:c549d60751dbc9e70811c983ec526782"
     },
     {
       "match_id": "amzn1.dv.gti.a1160da8-5aca-4b75-a894-c95f17b0b94e",
