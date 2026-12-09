@@ -1,13 +1,13 @@
 {
   "HeaderInfo": {
     "PlaylistName": "SonyLIV Sports Event Info",
-    "LastUpdate": "06:31 PM 09-12-2026",
+    "LastUpdate": "07:01 PM 09-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Md Sohanur Rahman Hady"
   },
   "Stats": {
-    "LiveCount": 2,
-    "UpcomingCount": 18
+    "LiveCount": 3,
+    "UpcomingCount": 17
   },
   "Matches": [
     {
@@ -64,13 +64,26 @@
       "match_id": "amzn1.dv.gti.cc628e04-f7f1-484c-8532-ffdb9b5c1608",
       "title": "Mohun Bagan Super Giant vs Bengaluru FC - 9 Dec 2026",
       "synopsis": "Watch Mohun Bagan Super Giant take on Bengaluru FC in the ISL 2026-27 as both teams clash in a battle for crucial points and momentum.",
-      "status": "UPCOMING",
-      "time": "Live at 7 PM BDT",
+      "status": "LIVE",
+      "time": "7 PM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.cc628e04-f7f1-484c-8532-ffdb9b5c1608/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
       "match_url": "https://www.primevideo.com/detail/0R97NI6884P45J30BWBAYDUK20?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_3",
       "is_free": false,
-      "stream_url_alpha": "",
-      "drm_key": ""
+      "stream_url_alpha": {
+        "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/hmswjxwa8q/out/v1/ec6a97f9b883421394a5a4689ec86422/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/hmswjxwa8q/out/v1/ec6a97f9b883421394a5a4689ec86422/cenc.mpd",
+        "Akamai Server": "https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/hmswjxwa8q/out/v1/ec6a97f9b883421394a5a4689ec86422/cenc.mpd",
+        "Cloudfront Server 1": "https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/hmswjxwa8q/out/v1/ec6a97f9b883421394a5a4689ec86422/cenc.mpd",
+        "Cloudfront Server 2": "https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/hmswjxwa8q/out/v1/ec6a97f9b883421394a5a4689ec86422/cenc.mpd"
+      },
+      "stream_url_bravo": {
+        "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/ycc0brpf92/out/v1/741ef2b1d19740e5978f58984da0ffbb/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/ycc0brpf92/out/v1/741ef2b1d19740e5978f58984da0ffbb/cenc.mpd",
+        "Akamai Server": "https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/ycc0brpf92/out/v1/741ef2b1d19740e5978f58984da0ffbb/cenc.mpd",
+        "Cloudfront Server 1": "https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/ycc0brpf92/out/v1/741ef2b1d19740e5978f58984da0ffbb/cenc.mpd",
+        "Cloudfront Server 2": "https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/ycc0brpf92/out/v1/741ef2b1d19740e5978f58984da0ffbb/cenc.mpd"
+      },
+      "drm_key": "8712e10838a0d92a1d634ab923396a4f:338bc5ced3de5431ebd2812420ff4142"
     },
     {
       "match_id": "amzn1.dv.gti.1f01a4ae-8d40-432b-b7a3-4408ed221949",
