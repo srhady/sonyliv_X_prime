@@ -1,10 +1,10 @@
 #EXTM3U
 #PLAYLIST:SonyLIV Sports Event Info
-#LAST_UPDATE:06:01 PM 09-12-2026
+#LAST_UPDATE:06:31 PM 09-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
-#LIVE_COUNT:1
-#UPCOMING_COUNT:19
+#LIVE_COUNT:2
+#UPCOMING_COUNT:18
 
 #EXTINF:-1 tvg-id="amzn1.dv.gti.65f8a6a0-8ffc-45d9-bc81-e059b82a0547" tvg-name="Odisha FC vs FC Goa - 9 Dec 2026" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.65f8a6a0-8ffc-45d9-bc81-e059b82a0547/2/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="SonyLIV",Odisha FC vs FC Goa - 9 Dec 2026
 #KODIPROP:inputstream=inputstream.adaptive
@@ -12,4 +12,11 @@
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=5dfe036d4c122a501b6313d09725774d:f898ea53cddbce2788b7856e1681c19a
 https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/ioy7hx40ow/out/v1/0f6a39894300438caad86ede61736ff1/cenc.mpd
+
+#EXTINF:-1 tvg-id="amzn1.dv.gti.2e6a792a-1029-4066-96f7-34b8f6b9aa74" tvg-name="Arsenal vs Real Madrid - 9 Dec 2026" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.2e6a792a-1029-4066-96f7-34b8f6b9aa74/2/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="SonyLIV",Arsenal vs Real Madrid - 9 Dec 2026
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=ebebabcf72495d8f5b0efded492dbf01:bdf461662a90ff9e62616bd22bb3f886
+https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/82so89kkuj/out/v1/81a9cd2eb10e4c37bbee64c7ca7d8d2f/cenc.mpd
 
