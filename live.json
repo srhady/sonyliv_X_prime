@@ -1,13 +1,13 @@
 {
   "HeaderInfo": {
     "PlaylistName": "SonyLIV Sports Event Info",
-    "LastUpdate": "01:01 AM 10-12-2026",
+    "LastUpdate": "01:32 AM 10-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Md Sohanur Rahman Hady"
   },
   "Stats": {
-    "LiveCount": 2,
-    "UpcomingCount": 18
+    "LiveCount": 9,
+    "UpcomingCount": 11
   },
   "Matches": [
     {
@@ -64,85 +64,176 @@
       "match_id": "amzn1.dv.gti.05a2d66d-5da9-4ad5-b616-f57d6e834e0c",
       "title": "Dortmund vs. Inter",
       "synopsis": "UEFA Champions League: Watch Dortmund and Inter face off at BVB Stadion broadcasting live from Dortmund.",
-      "status": "UPCOMING",
-      "time": "Live at 1:25 AM BDT",
+      "status": "LIVE",
+      "time": "1:25 AM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.05a2d66d-5da9-4ad5-b616-f57d6e834e0c/2/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png",
       "match_url": "https://www.primevideo.com/detail/0FHMDM93BAAJV5WQTML0U8P0CS?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_3",
       "is_free": false,
-      "stream_url_alpha": "",
-      "drm_key": ""
+      "stream_url_alpha": {
+        "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/i2ptry8tcq/out/v1/bddb5abfbbb04b3c846d48c206dfb242/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/i2ptry8tcq/out/v1/bddb5abfbbb04b3c846d48c206dfb242/cenc.mpd",
+        "Akamai Server": "https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/i2ptry8tcq/out/v1/bddb5abfbbb04b3c846d48c206dfb242/cenc.mpd",
+        "Cloudfront Server 1": "https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/i2ptry8tcq/out/v1/bddb5abfbbb04b3c846d48c206dfb242/cenc.mpd",
+        "Cloudfront Server 2": "https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/i2ptry8tcq/out/v1/bddb5abfbbb04b3c846d48c206dfb242/cenc.mpd"
+      },
+      "stream_url_bravo": {
+        "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/8tnmr7m603/out/v1/ef762c1a8801412397dd843fde492e5f/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/8tnmr7m603/out/v1/ef762c1a8801412397dd843fde492e5f/cenc.mpd",
+        "Akamai Server": "https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/8tnmr7m603/out/v1/ef762c1a8801412397dd843fde492e5f/cenc.mpd",
+        "Cloudfront Server 1": "https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/8tnmr7m603/out/v1/ef762c1a8801412397dd843fde492e5f/cenc.mpd",
+        "Cloudfront Server 2": "https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/8tnmr7m603/out/v1/ef762c1a8801412397dd843fde492e5f/cenc.mpd"
+      },
+      "drm_key": "1e9e5cbb2ec94b0583c9a9a93c0f1386:b6ebb4ba6439050dd1667164f5f048b8"
     },
     {
       "match_id": "amzn1.dv.gti.16cda98a-33ad-44c1-a924-ed06dcf9bc95",
       "title": "Stuttgart vs. Lille",
       "synopsis": "UEFA Champions League: Watch Stuttgart and Lille face off at Neckarstadion broadcasting live from Stuttgart.",
-      "status": "UPCOMING",
-      "time": "Live at 1:25 AM BDT",
+      "status": "LIVE",
+      "time": "1:25 AM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.16cda98a-33ad-44c1-a924-ed06dcf9bc95/2/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png",
       "match_url": "https://www.primevideo.com/detail/0GI7K75OMFWX6S6F3HHTR0VFKL?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_4",
       "is_free": false,
-      "stream_url_alpha": "",
-      "drm_key": ""
+      "stream_url_alpha": {
+        "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/f37cjfvv1h/out/v1/079526defe9848508d547c11a7bd0141/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/f37cjfvv1h/out/v1/079526defe9848508d547c11a7bd0141/cenc.mpd",
+        "Akamai Server": "https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/f37cjfvv1h/out/v1/079526defe9848508d547c11a7bd0141/cenc.mpd",
+        "Cloudfront Server 1": "https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/f37cjfvv1h/out/v1/079526defe9848508d547c11a7bd0141/cenc.mpd",
+        "Cloudfront Server 2": "https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/f37cjfvv1h/out/v1/079526defe9848508d547c11a7bd0141/cenc.mpd"
+      },
+      "stream_url_bravo": {
+        "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/y447u9o9ws/out/v1/51f36cdb85df4d218788e5b6a00611c3/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/y447u9o9ws/out/v1/51f36cdb85df4d218788e5b6a00611c3/cenc.mpd",
+        "Akamai Server": "https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/y447u9o9ws/out/v1/51f36cdb85df4d218788e5b6a00611c3/cenc.mpd",
+        "Cloudfront Server 1": "https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/y447u9o9ws/out/v1/51f36cdb85df4d218788e5b6a00611c3/cenc.mpd",
+        "Cloudfront Server 2": "https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/y447u9o9ws/out/v1/51f36cdb85df4d218788e5b6a00611c3/cenc.mpd"
+      },
+      "drm_key": "4b2057e50fd685a348b2a0a599fbf52f:8a4946e3ddb13502a2ef0c1b5bb9f111"
     },
     {
       "match_id": "amzn1.dv.gti.1d387e1e-4d0f-44f3-91e8-c009d8c05f24",
       "title": "Arsenal vs. Real Madrid",
       "synopsis": "UEFA Champions League: Watch Arsenal and Real Madrid face off at Emirates Stadium broadcasting live from London.",
-      "status": "UPCOMING",
-      "time": "Live at 1:25 AM BDT",
+      "status": "LIVE",
+      "time": "1:25 AM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.1d387e1e-4d0f-44f3-91e8-c009d8c05f24/2/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png",
       "match_url": "https://www.primevideo.com/detail/0GVVXQYRK4T9Z6P4ZSU0XMDWDG?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_5",
       "is_free": false,
-      "stream_url_alpha": "",
-      "drm_key": ""
+      "stream_url_alpha": {
+        "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/lvkzckmsr0/out/v1/7a034f7fd6fb493f9610afe705d45ebf/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/lvkzckmsr0/out/v1/7a034f7fd6fb493f9610afe705d45ebf/cenc.mpd",
+        "Akamai Server": "https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/lvkzckmsr0/out/v1/7a034f7fd6fb493f9610afe705d45ebf/cenc.mpd",
+        "Cloudfront Server 1": "https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/lvkzckmsr0/out/v1/7a034f7fd6fb493f9610afe705d45ebf/cenc.mpd",
+        "Cloudfront Server 2": "https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/lvkzckmsr0/out/v1/7a034f7fd6fb493f9610afe705d45ebf/cenc.mpd"
+      },
+      "stream_url_bravo": {
+        "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/zsmyhodee9/out/v1/d0125876fbc949e8839cb3a861ed6937/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/zsmyhodee9/out/v1/d0125876fbc949e8839cb3a861ed6937/cenc.mpd",
+        "Akamai Server": "https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/zsmyhodee9/out/v1/d0125876fbc949e8839cb3a861ed6937/cenc.mpd",
+        "Cloudfront Server 1": "https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/zsmyhodee9/out/v1/d0125876fbc949e8839cb3a861ed6937/cenc.mpd",
+        "Cloudfront Server 2": "https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/zsmyhodee9/out/v1/d0125876fbc949e8839cb3a861ed6937/cenc.mpd"
+      },
+      "drm_key": "2845dee7930217818725f619b062e097:2683acd746a2e36108f0512f99e10073"
     },
     {
       "match_id": "amzn1.dv.gti.cf5f71e3-2d89-4442-a9fc-3232a78f9363",
       "title": "PSV vs. Atlético Madrid",
       "synopsis": "UEFA Champions League: Watch PSV and Atlético Madrid face off at PSV Stadion broadcasting live from Eindhoven.",
-      "status": "UPCOMING",
-      "time": "Live at 1:25 AM BDT",
+      "status": "LIVE",
+      "time": "1:25 AM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.cf5f71e3-2d89-4442-a9fc-3232a78f9363/2/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png",
       "match_url": "https://www.primevideo.com/detail/0RFKWE7CFFQYX2HSKH5326FKGZ?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_6",
       "is_free": false,
-      "stream_url_alpha": "",
-      "drm_key": ""
+      "stream_url_alpha": {
+        "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/tnle6ybwcr/out/v1/83babec7f5b048328cad335722e38584/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/tnle6ybwcr/out/v1/83babec7f5b048328cad335722e38584/cenc.mpd",
+        "Akamai Server": "https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/tnle6ybwcr/out/v1/83babec7f5b048328cad335722e38584/cenc.mpd",
+        "Cloudfront Server 1": "https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/tnle6ybwcr/out/v1/83babec7f5b048328cad335722e38584/cenc.mpd",
+        "Cloudfront Server 2": "https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/tnle6ybwcr/out/v1/83babec7f5b048328cad335722e38584/cenc.mpd"
+      },
+      "stream_url_bravo": {
+        "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/vnadzye2mj/out/v1/256254d635384631ad8c0e5d19431185/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/vnadzye2mj/out/v1/256254d635384631ad8c0e5d19431185/cenc.mpd",
+        "Akamai Server": "https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/vnadzye2mj/out/v1/256254d635384631ad8c0e5d19431185/cenc.mpd",
+        "Cloudfront Server 1": "https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/vnadzye2mj/out/v1/256254d635384631ad8c0e5d19431185/cenc.mpd",
+        "Cloudfront Server 2": "https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/vnadzye2mj/out/v1/256254d635384631ad8c0e5d19431185/cenc.mpd"
+      },
+      "drm_key": "905acb0184b8a648f19cab59bfee26f7:5e48fe14a08f71b2da9e262097be3d32"
     },
     {
       "match_id": "amzn1.dv.gti.d2058fa6-1b80-453f-997f-988334f7eb94",
       "title": "Racing Club de Lens vs. Bodø/Glimt",
       "synopsis": "UEFA Champions League: Watch Racing Club de Lens and Bodø/Glimt face off at Stade Bollaert-Delelis broadcasting live from Lens.",
-      "status": "UPCOMING",
-      "time": "Live at 1:25 AM BDT",
+      "status": "LIVE",
+      "time": "1:25 AM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.d2058fa6-1b80-453f-997f-988334f7eb94/2/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png",
       "match_url": "https://www.primevideo.com/detail/0RL850X4YSOG0SNJR0DR9DL4LW?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_7",
       "is_free": false,
-      "stream_url_alpha": "",
-      "drm_key": ""
+      "stream_url_alpha": {
+        "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/cjmhfsq313/out/v1/5cf1d1ba712c4d15a6b7caf2cc7c3edd/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/cjmhfsq313/out/v1/5cf1d1ba712c4d15a6b7caf2cc7c3edd/cenc.mpd",
+        "Akamai Server": "https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/cjmhfsq313/out/v1/5cf1d1ba712c4d15a6b7caf2cc7c3edd/cenc.mpd",
+        "Cloudfront Server 1": "https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/cjmhfsq313/out/v1/5cf1d1ba712c4d15a6b7caf2cc7c3edd/cenc.mpd",
+        "Cloudfront Server 2": "https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/cjmhfsq313/out/v1/5cf1d1ba712c4d15a6b7caf2cc7c3edd/cenc.mpd"
+      },
+      "stream_url_bravo": {
+        "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/aqexcusgug/out/v1/6ca06d111f52413aaf6daa4a821973c5/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/aqexcusgug/out/v1/6ca06d111f52413aaf6daa4a821973c5/cenc.mpd",
+        "Akamai Server": "https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/aqexcusgug/out/v1/6ca06d111f52413aaf6daa4a821973c5/cenc.mpd",
+        "Cloudfront Server 1": "https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/aqexcusgug/out/v1/6ca06d111f52413aaf6daa4a821973c5/cenc.mpd",
+        "Cloudfront Server 2": "https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/aqexcusgug/out/v1/6ca06d111f52413aaf6daa4a821973c5/cenc.mpd"
+      },
+      "drm_key": "4a9a512d01e43a600b987f7dc589ee65:56948107ffeb2f5e83911fab300a1309"
     },
     {
       "match_id": "amzn1.dv.gti.ee5ed087-ef8f-4fea-8575-7602b2347513",
       "title": "Liverpool vs. Porto",
       "synopsis": "UEFA Champions League: Watch Liverpool and Porto face off at Anfield broadcasting live from Liverpool.",
-      "status": "UPCOMING",
-      "time": "Live at 1:25 AM BDT",
+      "status": "LIVE",
+      "time": "1:25 AM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.ee5ed087-ef8f-4fea-8575-7602b2347513/2/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png",
       "match_url": "https://www.primevideo.com/detail/0T9N86OFMMG4BPT35WJYS1JOR7?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_8",
       "is_free": false,
-      "stream_url_alpha": "",
-      "drm_key": ""
+      "stream_url_alpha": {
+        "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/wtqsdgaio0/out/v1/613d47614b4f45e69d95f86bf079d93d/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/wtqsdgaio0/out/v1/613d47614b4f45e69d95f86bf079d93d/cenc.mpd",
+        "Akamai Server": "https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/wtqsdgaio0/out/v1/613d47614b4f45e69d95f86bf079d93d/cenc.mpd",
+        "Cloudfront Server 1": "https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/wtqsdgaio0/out/v1/613d47614b4f45e69d95f86bf079d93d/cenc.mpd",
+        "Cloudfront Server 2": "https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/wtqsdgaio0/out/v1/613d47614b4f45e69d95f86bf079d93d/cenc.mpd"
+      },
+      "stream_url_bravo": {
+        "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/bwpqvj9zar/out/v1/612e827c31c0457fbd75244280a2c485/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/bwpqvj9zar/out/v1/612e827c31c0457fbd75244280a2c485/cenc.mpd",
+        "Akamai Server": "https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/bwpqvj9zar/out/v1/612e827c31c0457fbd75244280a2c485/cenc.mpd",
+        "Cloudfront Server 1": "https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/bwpqvj9zar/out/v1/612e827c31c0457fbd75244280a2c485/cenc.mpd",
+        "Cloudfront Server 2": "https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/bwpqvj9zar/out/v1/612e827c31c0457fbd75244280a2c485/cenc.mpd"
+      },
+      "drm_key": "1de5e5852be6f4d1b6ee99fb1c45d424:25ff5c234e054f38de004913a4795c06"
     },
     {
       "match_id": "amzn1.dv.gti.f82432c3-92af-410f-970b-abe885a110dc",
       "title": "LASK vs. Fenerbahçe",
       "synopsis": "UEFA Champions League: Watch LASK and Fenerbahçe face off at Raiffeisen Arena broadcasting live from Linz.",
-      "status": "UPCOMING",
-      "time": "Live at 1:25 AM BDT",
+      "status": "LIVE",
+      "time": "1:25 AM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.f82432c3-92af-410f-970b-abe885a110dc/2/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png",
       "match_url": "https://www.primevideo.com/detail/0TUGX7UNV4UTOQH33AVIVLJU8S?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_9",
       "is_free": false,
-      "stream_url_alpha": "",
-      "drm_key": ""
+      "stream_url_alpha": {
+        "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/kdovbvkryx/out/v1/b83be8e4f0e04af1bf6890ad79d9a6ab/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/kdovbvkryx/out/v1/b83be8e4f0e04af1bf6890ad79d9a6ab/cenc.mpd",
+        "Akamai Server": "https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/kdovbvkryx/out/v1/b83be8e4f0e04af1bf6890ad79d9a6ab/cenc.mpd",
+        "Cloudfront Server 1": "https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/kdovbvkryx/out/v1/b83be8e4f0e04af1bf6890ad79d9a6ab/cenc.mpd",
+        "Cloudfront Server 2": "https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/kdovbvkryx/out/v1/b83be8e4f0e04af1bf6890ad79d9a6ab/cenc.mpd"
+      },
+      "stream_url_bravo": {
+        "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/h6lutozse7/out/v1/9cf33f80dac04fc98f8a74cbfe1b0e5b/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/h6lutozse7/out/v1/9cf33f80dac04fc98f8a74cbfe1b0e5b/cenc.mpd",
+        "Akamai Server": "https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/h6lutozse7/out/v1/9cf33f80dac04fc98f8a74cbfe1b0e5b/cenc.mpd",
+        "Cloudfront Server 1": "https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/h6lutozse7/out/v1/9cf33f80dac04fc98f8a74cbfe1b0e5b/cenc.mpd",
+        "Cloudfront Server 2": "https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/h6lutozse7/out/v1/9cf33f80dac04fc98f8a74cbfe1b0e5b/cenc.mpd"
+      },
+      "drm_key": "5143d73cc520a7cf97853f70f3b4234e:f1354c200bba6fd404355cb701b64e3e"
     },
     {
       "match_id": "amzn1.dv.gti.166e0694-047c-45de-a021-57fab89bf6a3",
