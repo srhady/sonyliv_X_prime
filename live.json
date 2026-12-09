@@ -1,26 +1,39 @@
 {
   "HeaderInfo": {
     "PlaylistName": "SonyLIV Sports Event Info",
-    "LastUpdate": "04:01 PM 09-12-2026",
+    "LastUpdate": "04:31 PM 09-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Md Sohanur Rahman Hady"
   },
   "Stats": {
-    "LiveCount": 0,
-    "UpcomingCount": 20
+    "LiveCount": 1,
+    "UpcomingCount": 19
   },
   "Matches": [
     {
       "match_id": "amzn1.dv.gti.65f8a6a0-8ffc-45d9-bc81-e059b82a0547",
       "title": "Odisha FC vs FC Goa - 9 Dec 2026",
       "synopsis": "Watch Odisha FC take on FC Goa in the ISL 2026-27 as both teams clash in a battle for crucial points and momentum.",
-      "status": "UPCOMING",
-      "time": "Live at 4:30 PM BDT",
+      "status": "LIVE",
+      "time": "4:30 PM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.65f8a6a0-8ffc-45d9-bc81-e059b82a0547/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
       "match_url": "https://www.primevideo.com/detail/0L6XTQCMB3FSDU47A4VR0CE3IF?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_1",
       "is_free": false,
-      "stream_url_alpha": "",
-      "drm_key": ""
+      "stream_url_alpha": {
+        "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/ioy7hx40ow/out/v1/0f6a39894300438caad86ede61736ff1/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/ioy7hx40ow/out/v1/0f6a39894300438caad86ede61736ff1/cenc.mpd",
+        "Akamai Server": "https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/ioy7hx40ow/out/v1/0f6a39894300438caad86ede61736ff1/cenc.mpd",
+        "Cloudfront Server 1": "https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/ioy7hx40ow/out/v1/0f6a39894300438caad86ede61736ff1/cenc.mpd",
+        "Cloudfront Server 2": "https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/ioy7hx40ow/out/v1/0f6a39894300438caad86ede61736ff1/cenc.mpd"
+      },
+      "stream_url_bravo": {
+        "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/vnt9lovykg/out/v1/f6a7a1a0f9c64d81967f1e9dfe21c23a/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/vnt9lovykg/out/v1/f6a7a1a0f9c64d81967f1e9dfe21c23a/cenc.mpd",
+        "Akamai Server": "https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/vnt9lovykg/out/v1/f6a7a1a0f9c64d81967f1e9dfe21c23a/cenc.mpd",
+        "Cloudfront Server 1": "https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/vnt9lovykg/out/v1/f6a7a1a0f9c64d81967f1e9dfe21c23a/cenc.mpd",
+        "Cloudfront Server 2": "https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/vnt9lovykg/out/v1/f6a7a1a0f9c64d81967f1e9dfe21c23a/cenc.mpd"
+      },
+      "drm_key": "5dfe036d4c122a501b6313d09725774d:f898ea53cddbce2788b7856e1681c19a"
     },
     {
       "match_id": "amzn1.dv.gti.2e6a792a-1029-4066-96f7-34b8f6b9aa74",
