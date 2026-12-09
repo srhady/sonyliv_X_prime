@@ -1,22 +1,36 @@
 #EXTM3U
 #PLAYLIST:SonyLIV Sports Event Info
-#LAST_UPDATE:11:01 PM 09-12-2026
+#LAST_UPDATE:11:31 PM 09-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
-#LIVE_COUNT:2
-#UPCOMING_COUNT:17
+#LIVE_COUNT:4
+#UPCOMING_COUNT:16
 
 #EXTINF:-1 tvg-id="amzn1.dv.gti.25cbc5d2-108f-46c3-a6d8-b4e3dc519e09" tvg-name="Kaun Banega Crorepati" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.25cbc5d2-108f-46c3-a6d8-b4e3dc519e09/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="SonyLIV",Kaun Banega Crorepati
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=1790768fcc6b5f52bed2bd21add6d7a2:50bd138a52a33c8fdcaec43beec11315
-https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/mnsiia1prx/out/v1/7391675404554289b80820f7166a225a/cenc.mpd
+https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/mnsiia1prx/out/v1/7391675404554289b80820f7166a225a/cenc.mpd
 
 #EXTINF:-1 tvg-id="amzn1.dv.gti.2e83cf7d-bed0-453c-8232-81355176d052" tvg-name="Kon Honaar Crorepati" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.2e83cf7d-bed0-453c-8232-81355176d052/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="SonyLIV",Kon Honaar Crorepati
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=05e89814d8e9290fa8d7fef9dff8fc0a:b9a7294a03647b6e752b83b1a059e049
-https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/ml62mc1vxt/out/v1/50bac0121639415697eefb70cdaaa078/cenc.mpd
+https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/ml62mc1vxt/out/v1/50bac0121639415697eefb70cdaaa078/cenc.mpd
+
+#EXTINF:-1 tvg-id="amzn1.dv.gti.6e286ae3-043f-4b2e-a274-c18eefdcddcf" tvg-name="Slovan Bratislava vs. Shakhtar" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.6e286ae3-043f-4b2e-a274-c18eefdcddcf/2/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png" group-title="SonyLIV",Slovan Bratislava vs. Shakhtar
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=c45a757a21c86c608bcc01d40e1cfd07:8a1d22be171c5f839474887b17efdc3c
+https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/8nbl6o5nji/out/v1/95a5d5e8af4040d78bab2b54fac02c8d/cenc.mpd
+
+#EXTINF:-1 tvg-id="amzn1.dv.gti.b87ad162-658c-4234-8c2f-7d9af09e37e1" tvg-name="Betis vs. Calcio Como 1907" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.b87ad162-658c-4234-8c2f-7d9af09e37e1/2/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png" group-title="SonyLIV",Betis vs. Calcio Como 1907
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=64ab1f35e3c82d1832c64606c99d1cbe:7098750516c1f25e87ac8bc2d3eb5145
+https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/dxxlsk9med/out/v1/423b78f5b5064a23865a4b01299f08cf/cenc.mpd
 
