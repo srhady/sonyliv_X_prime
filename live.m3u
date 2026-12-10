@@ -1,6 +1,6 @@
 #EXTM3U
 #PLAYLIST:SonyLIV Sports Event Info
-#LAST_UPDATE:02:03 AM 11-12-2026
+#LAST_UPDATE:02:31 AM 11-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
 #LIVE_COUNT:17
@@ -39,7 +39,7 @@ https://ABGOGXCAAAAAAAAMMU5KSDH55O3JL.ta-enf.bia-cf.live.pv-cdn.net/$T$2D3RhEOhA
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=2e9158a7b948e41f672ee627bc414175:648ba12a3cbc420208b8f4a4554a191c
-https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/zlesalfme5/out/v1/d80ed87a95d6458a8862767311e43161/cenc.mpd
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/zlesalfme5/out/v1/d80ed87a95d6458a8862767311e43161/cenc.mpd
 
 #EXTINF:-1 tvg-id="amzn1.dv.gti.65181a2f-9b34-4968-99f6-f72ec0899d83" tvg-name="Lyon vs. Union SG" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.65181a2f-9b34-4968-99f6-f72ec0899d83/3/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png" group-title="SonyLIV",Lyon vs. Union SG
 #KODIPROP:inputstream=inputstream.adaptive
@@ -81,7 +81,7 @@ https://a191live-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtY
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=5d075a3a02b3f877501e14e91c2c7732:956463e9430c40c3a2e5474f32a0f606
-https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/hzzqrytavw/out/v1/01feedcf3c6c4067aa921ca3f893f058/cenc.mpd
+https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/hzzqrytavw/out/v1/01feedcf3c6c4067aa921ca3f893f058/cenc.mpd
 
 #EXTINF:-1 tvg-id="amzn1.dv.gti.a30b6a99-bad9-4dd4-af4c-c61d65ad4b1c" tvg-name="Leverkusen vs. Beşiktaş" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.a30b6a99-bad9-4dd4-af4c-c61d65ad4b1c/3/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png" group-title="SonyLIV",Leverkusen vs. Beşiktaş
 #KODIPROP:inputstream=inputstream.adaptive
@@ -102,7 +102,7 @@ https://a179live-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtY
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=0dffab55205c1de7188713a698b3c4ee:d6ea31405293cf15340bc186a3e00666
-https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/nofvwbwcpc/out/v1/2ac41f21d75b44cd9ebd05fc21070499/cenc.mpd
+https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/nofvwbwcpc/out/v1/2ac41f21d75b44cd9ebd05fc21070499/cenc.mpd
 
 #EXTINF:-1 tvg-id="amzn1.dv.gti.d0852dd0-e6b3-465c-a1fd-85226ccb6dd5" tvg-name="Levski Sofia vs. Lillestrøm SK" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.d0852dd0-e6b3-465c-a1fd-85226ccb6dd5/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="SonyLIV",Levski Sofia vs. Lillestrøm SK
 #KODIPROP:inputstream=inputstream.adaptive
@@ -123,5 +123,5 @@ https://ABGOGXCAAAAAAAAME4WDM4GO2XOU3.ta-enf.bia-cf.live.pv-cdn.net/$T$2D3RhEOhA
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=7e3294c5921139ec30ac63dcd4b1cd8a:1a89b51586942c21c2fb32e6402c370c
-https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/yb1bctcwiy/out/v1/adeedd12ab04439dbf7b4ecf6cd01b8e/cenc.mpd
+https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/yb1bctcwiy/out/v1/adeedd12ab04439dbf7b4ecf6cd01b8e/cenc.mpd
 
