@@ -1,65 +1,15 @@
 {
   "HeaderInfo": {
     "PlaylistName": "SonyLIV Sports Event Info",
-    "LastUpdate": "11:33 PM 10-12-2026",
+    "LastUpdate": "12:01 AM 11-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Md Sohanur Rahman Hady"
   },
   "Stats": {
-    "LiveCount": 20,
+    "LiveCount": 18,
     "UpcomingCount": 0
   },
   "Matches": [
-    {
-      "match_id": "amzn1.dv.gti.9ffd6322-958d-4da3-ad30-66a0fa77614c",
-      "title": "Kon Honaar Crorepati",
-      "synopsis": "Hosted by Madhuri Dixit, Kon Honar Crorepati tests knowledge, courage and strategy for a chance to win big.",
-      "status": "LIVE",
-      "time": "9 PM BDT",
-      "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.9ffd6322-958d-4da3-ad30-66a0fa77614c/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-      "match_url": "https://www.primevideo.com/detail/0OMLDFCMXCWVFW4185HPJL4H8S?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_1",
-      "is_free": false,
-      "stream_url_alpha": {
-        "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/tgi4lw0rp7/out/v1/898cbaffa3654e0d935b570fb16d9028/cenc.mpd",
-        "Amazon Server": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/tgi4lw0rp7/out/v1/898cbaffa3654e0d935b570fb16d9028/cenc.mpd",
-        "Akamai Server": "https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/tgi4lw0rp7/out/v1/898cbaffa3654e0d935b570fb16d9028/cenc.mpd",
-        "Cloudfront Server 1": "https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/tgi4lw0rp7/out/v1/898cbaffa3654e0d935b570fb16d9028/cenc.mpd",
-        "Cloudfront Server 2": "https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/tgi4lw0rp7/out/v1/898cbaffa3654e0d935b570fb16d9028/cenc.mpd"
-      },
-      "stream_url_bravo": {
-        "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/bmjcvrjslf/out/v1/955209b30f0c456da54ccc7e2c365e82/cenc.mpd",
-        "Amazon Server": "https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/bmjcvrjslf/out/v1/955209b30f0c456da54ccc7e2c365e82/cenc.mpd",
-        "Akamai Server": "https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/bmjcvrjslf/out/v1/955209b30f0c456da54ccc7e2c365e82/cenc.mpd",
-        "Cloudfront Server 1": "https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/bmjcvrjslf/out/v1/955209b30f0c456da54ccc7e2c365e82/cenc.mpd",
-        "Cloudfront Server 2": "https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/bmjcvrjslf/out/v1/955209b30f0c456da54ccc7e2c365e82/cenc.mpd"
-      },
-      "drm_key": "f3392061b444ae28fb6340b9f0d34cb0:48c8f227b1f190eac4741374b62e6da4"
-    },
-    {
-      "match_id": "amzn1.dv.gti.d0a5847c-f091-483b-a6f3-2b01ba772723",
-      "title": "Kaun Banega Crorepati",
-      "synopsis": "KBC Season 18 on Sony LIV! Join Amitabh Bachchan as India's biggest quiz show returns. Play along live, answer in real time, win prizes.",
-      "status": "LIVE",
-      "time": "9 PM BDT",
-      "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.d0a5847c-f091-483b-a6f3-2b01ba772723/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-      "match_url": "https://www.primevideo.com/detail/0RIAMLNK593U470R8P9ER7BP5V?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_2",
-      "is_free": false,
-      "stream_url_alpha": {
-        "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/wldze0inls/out/v1/d3091ca0146d49879f259690977a7abc/cenc.mpd",
-        "Amazon Server": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/wldze0inls/out/v1/d3091ca0146d49879f259690977a7abc/cenc.mpd",
-        "Akamai Server": "https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/wldze0inls/out/v1/d3091ca0146d49879f259690977a7abc/cenc.mpd",
-        "Cloudfront Server 1": "https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/wldze0inls/out/v1/d3091ca0146d49879f259690977a7abc/cenc.mpd",
-        "Cloudfront Server 2": "https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/wldze0inls/out/v1/d3091ca0146d49879f259690977a7abc/cenc.mpd"
-      },
-      "stream_url_bravo": {
-        "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/mvnvr6334j/out/v1/6e469be0c1b64533b73221d45d80b880/cenc.mpd",
-        "Amazon Server": "https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/mvnvr6334j/out/v1/6e469be0c1b64533b73221d45d80b880/cenc.mpd",
-        "Akamai Server": "https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/mvnvr6334j/out/v1/6e469be0c1b64533b73221d45d80b880/cenc.mpd",
-        "Cloudfront Server 1": "https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/mvnvr6334j/out/v1/6e469be0c1b64533b73221d45d80b880/cenc.mpd",
-        "Cloudfront Server 2": "https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/mvnvr6334j/out/v1/6e469be0c1b64533b73221d45d80b880/cenc.mpd"
-      },
-      "drm_key": "114c222a5a71201c3cfa289460798e60:a1333eaff3f68c87558af71ee0828b10"
-    },
     {
       "match_id": "amzn1.dv.gti.f6aa86b0-c7ac-439a-8873-e944e7eda5b8",
       "title": "Kairat vs. Universitatea Craiova",
