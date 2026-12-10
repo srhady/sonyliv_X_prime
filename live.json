@@ -1,255 +1,15 @@
 {
   "HeaderInfo": {
     "PlaylistName": "SonyLIV Sports Event Info",
-    "LastUpdate": "04:01 AM 11-12-2026",
+    "LastUpdate": "04:31 AM 11-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Md Sohanur Rahman Hady"
   },
   "Stats": {
-    "LiveCount": 14,
+    "LiveCount": 0,
     "UpcomingCount": 6
   },
   "Matches": [
-    {
-      "match_id": "amzn1.dv.gti.381f42e0-233c-4e78-8bb3-9e1eb119551a",
-      "title": "Heart of Midlothian FC vs. Borac Banja Luka",
-      "synopsis": "UEFA Conference League: Watch Heart of Midlothian FC and Borac Banja Luka face off at Tynecastle Park broadcasting live from Edinburgh.",
-      "status": "LIVE",
-      "time": "1:45 AM BDT",
-      "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.381f42e0-233c-4e78-8bb3-9e1eb119551a/3/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-      "match_url": "https://www.primevideo.com/detail/0IH7ZIDCF089UHTMW56ZL6VHNE?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_1",
-      "is_free": false,
-      "stream_url_alpha": {
-        "Original Server": "https://ABGOGXCAAAAAAAAMEBY4LX6LKIKA6.ta-enf.bia-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WHqmAWpwcmltZXZpZGVvBBprLsu0BhprGwU0A2pjbG91ZGZyb250AngoZmlkOjAxYTI2MThjLTU0MTktNzczZi1hYzJjLWFlZWZiNGU3ZDkzYRkBOKEFoQJ4IS9wbGF5YmFjay9tL3I0YmlhZnZicWEvcjRiaWFmdmJxYVggoR1TYbwIiUMyqJxGtbQxPF5h0kekTf6y6Itt2uqmtH4/lhr-nitro/playback/m/r4biafvbqa/r4biafvbqa/cenc.mpd"
-      },
-      "drm_key": "20fd7254c1081959b87419998343f5b6:27e05685757ecc63d3d351a89aba009e"
-    },
-    {
-      "match_id": "amzn1.dv.gti.4f9c5385-9f7d-4372-b303-e9754db20cae",
-      "title": "Hajduk Split vs. FC Nordsjælland",
-      "synopsis": "UEFA Conference League: Watch Hajduk Split and FC Nordsjælland face off at Stadion Poljud broadcasting live from Split.",
-      "status": "LIVE",
-      "time": "1:45 AM BDT",
-      "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.4f9c5385-9f7d-4372-b303-e9754db20cae/3/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-      "match_url": "https://www.primevideo.com/detail/0JVA6BNKMBIFEXFJCENC3HS04U?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_2",
-      "is_free": false,
-      "stream_url_alpha": {
-        "Original Server": "https://ABGOGXCAAAAAAAAMMU5KSDH55O3JL.ta-enf.bia-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WHqmAWpwcmltZXZpZGVvBBprLsu4BhprGwU4A2pjbG91ZGZyb250AngoZmlkOjAxYTI2MThjLTYzMmQtNzE0OC04MTQ2LTc3MDJjZDg2YmZjMBkBOKEFoQJ4IS9wbGF5YmFjay9tL21pMXRxM2doeGUvbWkxdHEzZ2h4ZVggagTpn6fdJMh5qnjygQQFrchWy9jr12Nyf2W6Pg6UMpI/lhr-nitro/playback/m/mi1tq3ghxe/mi1tq3ghxe/cenc.mpd"
-      },
-      "drm_key": "ead5322566bde33d66a849c7fcba0c87:fbdfced63fd3e7a156152b2d913044ad"
-    },
-    {
-      "match_id": "amzn1.dv.gti.552f6b30-8831-406b-a14e-b1039a83df95",
-      "title": "FC Thun vs. KAA Gent",
-      "synopsis": "UEFA Conference League: Watch FC Thun and KAA Gent face off at VISANA STADION broadcasting live from Thun.",
-      "status": "LIVE",
-      "time": "1:45 AM BDT",
-      "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.552f6b30-8831-406b-a14e-b1039a83df95/3/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-      "match_url": "https://www.primevideo.com/detail/0K75W509K7S5ZSR1ACQ5BWYYL1?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_3",
-      "is_free": false,
-      "stream_url_alpha": {
-        "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/zlesalfme5/out/v1/d80ed87a95d6458a8862767311e43161/cenc.mpd",
-        "Amazon Server": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/zlesalfme5/out/v1/d80ed87a95d6458a8862767311e43161/cenc.mpd",
-        "Akamai Server": "https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/zlesalfme5/out/v1/d80ed87a95d6458a8862767311e43161/cenc.mpd",
-        "Cloudfront Server 1": "https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/zlesalfme5/out/v1/d80ed87a95d6458a8862767311e43161/cenc.mpd",
-        "Cloudfront Server 2": "https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/zlesalfme5/out/v1/d80ed87a95d6458a8862767311e43161/cenc.mpd"
-      },
-      "stream_url_bravo": {
-        "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/vclcvinyyi/out/v1/821c5ffc0eac4c149c70819e41e73fb9/cenc.mpd",
-        "Amazon Server": "https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/vclcvinyyi/out/v1/821c5ffc0eac4c149c70819e41e73fb9/cenc.mpd",
-        "Akamai Server": "https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/vclcvinyyi/out/v1/821c5ffc0eac4c149c70819e41e73fb9/cenc.mpd",
-        "Cloudfront Server 1": "https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/vclcvinyyi/out/v1/821c5ffc0eac4c149c70819e41e73fb9/cenc.mpd",
-        "Cloudfront Server 2": "https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/vclcvinyyi/out/v1/821c5ffc0eac4c149c70819e41e73fb9/cenc.mpd"
-      },
-      "drm_key": "2e9158a7b948e41f672ee627bc414175:648ba12a3cbc420208b8f4a4554a191c"
-    },
-    {
-      "match_id": "amzn1.dv.gti.65181a2f-9b34-4968-99f6-f72ec0899d83",
-      "title": "Lyon vs. Union SG",
-      "synopsis": "UEFA Europa League: Watch Lyon and Union SG face off at Groupama Stadium broadcasting live from Décines-Charpieu.",
-      "status": "LIVE",
-      "time": "1:45 AM BDT",
-      "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.65181a2f-9b34-4968-99f6-f72ec0899d83/3/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png",
-      "match_url": "https://www.primevideo.com/detail/0L52IXLE72N6G66MEU9FGO048Z?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_4",
-      "is_free": false,
-      "stream_url_alpha": {
-        "Original Server": "https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWHamAWpwcmltZXZpZGVvBBprLsvEBhprGwVEA2ZmYXN0bHkCeChmaWQ6MDFhMjYxOGMtOTFlZi03MTUxLTkzMTMtNDU1MmQ2ZTgyNjFlGQE4oQWhAnghL3BsYXliYWNrL20vdXpwOHZ4ZWxiOS91enA4dnhlbGI5WCA4-7zCGaMwRSsHS-Ed03UxjuQBl4MJPbzPMteJV9fOHg/lhr-nitro/playback/m/uzp8vxelb9/uzp8vxelb9/cenc.mpd"
-      },
-      "drm_key": "996d62f9fb35ef35021ae4eaa5043e5e:b7eca71e6c459618367452d5192d6fd7"
-    },
-    {
-      "match_id": "amzn1.dv.gti.6ff17154-48f5-464d-bb3d-a3a96bafa074",
-      "title": "Bournemouth vs. Plzeň",
-      "synopsis": "UEFA Europa League: Watch Bournemouth and Plzeň face off at Vitality Stadium broadcasting live from Bournemouth.",
-      "status": "LIVE",
-      "time": "1:45 AM BDT",
-      "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.6ff17154-48f5-464d-bb3d-a3a96bafa074/3/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png",
-      "match_url": "https://www.primevideo.com/detail/0LS6XFTC16JCZ5XGSV274MH9IS?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_5",
-      "is_free": false,
-      "stream_url_alpha": {
-        "Original Server": "https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWHamAWpwcmltZXZpZGVvBBprLsvHBhprGwVHA2ZmYXN0bHkCeChmaWQ6MDFhMjYxOGMtYTA5Yi03MTc1LWI3NTMtZjI3NjFjYjE0YjM5GQE4oQWhAnghL3BsYXliYWNrL20vbHl1eTZldG12dy9seXV5NmV0bXZ3WCCIg7mkK03LeStOf-wdL-GAUDHY9xPYdyNNiiEACwsCWA/lhr-nitro/playback/m/lyuy6etmvw/lyuy6etmvw/cenc.mpd"
-      },
-      "drm_key": "dff466eb42519120a87f5ca1d8a2b2d1:c786648cf05e9506f4ec5ced5049a926"
-    },
-    {
-      "match_id": "amzn1.dv.gti.775c4683-76f6-46f1-bfcb-fb1900378060",
-      "title": "Sint-Truidense VV vs. Ajax",
-      "synopsis": "UEFA Conference League: Watch Sint-Truidense VV and Ajax face off at Daio Wasabi Stayen Stadium broadcasting live from Sint-Truiden (St.-Trond).",
-      "status": "LIVE",
-      "time": "1:45 AM BDT",
-      "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.775c4683-76f6-46f1-bfcb-fb1900378060/3/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-      "match_url": "https://www.primevideo.com/detail/0M8015VGS5OQQ0WFBNVE5F359C?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_6",
-      "is_free": false,
-      "stream_url_alpha": {
-        "Original Server": "https://a186live-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WHamAWpwcmltZXZpZGVvBBprLsvLBhprGwVLA2Zha2FtYWkCeChmaWQ6MDFhMjYxOGMtYjAwMy03MGQ4LTkyOGEtMDQzYjRlYTc4N2VkGQE4oQWhAnghL3BsYXliYWNrL20vYzRhenk3ejhudC9jNGF6eTd6OG50WCCBTRJ5nNQxHZmWWUfcAkbxN23z1y2NepYbG17786Zmrg/lhr-nitro/playback/m/c4azy7z8nt/c4azy7z8nt/cenc.mpd"
-      },
-      "drm_key": "410717b52f6d5382dc2359f8c2d2c401:7fce534dbe5eadce7fb47c47b4b6835c"
-    },
-    {
-      "match_id": "amzn1.dv.gti.9c2a202a-4437-4213-b82b-27cfa97b6290",
-      "title": "Brighton vs. Monaco",
-      "synopsis": "UEFA Conference League: Watch Brighton and Monaco face off at American Express Stadium broadcasting live from Falmer.",
-      "status": "LIVE",
-      "time": "1:45 AM BDT",
-      "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.9c2a202a-4437-4213-b82b-27cfa97b6290/3/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png",
-      "match_url": "https://www.primevideo.com/detail/0OEFVJML7DE664PO6VJHZGWFIO?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_7",
-      "is_free": false,
-      "stream_url_alpha": {
-        "Original Server": "https://a191live-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WHamAWpwcmltZXZpZGVvBBprLsvUBhprGwVUA2Zha2FtYWkCeChmaWQ6MDFhMjYxOGMtY2ZjYi03NTZiLWIxMTktOWEzZjU3YTFlOTExGQE4oQWhAnghL3BsYXliYWNrL20vcXppbnQ5YXFyZi9xemludDlhcXJmWCDbJmZxJwiNz8QRr28ECQqD1lC8WPjD4Dzb_8vGA8Y78w/fra-nitro/playback/m/qzint9aqrf/qzint9aqrf/cenc.mpd"
-      },
-      "drm_key": "78ef6eab9eae24b9e3c13975670788f5:21fe2f868bdd4d3752c8620d0b28fe65"
-    },
-    {
-      "match_id": "amzn1.dv.gti.9eb1c952-22c7-47ff-9e38-7ab978826f10",
-      "title": "Real Sociedad de Fútbol vs. SC União Torreense",
-      "synopsis": "UEFA Europa League: Watch Real Sociedad de Fútbol and SC União Torreense face off at Estadio Municipal de Anoeta broadcasting live from Donostia-San Sebastián.",
-      "status": "LIVE",
-      "time": "1:45 AM BDT",
-      "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.9eb1c952-22c7-47ff-9e38-7ab978826f10/3/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-      "match_url": "https://www.primevideo.com/detail/0OJTZKLU1IC3KA9C5DO55J5KPC?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_8",
-      "is_free": false,
-      "stream_url_alpha": {
-        "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/hzzqrytavw/out/v1/01feedcf3c6c4067aa921ca3f893f058/cenc.mpd",
-        "Amazon Server": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/hzzqrytavw/out/v1/01feedcf3c6c4067aa921ca3f893f058/cenc.mpd",
-        "Akamai Server": "https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/hzzqrytavw/out/v1/01feedcf3c6c4067aa921ca3f893f058/cenc.mpd",
-        "Cloudfront Server 1": "https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/hzzqrytavw/out/v1/01feedcf3c6c4067aa921ca3f893f058/cenc.mpd",
-        "Cloudfront Server 2": "https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/hzzqrytavw/out/v1/01feedcf3c6c4067aa921ca3f893f058/cenc.mpd"
-      },
-      "stream_url_bravo": {
-        "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/rckx4lkc2o/out/v1/d1022fd8f5e64106b75e4485091f96da/cenc.mpd",
-        "Amazon Server": "https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/rckx4lkc2o/out/v1/d1022fd8f5e64106b75e4485091f96da/cenc.mpd",
-        "Akamai Server": "https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/rckx4lkc2o/out/v1/d1022fd8f5e64106b75e4485091f96da/cenc.mpd",
-        "Cloudfront Server 1": "https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/rckx4lkc2o/out/v1/d1022fd8f5e64106b75e4485091f96da/cenc.mpd",
-        "Cloudfront Server 2": "https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/rckx4lkc2o/out/v1/d1022fd8f5e64106b75e4485091f96da/cenc.mpd"
-      },
-      "drm_key": "5d075a3a02b3f877501e14e91c2c7732:956463e9430c40c3a2e5474f32a0f606"
-    },
-    {
-      "match_id": "amzn1.dv.gti.a30b6a99-bad9-4dd4-af4c-c61d65ad4b1c",
-      "title": "Leverkusen vs. Beşiktaş",
-      "synopsis": "UEFA Europa League: Watch Leverkusen and Beşiktaş face off at BayArena broadcasting live from Leverkusen.",
-      "status": "LIVE",
-      "time": "1:45 AM BDT",
-      "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.a30b6a99-bad9-4dd4-af4c-c61d65ad4b1c/3/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png",
-      "match_url": "https://www.primevideo.com/detail/0OT3R8NJPIKPCNUOHGQQH9RK0S?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_9",
-      "is_free": false,
-      "stream_url_alpha": {
-        "Original Server": "https://a114live-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WHamAWpwcmltZXZpZGVvBBprLsvfBhprGwVfA2Zha2FtYWkCeChmaWQ6MDFhMjYxOGMtZmU1Mi03NjcxLTg5YzMtNzY5Njc5ODFlZTlmGQE4oQWhAnghL3BsYXliYWNrL20vdDc0cDBxZGZpeC90NzRwMHFkZml4WCCODQI3xLtVuiRUx4X-I1zTLZ5M9EVFYSKdxBxN0iKD2A/fra-nitro/playback/m/t74p0qdfix/t74p0qdfix/cenc.mpd"
-      },
-      "drm_key": "4924a1a8892a29647e2e2fe70711fed0:0795b98b83683a9e329f7ff695bf39f1"
-    },
-    {
-      "match_id": "amzn1.dv.gti.b7aaecb4-f40e-4c16-8162-00183540c424",
-      "title": "AGF vs. FC Twente",
-      "synopsis": "UEFA Conference League: Watch AGF and FC Twente face off at Cepheus Park Randers broadcasting live from Randers.",
-      "status": "LIVE",
-      "time": "1:45 AM BDT",
-      "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.b7aaecb4-f40e-4c16-8162-00183540c424/3/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png",
-      "match_url": "https://www.primevideo.com/detail/0Q1238M3W3ATE1VIT5O0OQXRMS?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_10",
-      "is_free": false,
-      "stream_url_alpha": {
-        "Original Server": "https://a179live-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WHamAWpwcmltZXZpZGVvBBprLsvkBhprGwVkA2Zha2FtYWkCeChmaWQ6MDFhMjYxOGQtMGYzOC03NWNhLWJjZDUtYzgyZDU1NGQ2MWM0GQE4oQWhAnghL3BsYXliYWNrL20vZmFic2EwY25uZi9mYWJzYTBjbm5mWCB5EisZvc9zAO8MUUwYNoGKtd6o9Aa-GCa4ZR92lbq85A/fra-nitro/playback/m/fabsa0cnnf/fabsa0cnnf/cenc.mpd"
-      },
-      "drm_key": "5775bb43da2fba3abd0881c51c87e719:94f932b6b7a1401aff51558e6e6e4fe5"
-    },
-    {
-      "match_id": "amzn1.dv.gti.c7a07488-73d7-4e6f-9ecc-1daf7e812d92",
-      "title": "Mjällby AIF vs. Pafos",
-      "synopsis": "UEFA Conference League: Watch Mjällby AIF and Pafos face off at Olympia broadcasting live from Helsingborg.",
-      "status": "LIVE",
-      "time": "1:45 AM BDT",
-      "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.c7a07488-73d7-4e6f-9ecc-1daf7e812d92/3/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-      "match_url": "https://www.primevideo.com/detail/0QZ2KNBJ64KBM6OQE7QZIZMEFM?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_11",
-      "is_free": false,
-      "stream_url_alpha": {
-        "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/nofvwbwcpc/out/v1/2ac41f21d75b44cd9ebd05fc21070499/cenc.mpd",
-        "Amazon Server": "https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/nofvwbwcpc/out/v1/2ac41f21d75b44cd9ebd05fc21070499/cenc.mpd",
-        "Akamai Server": "https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/nofvwbwcpc/out/v1/2ac41f21d75b44cd9ebd05fc21070499/cenc.mpd",
-        "Cloudfront Server 1": "https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/nofvwbwcpc/out/v1/2ac41f21d75b44cd9ebd05fc21070499/cenc.mpd",
-        "Cloudfront Server 2": "https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/nofvwbwcpc/out/v1/2ac41f21d75b44cd9ebd05fc21070499/cenc.mpd"
-      },
-      "stream_url_bravo": {
-        "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/iqfrcdveqs/out/v1/3c6607a7636143f1aa1a40bce4138a74/cenc.mpd",
-        "Amazon Server": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/iqfrcdveqs/out/v1/3c6607a7636143f1aa1a40bce4138a74/cenc.mpd",
-        "Akamai Server": "https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/iqfrcdveqs/out/v1/3c6607a7636143f1aa1a40bce4138a74/cenc.mpd",
-        "Cloudfront Server 1": "https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/iqfrcdveqs/out/v1/3c6607a7636143f1aa1a40bce4138a74/cenc.mpd",
-        "Cloudfront Server 2": "https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/iqfrcdveqs/out/v1/3c6607a7636143f1aa1a40bce4138a74/cenc.mpd"
-      },
-      "drm_key": "0dffab55205c1de7188713a698b3c4ee:d6ea31405293cf15340bc186a3e00666"
-    },
-    {
-      "match_id": "amzn1.dv.gti.d0852dd0-e6b3-465c-a1fd-85226ccb6dd5",
-      "title": "Levski Sofia vs. Lillestrøm SK",
-      "synopsis": "UEFA Europa League: Watch Levski Sofia and Lillestrøm SK face off at Stadion Vasil Levski broadcasting live from Sofia.",
-      "status": "LIVE",
-      "time": "1:45 AM BDT",
-      "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.d0852dd0-e6b3-465c-a1fd-85226ccb6dd5/3/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-      "match_url": "https://www.primevideo.com/detail/0RI0XOHBEI8H2BAQU7LE9FJT91?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_12",
-      "is_free": false,
-      "stream_url_alpha": {
-        "Original Server": "https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWHamAWpwcmltZXZpZGVvBBprLsvwBhprGwVwA2ZmYXN0bHkCeChmaWQ6MDFhMjYxOGQtM2VjNS03M2I2LTgxMzQtMDAzNGEwM2IyZDQ3GQE4oQWhAnghL3BsYXliYWNrL20vc2JjdHdkZ2dxZC9zYmN0d2RnZ3FkWCBebd-i2iP7uDSXqqQO6LbCefCZ1P5NNjeikZJs_vWhiQ/fra-nitro/playback/m/sbctwdggqd/sbctwdggqd/cenc.mpd"
-      },
-      "drm_key": "69a6a871717c5f65e2d3cddd415d3ef9:6c305e7daf3c67c0da3c681d1ccc6f60"
-    },
-    {
-      "match_id": "amzn1.dv.gti.dbc0f6be-349b-43f6-8cbe-74cb886c19e7",
-      "title": "AC Milan vs. Sunderland",
-      "synopsis": "UEFA Europa League: Watch AC Milan and Sunderland face off at Stadio San Siro broadcasting live from Milan.",
-      "status": "LIVE",
-      "time": "1:45 AM BDT",
-      "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.dbc0f6be-349b-43f6-8cbe-74cb886c19e7/3/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png",
-      "match_url": "https://www.primevideo.com/detail/0S5YUD75BXVG9KYP0987WFQB53?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_13",
-      "is_free": false,
-      "stream_url_alpha": {
-        "Original Server": "https://ABGOGXCAAAAAAAAME4WDM4GO2XOU3.ta-enf.bia-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WHqmAWpwcmltZXZpZGVvBBprLsv0BhprGwV0A2pjbG91ZGZyb250AngoZmlkOjAxYTI2MThkLTRlMTUtNzc1Zi05NDY1LTJiMThmNGU2ZGM5NBkBOKEFoQJ4IS9wbGF5YmFjay9tL2tobzl1aGtyYTMva2hvOXVoa3JhM1ggoprE-MTSaPTk79XyElJInNuDlqFTQQoEPOx_KMpZbqc/lhr-nitro/playback/m/kho9uhkra3/kho9uhkra3/cenc.mpd"
-      },
-      "drm_key": "b87044a916b8c6a58903b2204beaf2cd:268a42f9cdecde256465f919044c66b9"
-    },
-    {
-      "match_id": "amzn1.dv.gti.f0d1131e-3ffd-4822-b995-59b65b498ca6",
-      "title": "Egnatia vs. Kauno Žalgiris",
-      "synopsis": "UEFA Conference League: Watch Egnatia and Kauno Žalgiris face off at Air Albania Stadium broadcasting live from Tiranë.",
-      "status": "LIVE",
-      "time": "1:45 AM BDT",
-      "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.f0d1131e-3ffd-4822-b995-59b65b498ca6/3/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-      "match_url": "https://www.primevideo.com/detail/0TEUXB28ZTQJTG2D51NT35XLLY?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_14",
-      "is_free": false,
-      "stream_url_alpha": {
-        "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/yb1bctcwiy/out/v1/adeedd12ab04439dbf7b4ecf6cd01b8e/cenc.mpd",
-        "Amazon Server": "https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/yb1bctcwiy/out/v1/adeedd12ab04439dbf7b4ecf6cd01b8e/cenc.mpd",
-        "Akamai Server": "https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/yb1bctcwiy/out/v1/adeedd12ab04439dbf7b4ecf6cd01b8e/cenc.mpd",
-        "Cloudfront Server 1": "https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/yb1bctcwiy/out/v1/adeedd12ab04439dbf7b4ecf6cd01b8e/cenc.mpd",
-        "Cloudfront Server 2": "https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/yb1bctcwiy/out/v1/adeedd12ab04439dbf7b4ecf6cd01b8e/cenc.mpd"
-      },
-      "stream_url_bravo": {
-        "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/q5o0voewrs/out/v1/38d9074363f5437981ca5efb9af3b1c2/cenc.mpd",
-        "Amazon Server": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/q5o0voewrs/out/v1/38d9074363f5437981ca5efb9af3b1c2/cenc.mpd",
-        "Akamai Server": "https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/q5o0voewrs/out/v1/38d9074363f5437981ca5efb9af3b1c2/cenc.mpd",
-        "Cloudfront Server 1": "https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/q5o0voewrs/out/v1/38d9074363f5437981ca5efb9af3b1c2/cenc.mpd",
-        "Cloudfront Server 2": "https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/q5o0voewrs/out/v1/38d9074363f5437981ca5efb9af3b1c2/cenc.mpd"
-      },
-      "drm_key": "7e3294c5921139ec30ac63dcd4b1cd8a:1a89b51586942c21c2fb32e6402c370c"
-    },
     {
       "match_id": "amzn1.dv.gti.21ccbaf4-404d-4e7a-90a9-71df4870de41",
       "title": "Pakistan vs Thailand - 11 Dec 2026",
@@ -257,7 +17,7 @@
       "status": "UPCOMING",
       "time": "Live at 10:20 AM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.21ccbaf4-404d-4e7a-90a9-71df4870de41/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-      "match_url": "https://www.primevideo.com/detail/0H5N9RT39E6SYO0K5P0KDNKTOH?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_15",
+      "match_url": "https://www.primevideo.com/detail/0H5N9RT39E6SYO0K5P0KDNKTOH?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_1",
       "is_free": false,
       "stream_url_alpha": "",
       "drm_key": ""
@@ -269,7 +29,7 @@
       "status": "UPCOMING",
       "time": "Live at 2 PM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.10c0c8a4-32f2-431d-b772-0a665552ccca/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-      "match_url": "https://www.primevideo.com/detail/0G5BCCSW3KT351GJT1TFKNHBRE?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_16",
+      "match_url": "https://www.primevideo.com/detail/0G5BCCSW3KT351GJT1TFKNHBRE?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_2",
       "is_free": false,
       "stream_url_alpha": "",
       "drm_key": ""
@@ -281,7 +41,7 @@
       "status": "UPCOMING",
       "time": "Tomorrow 7 PM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.c8e5c34b-0e2d-4f3a-b641-fc33dbd192cb/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-      "match_url": "https://www.primevideo.com/detail/0R1S2LMFTVWJK1NJKKJX58G6VF?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_17",
+      "match_url": "https://www.primevideo.com/detail/0R1S2LMFTVWJK1NJKKJX58G6VF?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_3",
       "is_free": false,
       "stream_url_alpha": "",
       "drm_key": ""
@@ -293,7 +53,7 @@
       "status": "UPCOMING",
       "time": "Sun, Dec 13 5:30 AM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.cbdbc98c-490c-4041-b563-75d3110cfb79/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-      "match_url": "https://www.primevideo.com/detail/0R839EU86TEJWN5HBVEZ2SBSZD?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_18",
+      "match_url": "https://www.primevideo.com/detail/0R839EU86TEJWN5HBVEZ2SBSZD?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_4",
       "is_free": false,
       "stream_url_alpha": "",
       "drm_key": ""
@@ -305,7 +65,7 @@
       "status": "UPCOMING",
       "time": "Sun, Dec 13 4:30 PM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.2b6f4029-f74c-45d4-8401-74d18ee1b569/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-      "match_url": "https://www.primevideo.com/detail/0HQ6IN3Q4D1OCSS1F971IH9DGP?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_19",
+      "match_url": "https://www.primevideo.com/detail/0HQ6IN3Q4D1OCSS1F971IH9DGP?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_5",
       "is_free": false,
       "stream_url_alpha": "",
       "drm_key": ""
@@ -317,7 +77,7 @@
       "status": "UPCOMING",
       "time": "Sun, Dec 13 7 PM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.f12845a7-9e51-42fb-9bb9-b6f5d60976bf/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-      "match_url": "https://www.primevideo.com/detail/0TFL24WASFEN17EL7WRE4835J3?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_20",
+      "match_url": "https://www.primevideo.com/detail/0TFL24WASFEN17EL7WRE4835J3?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_6",
       "is_free": false,
       "stream_url_alpha": "",
       "drm_key": ""
