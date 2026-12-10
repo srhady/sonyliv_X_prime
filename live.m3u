@@ -1,6 +1,6 @@
 #EXTM3U
 #PLAYLIST:SonyLIV Sports Event Info
-#LAST_UPDATE:01:01 AM 11-12-2026
+#LAST_UPDATE:01:31 AM 11-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
 #LIVE_COUNT:18
@@ -25,7 +25,7 @@ https://a37live-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYz
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=8997a93cd1c788a5f83a46f18560aa2d:c0aece9e1ccffaf80226a9a5a315dde6
-https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/w2mczsnhnb/out/v1/ae3a6dff62f14fe280ba4dfed932173b/cenc.mpd
+https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/w2mczsnhnb/out/v1/ae3a6dff62f14fe280ba4dfed932173b/cenc.mpd
 
 #EXTINF:-1 tvg-id="amzn1.dv.gti.50cc880a-7ec7-4150-b845-25ec2d8ce748" tvg-name="Ararat vs. NEC" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.50cc880a-7ec7-4150-b845-25ec2d8ce748/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="SonyLIV",Ararat vs. NEC
 #KODIPROP:inputstream=inputstream.adaptive
@@ -53,7 +53,7 @@ https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=aa8474f7544ec917f2e2186102c7ca3b:2e2b751509f0d099c8e6cd5dbe68bb87
-https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/j5uhev8xnc/out/v1/478fd622f1ce42d3a6abd5e2c3af287a/cenc.mpd
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/j5uhev8xnc/out/v1/478fd622f1ce42d3a6abd5e2c3af287a/cenc.mpd
 
 #EXTINF:-1 tvg-id="amzn1.dv.gti.8f9df97f-ce3c-4697-9790-f1e012ba63f8" tvg-name="Marseille vs. Celta Vigo" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.8f9df97f-ce3c-4697-9790-f1e012ba63f8/3/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png" group-title="SonyLIV",Marseille vs. Celta Vigo
 #KODIPROP:inputstream=inputstream.adaptive
@@ -67,7 +67,7 @@ https://ABKWPI7AAAAAAAAMEPXWLN7KS2EHI.ta-enf.bia-cf.live.pv-cdn.net/$T$2D3RhEOhA
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=44573708c8598009365ee8b1efa82a8f:b2115cadbfde7241a623bd18bb61fab4
-https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/qilln6cuh8/out/v1/d6755abb350f48c58c97547fcbe04484/cenc.mpd
+https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/qilln6cuh8/out/v1/d6755abb350f48c58c97547fcbe04484/cenc.mpd
 
 #EXTINF:-1 tvg-id="amzn1.dv.gti.95b6d69b-6514-4926-8c7b-c5745b31efab" tvg-name="Lincoln Red Imps vs. Midtjylland" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.95b6d69b-6514-4926-8c7b-c5745b31efab/3/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png" group-title="SonyLIV",Lincoln Red Imps vs. Midtjylland
 #KODIPROP:inputstream=inputstream.adaptive
@@ -95,7 +95,7 @@ https://ABKWPI7AAAAAAAAMBKI6E6WKLSGAG.ta-enf.bia-cf.live.pv-cdn.net/$T$2D3RhEOhA
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=6973ea088471f4ed91c71eaf2ce95d30:f68b76301ad6a4a619d45d1bfdf6f2ea
-https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/dho2p8p01p/out/v1/9e44d5f4d5a84e7481febfe247c5a43f/cenc.mpd
+https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/dho2p8p01p/out/v1/9e44d5f4d5a84e7481febfe247c5a43f/cenc.mpd
 
 #EXTINF:-1 tvg-id="amzn1.dv.gti.ab8f34b1-f86f-42cb-a12b-f357fcf49750" tvg-name="Stade Rennais FC vs. Dinamo Zagreb" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.ab8f34b1-f86f-42cb-a12b-f357fcf49750/3/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png" group-title="SonyLIV",Stade Rennais FC vs. Dinamo Zagreb
 #KODIPROP:inputstream=inputstream.adaptive
@@ -123,12 +123,12 @@ https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=af4cf3a752983486c50cbb8511ecb84e:1d89b67077e3739d178f481c84574762
-https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/ha2rn10eug/out/v1/99d59d482c9d469cab326c45d1099a2c/cenc.mpd
+https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/ha2rn10eug/out/v1/99d59d482c9d469cab326c45d1099a2c/cenc.mpd
 
 #EXTINF:-1 tvg-id="amzn1.dv.gti.fd7b05e0-ed90-40ae-89e2-be650fcb0488" tvg-name="Brann vs. Braga" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.fd7b05e0-ed90-40ae-89e2-be650fcb0488/3/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png" group-title="SonyLIV",Brann vs. Braga
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=f92bf531d38c42591dd68aadc66d6b21:a4e90b291f4d28e5c04e2f244f49325e
-https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/8gqs5uabn6/out/v1/87aeca8a46524902ba6b2e762bc65ebc/cenc.mpd
+https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/8gqs5uabn6/out/v1/87aeca8a46524902ba6b2e762bc65ebc/cenc.mpd
 
