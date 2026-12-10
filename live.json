@@ -1,13 +1,13 @@
 {
   "HeaderInfo": {
     "PlaylistName": "SonyLIV Sports Event Info",
-    "LastUpdate": "12:01 AM 11-12-2026",
+    "LastUpdate": "12:31 AM 11-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Md Sohanur Rahman Hady"
   },
   "Stats": {
-    "LiveCount": 18,
-    "UpcomingCount": 0
+    "LiveCount": 19,
+    "UpcomingCount": 1
   },
   "Matches": [
     {
@@ -17,7 +17,7 @@
       "status": "LIVE",
       "time": "9:25 PM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.f6aa86b0-c7ac-439a-8873-e944e7eda5b8/2/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png",
-      "match_url": "https://www.primevideo.com/detail/0TRBQ9R979VJGNKX2RCBS1VGE0?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_3",
+      "match_url": "https://www.primevideo.com/detail/0TRBQ9R979VJGNKX2RCBS1VGE0?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_1",
       "is_free": false,
       "stream_url_alpha": {
         "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/k6auh2bfh3/out/v1/935ce11625bc4ca0b732c613d7f78da5/cenc.mpd",
@@ -42,7 +42,7 @@
       "status": "LIVE",
       "time": "11:10 PM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.13cbe5a9-89db-4c4e-a82b-4e05f7da078a/3/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png",
-      "match_url": "https://www.primevideo.com/detail/0GBSUPJ3A8ZYBRPUJ5DON6XE2Y?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_4",
+      "match_url": "https://www.primevideo.com/detail/0GBSUPJ3A8ZYBRPUJ5DON6XE2Y?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_2",
       "is_free": false,
       "stream_url_alpha": {
         "Original Server": "https://a40live-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WHamAWpwcmltZXZpZGVvBBprLqh7BhprGuH7A2Zha2FtYWkCeChmaWQ6MDFhMjYxMDItYmY1Ni03NjQxLWJiOTYtZjM1YTBiODI5OGViGQE4oQWhAnghL3BsYXliYWNrL20va2hvOXVoa3JhMy9raG85dWhrcmEzWCA_CYDevBo9MwWJRrCngJg4ovmSuJZB-mzRBABvT5hz5A/lhr-nitro/playback/m/kho9uhkra3/kho9uhkra3/cenc.mpd"
@@ -56,7 +56,7 @@
       "status": "LIVE",
       "time": "11:10 PM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.216ed9dc-e00c-4a42-b108-2f654535c77f/3/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png",
-      "match_url": "https://www.primevideo.com/detail/0H4V4UK5ZSDQTIQJ885QNR8OZJ?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_5",
+      "match_url": "https://www.primevideo.com/detail/0H4V4UK5ZSDQTIQJ885QNR8OZJ?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_3",
       "is_free": false,
       "stream_url_alpha": {
         "Original Server": "https://a37live-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WHamAWpwcmltZXZpZGVvBBprLqh_BhprGuH_A2Zha2FtYWkCeChmaWQ6MDFhMjYxMDItY2YwOS03Nzk3LWJmMDItMDhkYmZjNTBiYzRkGQE4oQWhAnghL3BsYXliYWNrL20venZjanZjeGV3ci96dmNqdmN4ZXdyWCA-8k7VcklCCjkObH8XJQQVX31RowUjZDMKy6YsiKY_nw/fra-nitro/playback/m/zvcjvcxewr/zvcjvcxewr/cenc.mpd"
@@ -70,7 +70,7 @@
       "status": "LIVE",
       "time": "11:10 PM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.312fcee7-29f7-4553-abfc-253d657cc50d/3/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-      "match_url": "https://www.primevideo.com/detail/0I2FV0C9U4BNCR4ST56LL87OR1?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_6",
+      "match_url": "https://www.primevideo.com/detail/0I2FV0C9U4BNCR4ST56LL87OR1?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_4",
       "is_free": false,
       "stream_url_alpha": {
         "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/w2mczsnhnb/out/v1/ae3a6dff62f14fe280ba4dfed932173b/cenc.mpd",
@@ -95,7 +95,7 @@
       "status": "LIVE",
       "time": "11:10 PM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.50cc880a-7ec7-4150-b845-25ec2d8ce748/3/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-      "match_url": "https://www.primevideo.com/detail/0JXTCL690CEIEPQY8A7E11B8ZS?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_7",
+      "match_url": "https://www.primevideo.com/detail/0JXTCL690CEIEPQY8A7E11B8ZS?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_5",
       "is_free": false,
       "stream_url_alpha": {
         "Original Server": "https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWHamAWpwcmltZXZpZGVvBBprLqiLBhprGuILA2ZmYXN0bHkCeChmaWQ6MDFhMjYxMDItZmE5Yy03MGQ1LThjNTUtNzJmODUxMTM1NjE1GQE4oQWhAnghL3BsYXliYWNrL20vbHl1eTZldG12dy9seXV5NmV0bXZ3WCD97BfuRkmpzAGNOP1k-qD7MMN3Se_xL8sxdgGhl0LrwA/lhr-nitro/playback/m/lyuy6etmvw/lyuy6etmvw/cenc.mpd"
@@ -109,7 +109,7 @@
       "status": "LIVE",
       "time": "11:10 PM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.6ba362bb-7a56-40a8-b909-f039ddadc9ab/3/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-      "match_url": "https://www.primevideo.com/detail/0LJ0MN0XK6IYT2XQYQYXD47K4R?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_8",
+      "match_url": "https://www.primevideo.com/detail/0LJ0MN0XK6IYT2XQYQYXD47K4R?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_6",
       "is_free": false,
       "stream_url_alpha": {
         "Original Server": "https://a186live-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WHamAWpwcmltZXZpZGVvBBprLqiPBhprGuIPA2Zha2FtYWkCeChmaWQ6MDFhMjYxMDMtMGE3YS03MTAyLWEzOGQtZmVhNmNkOWVhZTUxGQE4oQWhAnghL3BsYXliYWNrL20vYzRhenk3ejhudC9jNGF6eTd6OG50WCBfdKlM7g080ScXFr30szijjcfDRaSu9hSrF_Nx6FejvA/lhr-nitro/playback/m/c4azy7z8nt/c4azy7z8nt/cenc.mpd"
@@ -123,7 +123,7 @@
       "status": "LIVE",
       "time": "11:10 PM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.823a1e06-91e6-4acf-9e55-8b83d652e15d/3/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png",
-      "match_url": "https://www.primevideo.com/detail/0MV5S8KQNTOABB1OI55X7FQ731?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_9",
+      "match_url": "https://www.primevideo.com/detail/0MV5S8KQNTOABB1OI55X7FQ731?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_7",
       "is_free": false,
       "stream_url_alpha": {
         "Original Server": "https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWHamAWpwcmltZXZpZGVvBBprLqiTBhprGuITA2ZmYXN0bHkCeChmaWQ6MDFhMjYxMDMtMWIxYS03MmRiLTgxMzUtNDZiOTE5YzVhNDdmGQE4oQWhAnghL3BsYXliYWNrL20vdDc0cDBxZGZpeC90NzRwMHFkZml4WCAHDS2jyhQFV0kXyif9xuZmU_J4asMqqIIv7HdlDd6spw/fra-nitro/playback/m/t74p0qdfix/t74p0qdfix/cenc.mpd"
@@ -137,7 +137,7 @@
       "status": "LIVE",
       "time": "11:10 PM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.8d4b53c2-a776-4f4e-bd15-400d74526bda/3/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-      "match_url": "https://www.primevideo.com/detail/0NIQXK0T64J7NQO1PITEJ0PGII?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_10",
+      "match_url": "https://www.primevideo.com/detail/0NIQXK0T64J7NQO1PITEJ0PGII?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_8",
       "is_free": false,
       "stream_url_alpha": {
         "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/j5uhev8xnc/out/v1/478fd622f1ce42d3a6abd5e2c3af287a/cenc.mpd",
@@ -162,7 +162,7 @@
       "status": "LIVE",
       "time": "11:10 PM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.8f9df97f-ce3c-4697-9790-f1e012ba63f8/3/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png",
-      "match_url": "https://www.primevideo.com/detail/0NNP5L6JTVSNTTWND19IXU8FSO?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_11",
+      "match_url": "https://www.primevideo.com/detail/0NNP5L6JTVSNTTWND19IXU8FSO?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_9",
       "is_free": false,
       "stream_url_alpha": {
         "Original Server": "https://ABKWPI7AAAAAAAAMEPXWLN7KS2EHI.ta-enf.bia-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WHqmAWpwcmltZXZpZGVvBBprLqidBhprGuIdA2pjbG91ZGZyb250AngoZmlkOjAxYTI2MTAzLTQzNTAtNzNkNy04MjViLWQ1NzE2ZDMxNmIwNRkBOKEFoQJ4IS9wbGF5YmFjay9tL3R1cmF3b3l1Y3AvdHVyYXdveXVjcFggcrB7BqVKTvsS3qz7H0PSZsmJdld5N0iaTglQR_w6BTI/lhr-nitro/playback/m/turawoyucp/turawoyucp/cenc.mpd"
@@ -176,7 +176,7 @@
       "status": "LIVE",
       "time": "11:10 PM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.94735180-a7f4-49f7-bdb9-8a5954c7769e/4/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png",
-      "match_url": "https://www.primevideo.com/detail/0NY00307BWZJ42NTL5Q2JEI2E6?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_12",
+      "match_url": "https://www.primevideo.com/detail/0NY00307BWZJ42NTL5Q2JEI2E6?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_10",
       "is_free": false,
       "stream_url_alpha": {
         "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/qilln6cuh8/out/v1/d6755abb350f48c58c97547fcbe04484/cenc.mpd",
@@ -201,7 +201,7 @@
       "status": "LIVE",
       "time": "11:10 PM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.95b6d69b-6514-4926-8c7b-c5745b31efab/3/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png",
-      "match_url": "https://www.primevideo.com/detail/0O0OYQWS93JCY97BQ7MDA4T2UJ?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_13",
+      "match_url": "https://www.primevideo.com/detail/0O0OYQWS93JCY97BQ7MDA4T2UJ?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_11",
       "is_free": false,
       "stream_url_alpha": {
         "Original Server": "https://ABKWPI7AAAAAAAAMBYYXDM3OK4QKW.ta-enf.bia-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WHqmAWpwcmltZXZpZGVvBBprLqioBhprGuIoA2pjbG91ZGZyb250AngoZmlkOjAxYTI2MTAzLTZlZjEtNzA2Yy05ZWYwLWM3MzVhZjNjMWEyORkBOKEFoQJ4IS9wbGF5YmFjay9tL2ZhYnNhMGNubmYvZmFic2EwY25uZlggIi7RVR3py4M4PCSFfpXlUQVpFb6VJTmmo9sB6zvCDPc/fra-nitro/playback/m/fabsa0cnnf/fabsa0cnnf/cenc.mpd"
@@ -215,7 +215,7 @@
       "status": "LIVE",
       "time": "11:10 PM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.9f3e6671-6a63-4f8e-864c-e8da6aa3900f/3/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png",
-      "match_url": "https://www.primevideo.com/detail/0OL04QSQ8MDZEJ9DHA47BN0V0V?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_14",
+      "match_url": "https://www.primevideo.com/detail/0OL04QSQ8MDZEJ9DHA47BN0V0V?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_12",
       "is_free": false,
       "stream_url_alpha": {
         "Original Server": "https://ABKWPI7AAAAAAAAMHFDYG5PZLIZI4.ta-enf.bia-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WHqmAWpwcmltZXZpZGVvBBprLqitBhprGuItA2pjbG91ZGZyb250AngoZmlkOjAxYTI2MTAzLTgwMTAtNzU4YS05N2I5LWRlMTA2MGJiNGQxOBkBOKEFoQJ4IS9wbGF5YmFjay9tLzJucmp0a3Job2IvMm5yanRrcmhvYlggEtmaDSbHCwxQMdzMXmrutSJ0QG0Fx_xg_eUy9XRMI7E/fra-nitro/playback/m/2nrjtkrhob/2nrjtkrhob/cenc.mpd"
@@ -229,7 +229,7 @@
       "status": "LIVE",
       "time": "11:10 PM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.a60ebede-cad2-40e2-aef2-491c5eb65310/3/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png",
-      "match_url": "https://www.primevideo.com/detail/0OZIXLSL2SC4I5WF88AXZLMNTC?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_15",
+      "match_url": "https://www.primevideo.com/detail/0OZIXLSL2SC4I5WF88AXZLMNTC?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_13",
       "is_free": false,
       "stream_url_alpha": {
         "Original Server": "https://ABKWPI7AAAAAAAAMBKI6E6WKLSGAG.ta-enf.bia-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WHqmAWpwcmltZXZpZGVvBBprLqixBhprGuIxA2pjbG91ZGZyb250AngoZmlkOjAxYTI2MTAzLTkyZGItNzUzZS05NmYzLWMwMjAyZGU3OWMzZBkBOKEFoQJ4IS9wbGF5YmFjay9tL2w1Y3BwdWl3bWMvbDVjcHB1aXdtY1ggh8CjdGc1JZ5BaktKE_dzcBleaciPdZgKEko9dja3COk/fra-nitro/playback/m/l5cppuiwmc/l5cppuiwmc/cenc.mpd"
@@ -243,7 +243,7 @@
       "status": "LIVE",
       "time": "11:10 PM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.a8e08081-1aac-4f72-9fe4-e975c6a3e6f4/3/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-      "match_url": "https://www.primevideo.com/detail/0P5J93IMWYPDGYCTP70L30HSL0?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_16",
+      "match_url": "https://www.primevideo.com/detail/0P5J93IMWYPDGYCTP70L30HSL0?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_14",
       "is_free": false,
       "stream_url_alpha": {
         "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/dho2p8p01p/out/v1/9e44d5f4d5a84e7481febfe247c5a43f/cenc.mpd",
@@ -268,7 +268,7 @@
       "status": "LIVE",
       "time": "11:10 PM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.ab8f34b1-f86f-42cb-a12b-f357fcf49750/3/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png",
-      "match_url": "https://www.primevideo.com/detail/0PB92DW9OG7HTHX7D5I58JROEO?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_17",
+      "match_url": "https://www.primevideo.com/detail/0PB92DW9OG7HTHX7D5I58JROEO?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_15",
       "is_free": false,
       "stream_url_alpha": {
         "Original Server": "https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWHamAWpwcmltZXZpZGVvBBprLqi8BhprGuI8A2ZmYXN0bHkCeChmaWQ6MDFhMjYxMDMtYmI1Ni03MzcxLTg3MWMtYTdlNTAzMTRhOTdhGQE4oQWhAnghL3BsYXliYWNrL20vc2JjdHdkZ2dxZC9zYmN0d2RnZ3FkWCAl9g1YsqiKJwKtmD-DH0sF3uxHcilNAod8DlUFoQjY_w/fra-nitro/playback/m/sbctwdggqd/sbctwdggqd/cenc.mpd"
@@ -282,7 +282,7 @@
       "status": "LIVE",
       "time": "11:10 PM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.aebd4189-335c-42ae-9903-c084e7eaac42/4/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png",
-      "match_url": "https://www.primevideo.com/detail/0PI11P0SEDPYGDYWVALVH8SVUQ?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_18",
+      "match_url": "https://www.primevideo.com/detail/0PI11P0SEDPYGDYWVALVH8SVUQ?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_16",
       "is_free": false,
       "stream_url_alpha": {
         "Original Server": "https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWHamAWpwcmltZXZpZGVvBBprLqjABhprGuJAA2ZmYXN0bHkCeChmaWQ6MDFhMjYxMDMtY2I2ZC03MTNhLWI3YjktMmU4MGJhZjAwMTAyGQE4oQWhAnghL3BsYXliYWNrL20vcGg4Y2ZibnhpYy9waDhjZmJueGljWCA83vX1zaimEdmYAwETfLkKHUCfrRa6T8AxTGAhYWNM8g/lhr-nitro/playback/m/ph8cfbnxic/ph8cfbnxic/cenc.mpd"
@@ -296,7 +296,7 @@
       "status": "LIVE",
       "time": "11:10 PM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.b13c20b6-de36-4e26-a8a6-fbb8da2b2c69/3/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-      "match_url": "https://www.primevideo.com/detail/0PNCIW4IKP7KFRZDF888WW5OQ1?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_19",
+      "match_url": "https://www.primevideo.com/detail/0PNCIW4IKP7KFRZDF888WW5OQ1?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_17",
       "is_free": false,
       "stream_url_alpha": {
         "Original Server": "https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWHamAWpwcmltZXZpZGVvBBprLqjEBhprGuJEA2ZmYXN0bHkCeChmaWQ6MDFhMjYxMDMtZGMxZC03NGQ3LTlkZDAtMTkxNDk2N2UwMTNkGQE4oQWhAnghL3BsYXliYWNrL20vcjRiaWFmdmJxYS9yNGJpYWZ2YnFhWCBLo1vBFewlobyBKaMNoinBQXP80zGrv-pj2sH-IsEsIA/lhr-nitro/playback/m/r4biafvbqa/r4biafvbqa/cenc.mpd"
@@ -310,7 +310,7 @@
       "status": "LIVE",
       "time": "11:10 PM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.c5ab3b8c-f4ee-464c-801d-cc4b1f049910/2/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png",
-      "match_url": "https://www.primevideo.com/detail/0QUWCMW7J5FEG26ICG9QHLJ500?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_20",
+      "match_url": "https://www.primevideo.com/detail/0QUWCMW7J5FEG26ICG9QHLJ500?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_18",
       "is_free": false,
       "stream_url_alpha": {
         "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/ha2rn10eug/out/v1/99d59d482c9d469cab326c45d1099a2c/cenc.mpd",
@@ -327,6 +327,43 @@
         "Cloudfront Server 2": "https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/amqxeavgsp/out/v1/7332898162a44e0790b8815996bd0a4f/cenc.mpd"
       },
       "drm_key": "af4cf3a752983486c50cbb8511ecb84e:1d89b67077e3739d178f481c84574762"
+    },
+    {
+      "match_id": "amzn1.dv.gti.fd7b05e0-ed90-40ae-89e2-be650fcb0488",
+      "title": "Brann vs. Braga",
+      "synopsis": "UEFA Conference League: Watch Brann and Braga face off at Brann Stadion broadcasting live from Bergen.",
+      "status": "LIVE",
+      "time": "11:10 PM BDT",
+      "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.fd7b05e0-ed90-40ae-89e2-be650fcb0488/3/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png",
+      "match_url": "https://www.primevideo.com/detail/0U5UKRKBSN8GPMZNMA7NZPUGLK?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_19",
+      "is_free": false,
+      "stream_url_alpha": {
+        "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/8gqs5uabn6/out/v1/87aeca8a46524902ba6b2e762bc65ebc/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/8gqs5uabn6/out/v1/87aeca8a46524902ba6b2e762bc65ebc/cenc.mpd",
+        "Akamai Server": "https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/8gqs5uabn6/out/v1/87aeca8a46524902ba6b2e762bc65ebc/cenc.mpd",
+        "Cloudfront Server 1": "https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/8gqs5uabn6/out/v1/87aeca8a46524902ba6b2e762bc65ebc/cenc.mpd",
+        "Cloudfront Server 2": "https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/8gqs5uabn6/out/v1/87aeca8a46524902ba6b2e762bc65ebc/cenc.mpd"
+      },
+      "stream_url_bravo": {
+        "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/u1o0itvz3k/out/v1/38a456da3e8c42d880fd62f0c403a6b9/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/u1o0itvz3k/out/v1/38a456da3e8c42d880fd62f0c403a6b9/cenc.mpd",
+        "Akamai Server": "https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/u1o0itvz3k/out/v1/38a456da3e8c42d880fd62f0c403a6b9/cenc.mpd",
+        "Cloudfront Server 1": "https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/u1o0itvz3k/out/v1/38a456da3e8c42d880fd62f0c403a6b9/cenc.mpd",
+        "Cloudfront Server 2": "https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/u1o0itvz3k/out/v1/38a456da3e8c42d880fd62f0c403a6b9/cenc.mpd"
+      },
+      "drm_key": "f92bf531d38c42591dd68aadc66d6b21:a4e90b291f4d28e5c04e2f244f49325e"
+    },
+    {
+      "match_id": "amzn1.dv.gti.1ef49e48-81bd-47d5-a32d-bae25a70cb49",
+      "title": "Poznań vs. Ferencváros",
+      "synopsis": "UEFA Europa League: Watch Poznań and Ferencváros face off at Enea Stadion broadcasting live from Poznań.",
+      "status": "UPCOMING",
+      "time": "Live at 1:45 AM BDT",
+      "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.1ef49e48-81bd-47d5-a32d-bae25a70cb49/3/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png",
+      "match_url": "https://www.primevideo.com/detail/0GZL1PE4I2Q20TSJ9UTJTEXOAX?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_20",
+      "is_free": false,
+      "stream_url_alpha": "",
+      "drm_key": ""
     }
   ]
 }
