@@ -1,26 +1,39 @@
 {
   "HeaderInfo": {
     "PlaylistName": "SonyLIV Sports Event Info",
-    "LastUpdate": "01:31 PM 10-12-2026",
+    "LastUpdate": "02:01 PM 10-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Md Sohanur Rahman Hady"
   },
   "Stats": {
-    "LiveCount": 0,
-    "UpcomingCount": 20
+    "LiveCount": 1,
+    "UpcomingCount": 19
   },
   "Matches": [
     {
       "match_id": "amzn1.dv.gti.ad59b7d5-1c12-48a1-b2c0-821eff71eb25",
       "title": "AfrAsia Bank Mauritius Open - Day 1 - 10 Dec 2026",
       "synopsis": "Watch all the action from AfrAsia Bank Mauritius Open Day 1, LIVE on Sony LIV.",
-      "status": "UPCOMING",
-      "time": "Live at 2 PM BDT",
+      "status": "LIVE",
+      "time": "2 PM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.ad59b7d5-1c12-48a1-b2c0-821eff71eb25/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
       "match_url": "https://www.primevideo.com/detail/0PF2HKH027I402N9JT3XVLCP45?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_1",
       "is_free": false,
-      "stream_url_alpha": "",
-      "drm_key": ""
+      "stream_url_alpha": {
+        "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/c2nuy7uv1c/out/v1/ad4cf1fa04794c898760cea88534048e/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/c2nuy7uv1c/out/v1/ad4cf1fa04794c898760cea88534048e/cenc.mpd",
+        "Akamai Server": "https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/c2nuy7uv1c/out/v1/ad4cf1fa04794c898760cea88534048e/cenc.mpd",
+        "Cloudfront Server 1": "https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/c2nuy7uv1c/out/v1/ad4cf1fa04794c898760cea88534048e/cenc.mpd",
+        "Cloudfront Server 2": "https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/c2nuy7uv1c/out/v1/ad4cf1fa04794c898760cea88534048e/cenc.mpd"
+      },
+      "stream_url_bravo": {
+        "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/9ionynrtsa/out/v1/c92acb39aacc457e85866ee5278cb8ad/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/9ionynrtsa/out/v1/c92acb39aacc457e85866ee5278cb8ad/cenc.mpd",
+        "Akamai Server": "https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/9ionynrtsa/out/v1/c92acb39aacc457e85866ee5278cb8ad/cenc.mpd",
+        "Cloudfront Server 1": "https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/9ionynrtsa/out/v1/c92acb39aacc457e85866ee5278cb8ad/cenc.mpd",
+        "Cloudfront Server 2": "https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/9ionynrtsa/out/v1/c92acb39aacc457e85866ee5278cb8ad/cenc.mpd"
+      },
+      "drm_key": "7b035e10cb9acfd69d130dff66fdb3a0:9303e767283ca956acde1a31808e56fd"
     },
     {
       "match_id": "amzn1.dv.gti.c6003fc8-ce33-4c81-9aa6-5089db6c82b2",
@@ -48,11 +61,11 @@
     },
     {
       "match_id": "amzn1.dv.gti.d458dd17-c2e9-4032-bb9a-31e4ec603519",
-      "title": "FC Kairat Almaty vs Universitatea Craiova - MD 5 - 10 Dec 2026",
-      "synopsis": "Watch FC Kairat Almaty take on Universitatea Craiova in the UEFA Conference League and enjoy all the LIVE action, only on Sony LIV.",
+      "title": "Kairat vs. Universitatea Craiova",
+      "synopsis": "UEFA Conference League: Watch Kairat and Universitatea Craiova face off at Ortalyq stadıon broadcasting live from Almatı (Almaty).",
       "status": "UPCOMING",
       "time": "Live at 8:55 PM BDT",
-      "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.d458dd17-c2e9-4032-bb9a-31e4ec603519/4/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+      "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.d458dd17-c2e9-4032-bb9a-31e4ec603519/5/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png",
       "match_url": "https://www.primevideo.com/detail/0RQ6K4JCXS7LHBIVXKAAE663H5?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_4",
       "is_free": false,
       "stream_url_alpha": "",
