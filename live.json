@@ -1,40 +1,15 @@
 {
   "HeaderInfo": {
     "PlaylistName": "SonyLIV Sports Event Info",
-    "LastUpdate": "09:32 PM 21-12-2026",
+    "LastUpdate": "10:31 PM 21-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Md Sohanur Rahman Hady"
   },
   "Stats": {
-    "LiveCount": 3,
+    "LiveCount": 2,
     "UpcomingCount": 3
   },
   "Matches": [
-    {
-      "match_id": "amzn1.dv.gti.ae8b2084-a720-42a6-b0d1-1da3ac7e4160",
-      "title": "Mumbai City FC vs Inter Kashi - 21 Dec 2026",
-      "synopsis": "Watch Mumbai City FC take on Inter Kashi in the ISL 2026-27 as both teams clash in a battle for crucial points and momentum.",
-      "status": "LIVE",
-      "time": "7 PM BDT",
-      "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.ae8b2084-a720-42a6-b0d1-1da3ac7e4160/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-      "match_url": "https://www.primevideo.com/detail/0PHM0TKJ54G38DKM8IDXNG4F34?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_1",
-      "is_free": false,
-      "stream_url_alpha": {
-        "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/5txbnfohr6/out/v1/6201f492e7a247d1b26e10b788eedc91/cenc.mpd",
-        "Amazon Server": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/5txbnfohr6/out/v1/6201f492e7a247d1b26e10b788eedc91/cenc.mpd",
-        "Akamai Server": "https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/5txbnfohr6/out/v1/6201f492e7a247d1b26e10b788eedc91/cenc.mpd",
-        "Cloudfront Server 1": "https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/5txbnfohr6/out/v1/6201f492e7a247d1b26e10b788eedc91/cenc.mpd",
-        "Cloudfront Server 2": "https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/5txbnfohr6/out/v1/6201f492e7a247d1b26e10b788eedc91/cenc.mpd"
-      },
-      "stream_url_bravo": {
-        "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/haarl3heqq/out/v1/86b42bb0777d42388d51cd0b7fb993ee/cenc.mpd",
-        "Amazon Server": "https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/haarl3heqq/out/v1/86b42bb0777d42388d51cd0b7fb993ee/cenc.mpd",
-        "Akamai Server": "https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/haarl3heqq/out/v1/86b42bb0777d42388d51cd0b7fb993ee/cenc.mpd",
-        "Cloudfront Server 1": "https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/haarl3heqq/out/v1/86b42bb0777d42388d51cd0b7fb993ee/cenc.mpd",
-        "Cloudfront Server 2": "https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/haarl3heqq/out/v1/86b42bb0777d42388d51cd0b7fb993ee/cenc.mpd"
-      },
-      "drm_key": "8efde2bd4af38faa798c06bb9c0f3d19:3bc761dea31fc6cc3f4b4530020f5af3"
-    },
     {
       "match_id": "amzn1.dv.gti.66dd914e-7bae-479c-9262-1f3b4020b9f0",
       "title": "Kaun Banega Crorepati",
@@ -42,7 +17,7 @@
       "status": "LIVE",
       "time": "9 PM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.66dd914e-7bae-479c-9262-1f3b4020b9f0/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-      "match_url": "https://www.primevideo.com/detail/0L8UFNSVF59NOAWMFHKMLSK2K0?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_2",
+      "match_url": "https://www.primevideo.com/detail/0L8UFNSVF59NOAWMFHKMLSK2K0?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_1",
       "is_free": false,
       "stream_url_alpha": {
         "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/n2usflng9h/out/v1/8053b10271794fdc94816e2482d179d0/cenc.mpd",
@@ -67,7 +42,7 @@
       "status": "LIVE",
       "time": "9 PM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.affb6da9-07f7-4e20-ace8-ea59e66de913/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-      "match_url": "https://www.primevideo.com/detail/0PKOENS6A7W0LCQB8KVF8KYFWZ?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_3",
+      "match_url": "https://www.primevideo.com/detail/0PKOENS6A7W0LCQB8KVF8KYFWZ?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_2",
       "is_free": false,
       "stream_url_alpha": {
         "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/193ihzxaph/out/v1/99fc94b1d1bb4b85b81fc8fd6b0f63af/cenc.mpd",
@@ -92,7 +67,7 @@
       "status": "UPCOMING",
       "time": "Tomorrow 4:30 PM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.afaac283-a363-407d-8a31-b6639ab9e06f/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-      "match_url": "https://www.primevideo.com/detail/0PK089XR13GZA47SKD2S4ULCHB?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_4",
+      "match_url": "https://www.primevideo.com/detail/0PK089XR13GZA47SKD2S4ULCHB?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_3",
       "is_free": false,
       "stream_url_alpha": "",
       "drm_key": ""
@@ -104,7 +79,7 @@
       "status": "UPCOMING",
       "time": "Tomorrow 7 PM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.9ecbc229-efeb-4adb-8444-177d59bd27e4/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-      "match_url": "https://www.primevideo.com/detail/0OK1RSUN8IKLLWQ5EO5POXMRXG?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_5",
+      "match_url": "https://www.primevideo.com/detail/0OK1RSUN8IKLLWQ5EO5POXMRXG?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_4",
       "is_free": false,
       "stream_url_alpha": "",
       "drm_key": ""
@@ -116,7 +91,7 @@
       "status": "UPCOMING",
       "time": "Wed, Dec 23 3:30 AM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.4f31e30f-8b86-44dc-ae75-86c93d987f65/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-      "match_url": "https://www.primevideo.com/detail/0JUE9VQX210Q6AYBRWK25G2YJP?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_6",
+      "match_url": "https://www.primevideo.com/detail/0JUE9VQX210Q6AYBRWK25G2YJP?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_5",
       "is_free": false,
       "stream_url_alpha": "",
       "drm_key": ""
