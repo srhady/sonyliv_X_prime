@@ -1,17 +1,10 @@
 #EXTM3U
 #PLAYLIST:SonyLIV Sports Event Info
-#LAST_UPDATE:10:31 PM 22-12-2026
+#LAST_UPDATE:11:31 PM 22-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
-#LIVE_COUNT:3
+#LIVE_COUNT:2
 #UPCOMING_COUNT:5
-
-#EXTINF:-1 tvg-id="amzn1.dv.gti.9ecbc229-efeb-4adb-8444-177d59bd27e4" tvg-name="FC Goa vs Mohun Bagan Super Giant - 22 Dec 2026" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.9ecbc229-efeb-4adb-8444-177d59bd27e4/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="SonyLIV",FC Goa vs Mohun Bagan Super Giant - 22 Dec 2026
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=ed92d5b252dbc0f11710e03a14395d45:f5fbb599dcad946b7169b9899ef69eed
-https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/l1qze9nuom/out/v1/bb06f6bc738d47a3a441cf72f77bfac2/cenc.mpd
 
 #EXTINF:-1 tvg-id="amzn1.dv.gti.04020f85-8a65-4b62-b870-2178c5e4bb01" tvg-name="Kaun Banega Crorepati" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.04020f85-8a65-4b62-b870-2178c5e4bb01/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="SonyLIV",Kaun Banega Crorepati
 #KODIPROP:inputstream=inputstream.adaptive
@@ -25,5 +18,5 @@ https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/kgow0awffj/
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=695291e858efdc0e8be4b0c1dc8c85c5:883c820c00f1012e9f98e6f1a45896c0
-https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/2ogotwmlgf/out/v1/6dacbfe3301142cc882ebb89994fbc0d/cenc.mpd
+https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/2ogotwmlgf/out/v1/6dacbfe3301142cc882ebb89994fbc0d/cenc.mpd
 
