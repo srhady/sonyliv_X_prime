@@ -1,12 +1,12 @@
 {
   "HeaderInfo": {
     "PlaylistName": "SonyLIV Sports Event Info",
-    "LastUpdate": "04:01 PM 22-12-2026",
+    "LastUpdate": "04:31 PM 22-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Md Sohanur Rahman Hady"
   },
   "Stats": {
-    "LiveCount": 0,
+    "LiveCount": 1,
     "UpcomingCount": 6
   },
   "Matches": [
@@ -14,13 +14,26 @@
       "match_id": "amzn1.dv.gti.afaac283-a363-407d-8a31-b6639ab9e06f",
       "title": "Bengaluru FC vs Punjab FC - 22 Dec 2026",
       "synopsis": "Watch Bengaluru FC take on Punjab FC in the ISL 2026-27 as both teams clash in a battle for crucial points and momentum.",
-      "status": "UPCOMING",
-      "time": "Live at 4:30 PM BDT",
+      "status": "LIVE",
+      "time": "4:30 PM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.afaac283-a363-407d-8a31-b6639ab9e06f/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
       "match_url": "https://www.primevideo.com/detail/0PK089XR13GZA47SKD2S4ULCHB?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_1",
       "is_free": false,
-      "stream_url_alpha": "",
-      "drm_key": ""
+      "stream_url_alpha": {
+        "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/h3na4sywry/out/v1/099ceb862e7644d0aec14449441fefde/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/h3na4sywry/out/v1/099ceb862e7644d0aec14449441fefde/cenc.mpd",
+        "Akamai Server": "https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/h3na4sywry/out/v1/099ceb862e7644d0aec14449441fefde/cenc.mpd",
+        "Cloudfront Server 1": "https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/h3na4sywry/out/v1/099ceb862e7644d0aec14449441fefde/cenc.mpd",
+        "Cloudfront Server 2": "https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/h3na4sywry/out/v1/099ceb862e7644d0aec14449441fefde/cenc.mpd"
+      },
+      "stream_url_bravo": {
+        "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/q3n5vsdw3w/out/v1/7ca8048683fb4c2087ffe4711b9083fd/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/q3n5vsdw3w/out/v1/7ca8048683fb4c2087ffe4711b9083fd/cenc.mpd",
+        "Akamai Server": "https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/q3n5vsdw3w/out/v1/7ca8048683fb4c2087ffe4711b9083fd/cenc.mpd",
+        "Cloudfront Server 1": "https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/q3n5vsdw3w/out/v1/7ca8048683fb4c2087ffe4711b9083fd/cenc.mpd",
+        "Cloudfront Server 2": "https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/q3n5vsdw3w/out/v1/7ca8048683fb4c2087ffe4711b9083fd/cenc.mpd"
+      },
+      "drm_key": "b11bde5e979063d2261063729072a1d8:649148bba07e0b9c55fac3db0e349ad9"
     },
     {
       "match_id": "amzn1.dv.gti.9ecbc229-efeb-4adb-8444-177d59bd27e4",
@@ -78,6 +91,18 @@
       "time": "Wed, Dec 30 6:30 AM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.0fbf3485-ea84-48ff-9424-b17c86415b26/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
       "match_url": "https://www.primevideo.com/detail/0G3656AYEREUS70H1K2XX6QIP2?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_6",
+      "is_free": false,
+      "stream_url_alpha": "",
+      "drm_key": ""
+    },
+    {
+      "match_id": "amzn1.dv.gti.1d998afd-7897-4828-9ef6-a57b3a745cdf",
+      "title": "Northern Brave vs Central Hinds - 30 Dec 2026 ",
+      "synopsis": "Northern Brave take on Central Hinds in the Men's Super Smash 2026/27 as both teams look to make a strong start to the competition. Catch all the action LIVE, only on Sony LIV.",
+      "status": "UPCOMING",
+      "time": "Wed, Dec 30 10:15 AM BDT",
+      "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.1d998afd-7897-4828-9ef6-a57b3a745cdf/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+      "match_url": "https://www.primevideo.com/detail/0GWP0VX7PG4RI8XLK4FAXQEQQN?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_7",
       "is_free": false,
       "stream_url_alpha": "",
       "drm_key": ""
