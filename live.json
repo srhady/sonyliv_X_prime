@@ -1,13 +1,13 @@
 {
   "HeaderInfo": {
     "PlaylistName": "SonyLIV Sports Event Info",
-    "LastUpdate": "04:31 PM 22-12-2026",
+    "LastUpdate": "06:31 PM 22-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Md Sohanur Rahman Hady"
   },
   "Stats": {
     "LiveCount": 1,
-    "UpcomingCount": 6
+    "UpcomingCount": 8
   },
   "Matches": [
     {
@@ -48,13 +48,37 @@
       "drm_key": ""
     },
     {
+      "match_id": "amzn1.dv.gti.04020f85-8a65-4b62-b870-2178c5e4bb01",
+      "title": "Kaun Banega Crorepati",
+      "synopsis": "KBC Season 18 on Sony LIV! Join Amitabh Bachchan as India's biggest quiz show returns. Play along live, answer in real time, win prizes.",
+      "status": "UPCOMING",
+      "time": "Live at 9 PM BDT",
+      "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.04020f85-8a65-4b62-b870-2178c5e4bb01/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+      "match_url": "https://www.primevideo.com/detail/0FE5GQSFABK7EUEHISKDWWWPVL?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_3",
+      "is_free": false,
+      "stream_url_alpha": "",
+      "drm_key": ""
+    },
+    {
+      "match_id": "amzn1.dv.gti.172715b2-c022-4c9f-be6c-38400a49eee6",
+      "title": "Kon Honaar Crorepati",
+      "synopsis": "Hosted by Madhuri Dixit, Kon Honar Crorepati tests knowledge, courage and strategy for a chance to win big.",
+      "status": "UPCOMING",
+      "time": "Live at 9 PM BDT",
+      "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.172715b2-c022-4c9f-be6c-38400a49eee6/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+      "match_url": "https://www.primevideo.com/detail/0GIYD19XLTQH8DZKVHL5I7RAW6?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_4",
+      "is_free": false,
+      "stream_url_alpha": "",
+      "drm_key": ""
+    },
+    {
       "match_id": "amzn1.dv.gti.4f31e30f-8b86-44dc-ae75-86c93d987f65",
       "title": "3rd ODI - 23 Dec 2026",
       "synopsis": "Watch New Zealand Women face Bangladesh Women in the 3rd ODI. Catch all the action LIVE, only on Sony LIV.",
       "status": "UPCOMING",
       "time": "Tomorrow 3:30 AM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.4f31e30f-8b86-44dc-ae75-86c93d987f65/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-      "match_url": "https://www.primevideo.com/detail/0JUE9VQX210Q6AYBRWK25G2YJP?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_3",
+      "match_url": "https://www.primevideo.com/detail/0JUE9VQX210Q6AYBRWK25G2YJP?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_5",
       "is_free": false,
       "stream_url_alpha": "",
       "drm_key": ""
@@ -66,7 +90,7 @@
       "status": "UPCOMING",
       "time": "Sun, Dec 27 5 AM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.ff0a53f9-ba42-4756-a10b-442bbf374350/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-      "match_url": "https://www.primevideo.com/detail/0U9694GQQMML8ZLIUA2YKIVM1C?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_4",
+      "match_url": "https://www.primevideo.com/detail/0U9694GQQMML8ZLIUA2YKIVM1C?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_6",
       "is_free": false,
       "stream_url_alpha": "",
       "drm_key": ""
@@ -78,7 +102,7 @@
       "status": "UPCOMING",
       "time": "Sun, Dec 27 8:45 AM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.73d5c856-5122-4ead-ab09-1ed170192e6a/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-      "match_url": "https://www.primevideo.com/detail/0M0HJL7A0R0773DQTYI5RSEP2I?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_5",
+      "match_url": "https://www.primevideo.com/detail/0M0HJL7A0R0773DQTYI5RSEP2I?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_7",
       "is_free": false,
       "stream_url_alpha": "",
       "drm_key": ""
@@ -90,7 +114,7 @@
       "status": "UPCOMING",
       "time": "Wed, Dec 30 6:30 AM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.0fbf3485-ea84-48ff-9424-b17c86415b26/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-      "match_url": "https://www.primevideo.com/detail/0G3656AYEREUS70H1K2XX6QIP2?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_6",
+      "match_url": "https://www.primevideo.com/detail/0G3656AYEREUS70H1K2XX6QIP2?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_8",
       "is_free": false,
       "stream_url_alpha": "",
       "drm_key": ""
@@ -102,7 +126,7 @@
       "status": "UPCOMING",
       "time": "Wed, Dec 30 10:15 AM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.1d998afd-7897-4828-9ef6-a57b3a745cdf/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-      "match_url": "https://www.primevideo.com/detail/0GWP0VX7PG4RI8XLK4FAXQEQQN?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_7",
+      "match_url": "https://www.primevideo.com/detail/0GWP0VX7PG4RI8XLK4FAXQEQQN?jic=36%7CCglzb255bGl2aW4SDHN1YnNjcmlwdGlvbg%3D%3D&ref_=atv_hm_liv_c_2PwG1k_1_9",
       "is_free": false,
       "stream_url_alpha": "",
       "drm_key": ""
